@@ -17,7 +17,7 @@ Here are some of my school projects:
 8. ROOT FAQ Forum using Figma and Nextjs
 9. [NiCE Hack Hackathon 2024 (Hardware Security)](#nicehack)
 10. [SUTD What The Hack (WTH) Hackathon 2024](#wth)
-11. [Compilation of Interesting Assignments from Artificial Intellgience (AI) Research module](#airesearch)
+11. [Compilation of Interesting Assignments from Artificial Intelligence (AI) Research module](#airesearch)
 
 <br>
 
@@ -397,7 +397,7 @@ I contributed to the problem statement formulation, project ideation and constru
 
 <br>
 
-## [11. Compilation of Interesting Assignments from Artificial Intellgience (AI) Research module](https://github.com/WindJammer6/17.-Mini-Projects-from-School/tree/main/911.%20Compilation%20of%20Interesting%20Assignments%20from%20Artificial%20Intellgience%20(AI)%20Research%20module) <a name = "airesearch"></a>
+## [11. Compilation of Interesting Assignments from Artificial Intelligence (AI) Research module](https://github.com/WindJammer6/17.-Mini-Projects-from-School/tree/main/911.%20Compilation%20of%20Interesting%20Assignments%20from%20Artificial%20Intellgience%20(AI)%20Research%20module) <a name = "airesearch"></a>
 <p align="center"> 
   Assignment on Metaheuristic Optimisation<br>  
   <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/911.%20Compilation%20of%20Interesting%20Assignments%20from%20Artificial%20Intellgience%20(AI)%20Research%20module/Image%20of%20SHARP%20Homework%20on%20Metaheuristic%20Optimization.png"  width="250" height="325"><br>
