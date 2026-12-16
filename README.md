@@ -468,6 +468,8 @@ Our approach:
 
 In the '12. Search and Rescue (SAR) Robot Car for Mobile Robotics module' folder, the 'robot_runtime' folder holds the ROS 2 packages that ran on the robot car (navigation, perception and car control), and the 'vision_training' folder holds the dataset, training code and evaluation results of the object detection models.
 
+DISCLAIMER: This code does not work 100%, there are still many technical issues and some of the final results are not what they claimed to be especially on the target location and classification reporting in the CSVs. Please only take inspiration from the ideas from this work.
+
 *Source(s):*  
 (Refer to the [report](https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/Search%20and%20Rescue%20Course%20Challenge%20Report.pdf))
 
