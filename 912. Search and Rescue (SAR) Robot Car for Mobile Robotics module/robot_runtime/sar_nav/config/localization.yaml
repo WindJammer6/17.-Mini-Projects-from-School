@@ -1,0 +1,58 @@
+# map_server + AMCL for the ZED2 car. Works on Foxy (Jetson) and Humble (PC test);
+# the launch file fills in robot_model_type for the running distro.
+map_server:
+  ros__parameters:
+    use_sim_time: false
+    # yaml_filename is set by the launch file
+
+amcl:
+  ros__parameters:
+    use_sim_time: false
+    global_frame_id: map
+    odom_frame_id: odom
+    base_frame_id: zed_camera_link      # overridden by launch arg base_frame
+    scan_topic: scan
+    tf_broadcast: true
+    transform_tolerance: 0.5
+    # Motion noise: trust the ZED odometry (odom_filter removes its glitches). The fake laser goes blind for
+    # seconds at a time (plain white walls give no stereo depth), and with high noise (0.4/0.2/0.3/0.2) AMCL's
+    # heading wandered 60+ deg while blind and it ended ~6 m off after one red-green-red lap (2026-12-03).
+    # Replaying that drive (~/sar_logs/localization_2026-12-03/bag1): 0.05 -> 0.8 m off with one 1.7 m wobble;
+    # 0.02 -> ~0.55 m and 9 deg, no wobble.
+    alpha1: 0.02    # rotation noise from rotation
+    alpha2: 0.02    # rotation noise from translation
+    alpha3: 0.02    # translation noise from translation
+    alpha4: 0.02    # translation noise from rotation
+    alpha5: 0.1
+    # fake laser from ZED depth: ~100 deg FOV, one image row
+    laser_model_type: likelihood_field
+    laser_min_range: 0.3
+    # Measured 2026-12-03: ZED depth is right near (box 1.65 m tape / 1.67 m depth) but reads far objects short
+    # and noisy (box 4.43 m tape / 3.1-4.1 m scan). Far beams pulled AMCL ~0.3 m and +-12 deg while standing still.
+    laser_max_range: 3.5
+    max_beams: 80
+    z_hit: 0.6
+    z_rand: 0.4
+    z_max: 0.0
+    z_short: 0.0
+    sigma_hit: 0.15
+    laser_likelihood_max_dist: 2.0
+    min_particles: 300
+    max_particles: 1000
+    pf_err: 0.05
+    pf_z: 0.99
+    # Recovery (random particle injection) off: with it on, Foxy AMCL segfaulted on the car (2026-12-02).
+    # odom_filter now removes the ZED odometry glitches that made recovery look necessary.
+    recovery_alpha_fast: 0.0
+    recovery_alpha_slow: 0.0
+    resample_interval: 1
+    update_min_d: 0.05     # correct more often: odometry drifts quickly
+    update_min_a: 0.1
+    save_pose_rate: 0.5
+    do_beamskip: false
+
+lifecycle_manager_localization:
+  ros__parameters:
+    use_sim_time: false
+    autostart: true
+    node_names: ['map_server', 'amcl']

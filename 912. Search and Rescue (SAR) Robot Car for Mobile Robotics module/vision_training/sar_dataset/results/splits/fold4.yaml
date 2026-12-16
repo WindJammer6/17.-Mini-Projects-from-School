@@ -1,0 +1,7 @@
+train: C:\Users\user\Downloads\hmk4_robotics_export\hmk4_robotics\sar_dataset\results\splits\fold4_train.txt
+val: C:\Users\user\Downloads\hmk4_robotics_export\hmk4_robotics\sar_dataset\results\splits\fold4_val.txt
+names:
+  0: normal_survivor
+  1: injured
+  2: threat
+  3: hostage

@@ -1,0 +1,130 @@
+{
+ "locked_test": {
+  "phone": {
+   "frames": 21,
+   "gt_boxes": 21,
+   "detection_recall": 0.905,
+   "detection_precision": 0.559,
+   "false_boxes": 15,
+   "class_acc_on_found_boxes": 0.684,
+   "e2e_macro_f1": 0.489,
+   "e2e_correct_of_gt": "13/21",
+   "per_class": {
+    "normal_survivor": {
+     "tp": 2,
+     "fp": 11,
+     "fn": 0,
+     "missed_by_detector": 0
+    },
+    "injured": {
+     "tp": 5,
+     "fp": 1,
+     "fn": 0,
+     "missed_by_detector": 0
+    },
+    "threat": {
+     "tp": 5,
+     "fp": 3,
+     "fn": 3,
+     "missed_by_detector": 0
+    },
+    "hostage": {
+     "tp": 1,
+     "fp": 6,
+     "fn": 5,
+     "missed_by_detector": 2
+    }
+   },
+   "confusion_on_found(rows=true,cols=pred)": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     5,
+     2
+    ],
+    [
+     0,
+     0,
+     3,
+     1
+    ]
+   ]
+  }
+ },
+ "all_zed_train_frames": {
+  "zed": {
+   "frames": 265,
+   "gt_boxes": 457,
+   "detection_recall": 0.858,
+   "detection_precision": 0.958,
+   "false_boxes": 17,
+   "class_acc_on_found_boxes": 0.778,
+   "e2e_macro_f1": 0.641,
+   "e2e_correct_of_gt": "305/457",
+   "per_class": {
+    "normal_survivor": {
+     "tp": 148,
+     "fp": 18,
+     "fn": 17,
+     "missed_by_detector": 9
+    },
+    "injured": {
+     "tp": 41,
+     "fp": 51,
+     "fn": 9,
+     "missed_by_detector": 6
+    },
+    "threat": {
+     "tp": 91,
+     "fp": 13,
+     "fn": 84,
+     "missed_by_detector": 38
+    },
+    "hostage": {
+     "tp": 25,
+     "fp": 22,
+     "fn": 42,
+     "missed_by_detector": 12
+    }
+   },
+   "confusion_on_found(rows=true,cols=pred)": [
+    [
+     148,
+     3,
+     1,
+     4
+    ],
+    [
+     1,
+     41,
+     0,
+     2
+    ],
+    [
+     6,
+     25,
+     91,
+     15
+    ],
+    [
+     4,
+     22,
+     4,
+     25
+    ]
+   ]
+  }
+ }
+}

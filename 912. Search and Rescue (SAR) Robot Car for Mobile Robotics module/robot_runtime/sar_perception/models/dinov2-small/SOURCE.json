@@ -1,0 +1,5 @@
+{
+ "source": "https://huggingface.co/facebook/dinov2-small",
+ "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+ "note": "Unmodified config.json and model.safetensors from the Hugging Face Hub, so transformers 4.x (Jetson, Python 3.8) and 5.x load them the same way."
+}

@@ -1,0 +1,15 @@
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/01_A_man-blue-star_t1s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/07_A_man-red-star_t1s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/01_A_man-blue-star_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_003s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_016s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/07_A_man-red-star_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_008s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_000s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_009s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_071s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/02_A_man-yellow-star_t5s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/02_A_man-yellow-star_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_001s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_070s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/photo_2026-11-23_02-40-43.jpg

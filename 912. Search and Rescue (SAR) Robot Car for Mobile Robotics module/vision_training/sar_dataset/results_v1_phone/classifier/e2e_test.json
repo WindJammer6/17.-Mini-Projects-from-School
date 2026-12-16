@@ -1,0 +1,214 @@
+{
+ "per_class": {
+  "normal_survivor": {
+   "tp": 2,
+   "fp": 11,
+   "fn": 0,
+   "precision": 0.15384615384615385,
+   "recall": 1.0
+  },
+  "injured": {
+   "tp": 5,
+   "fp": 1,
+   "fn": 0,
+   "precision": 0.8333333333333334,
+   "recall": 1.0
+  },
+  "threat": {
+   "tp": 5,
+   "fp": 3,
+   "fn": 3,
+   "precision": 0.625,
+   "recall": 0.625
+  },
+  "hostage": {
+   "tp": 1,
+   "fp": 6,
+   "fn": 5,
+   "precision": 0.14285714285714285,
+   "recall": 0.16666666666666666
+  }
+ },
+ "rows": [
+  [
+   "new_C_022s",
+   "background",
+   "hostage"
+  ],
+  [
+   "new_C_022s",
+   "hostage",
+   "missed"
+  ],
+  [
+   "new_C_023-5s",
+   "injured",
+   "injured"
+  ],
+  [
+   "new_C_023-5s",
+   "background",
+   "normal_survivor"
+  ],
+  [
+   "new_C_023-5s",
+   "background",
+   "hostage"
+  ],
+  [
+   "new_C_024s",
+   "background",
+   "normal_survivor"
+  ],
+  [
+   "new_C_024s",
+   "injured",
+   "injured"
+  ],
+  [
+   "new_C_024s",
+   "background",
+   "hostage"
+  ],
+  [
+   "new_C_012-0s",
+   "hostage",
+   "threat"
+  ],
+  [
+   "new_C_024-5s",
+   "threat",
+   "threat"
+  ],
+  [
+   "new_C_024-5s",
+   "background",
+   "hostage"
+  ],
+  [
+   "new_C_000-5s",
+   "normal_survivor",
+   "normal_survivor"
+  ],
+  [
+   "new_C_000-5s",
+   "normal_survivor",
+   "normal_survivor"
+  ],
+  [
+   "new_C_023s",
+   "injured",
+   "injured"
+  ],
+  [
+   "new_C_023s",
+   "threat",
+   "hostage"
+  ],
+  [
+   "new_C_025s",
+   "threat",
+   "threat"
+  ],
+  [
+   "new_C_028-5s",
+   "threat",
+   "threat"
+  ],
+  [
+   "new_C_028-5s",
+   "background",
+   "normal_survivor"
+  ],
+  [
+   "new_C_021-5s",
+   "hostage",
+   "hostage"
+  ],
+  [
+   "new_C_021-5s",
+   "background",
+   "normal_survivor"
+  ],
+  [
+   "new_C_022-5s",
+   "threat",
+   "hostage"
+  ],
+  [
+   "new_C_022-5s",
+   "background",
+   "normal_survivor"
+  ],
+  [
+   "new_C_022-5s",
+   "hostage",
+   "missed"
+  ],
+  [
+   "new_C_003-0s",
+   "injured",
+   "injured"
+  ],
+  [
+   "new_C_011-5s",
+   "hostage",
+   "threat"
+  ],
+  [
+   "new_C_027s",
+   "threat",
+   "threat"
+  ],
+  [
+   "new_C_027s",
+   "background",
+   "normal_survivor"
+  ],
+  [
+   "new_C_025-5s",
+   "threat",
+   "threat"
+  ],
+  [
+   "new_C_025-5s",
+   "background",
+   "normal_survivor"
+  ],
+  [
+   "new_C_025-5s",
+   "background",
+   "normal_survivor"
+  ],
+  [
+   "new_C_029-0s",
+   "injured",
+   "injured"
+  ],
+  [
+   "new_C_029-0s",
+   "threat",
+   "normal_survivor"
+  ],
+  [
+   "new_C_029-0s",
+   "background",
+   "injured"
+  ],
+  [
+   "new_C_026s",
+   "hostage",
+   "threat"
+  ],
+  [
+   "new_C_026s",
+   "background",
+   "normal_survivor"
+  ],
+  [
+   "new_C_026s",
+   "background",
+   "normal_survivor"
+  ]
+ ]
+}

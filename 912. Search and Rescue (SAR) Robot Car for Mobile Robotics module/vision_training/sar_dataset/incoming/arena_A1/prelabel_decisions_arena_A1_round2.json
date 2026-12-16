@@ -1,0 +1,988 @@
+[
+ {
+  "id": 0,
+  "image": "arena_A1_00803.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   14,
+   442,
+   43,
+   55
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 1,
+  "image": "arena_A1_00865.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   849,
+   353,
+   25,
+   37
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 2,
+  "image": "arena_A1_01436.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   201,
+   364,
+   28,
+   44
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 3,
+  "image": "arena_A1_01295.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   228,
+   359,
+   33,
+   75
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 4,
+  "image": "arena_A1_00575.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   422,
+   420,
+   18,
+   43
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 5,
+  "image": "arena_A1_00827.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   527,
+   382,
+   29,
+   48
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 6,
+  "image": "arena_A1_00073.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1110,
+   400,
+   40,
+   45
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 7,
+  "image": "arena_A1_01277.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1058,
+   394,
+   46,
+   84
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 8,
+  "image": "arena_A1_00279.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1069,
+   338,
+   36,
+   79
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 9,
+  "image": "arena_A1_00482.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   922,
+   427,
+   20,
+   38
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 10,
+  "image": "arena_A1_01449.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   219,
+   337,
+   47,
+   55
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 11,
+  "image": "arena_A1_00596.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   993,
+   404,
+   31,
+   57
+  ],
+  "model_pred": "normal_red_star",
+  "my_suggestion": "normal_red_star",
+  "final": "normal_red_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 12,
+  "image": "arena_A1_00094.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1109,
+   404,
+   42,
+   45
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 13,
+  "image": "arena_A1_00757.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   819,
+   364,
+   26,
+   59
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 14,
+  "image": "arena_A1_01152.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   501,
+   415,
+   21,
+   39
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 15,
+  "image": "arena_A1_01458.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   584,
+   398,
+   27,
+   39
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 16,
+  "image": "arena_A1_00810.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   135,
+   472,
+   32,
+   47
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 17,
+  "image": "arena_A1_00448.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1031,
+   397,
+   23,
+   49
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "normal_star_unknown",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 18,
+  "image": "arena_A1_01290.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   343,
+   397,
+   30,
+   65
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 19,
+  "image": "arena_A1_00791.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   253,
+   422,
+   47,
+   64
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 20,
+  "image": "arena_A1_01434.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   499,
+   350,
+   35,
+   48
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 21,
+  "image": "arena_A1_01170.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   355,
+   356,
+   62,
+   73
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 22,
+  "image": "arena_A1_00459.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   1239,
+   441,
+   37,
+   57
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "threat",
+  "final": "injured",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 23,
+  "image": "arena_A1_00454.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   997,
+   409,
+   18,
+   39
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "normal_star_unknown",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 24,
+  "image": "arena_A1_01261.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   834,
+   418,
+   23,
+   48
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 25,
+  "image": "arena_A1_00478.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   1155,
+   454,
+   20,
+   45
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 26,
+  "image": "arena_A1_01305.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   594,
+   386,
+   21,
+   57
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 27,
+  "image": "arena_A1_00761.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   740,
+   376,
+   32,
+   65
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "normal_star_unknown",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 28,
+  "image": "arena_A1_01304.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   602,
+   385,
+   22,
+   56
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 29,
+  "image": "arena_A1_00747.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   434,
+   396,
+   32,
+   70
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 30,
+  "image": "arena_A1_01249.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   984,
+   367,
+   18,
+   45
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "drop_image",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 31,
+  "image": "arena_A1_01153.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   1,
+   316,
+   76,
+   73
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 32,
+  "image": "arena_A1_00795.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   548,
+   364,
+   33,
+   51
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 33,
+  "image": "arena_A1_00592.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   353,
+   393,
+   16,
+   41
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 34,
+  "image": "arena_A1_01467.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   499,
+   385,
+   16,
+   35
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "drop_image",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 35,
+  "image": "arena_A1_01239.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   867,
+   373,
+   21,
+   44
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "drop_image",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 36,
+  "image": "arena_A1_01044.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   424,
+   375,
+   28,
+   46
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 37,
+  "image": "arena_A1_00538.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   467,
+   382,
+   15,
+   39
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 38,
+  "image": "arena_A1_01470.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   412,
+   393,
+   25,
+   65
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "normal_star_unknown",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 39,
+  "image": "arena_A1_01448.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   331,
+   259,
+   41,
+   53
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 40,
+  "image": "arena_A1_00747.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   384,
+   397,
+   81,
+   70
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 41,
+  "image": "arena_A1_01170.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   624,
+   412,
+   16,
+   37
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 42,
+  "image": "arena_A1_00073.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1084,
+   402,
+   69,
+   102
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "hostage",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 43,
+  "image": "arena_A1_01152.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   170,
+   341,
+   64,
+   70
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 44,
+  "image": "arena_A1_01324.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   90,
+   225,
+   93,
+   282
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 45,
+  "image": "arena_A1_00972.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1196,
+   93,
+   84,
+   492
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 46,
+  "image": "arena_A1_01305.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1185,
+   199,
+   95,
+   245
+  ],
+  "model_pred": "normal_red_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 47,
+  "image": "arena_A1_01377.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   902,
+   295,
+   41,
+   73
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 48,
+  "image": "arena_A1_01368.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   339,
+   379,
+   18,
+   94
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "not_a_board",
+  "final": "drop_image",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 49,
+  "image": "arena_A1_00448.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   909,
+   176,
+   57,
+   197
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 50,
+  "image": "arena_A1_00403.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   665,
+   449,
+   24,
+   26
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 51,
+  "image": "arena_A1_00399.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   556,
+   437,
+   32,
+   27
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 52,
+  "image": "arena_A1_01337.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   588,
+   145,
+   37,
+   52
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 53,
+  "image": "arena_A1_00409.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   732,
+   453,
+   23,
+   27
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 54,
+  "image": "arena_A1_01244.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   745,
+   346,
+   16,
+   77
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 55,
+  "image": "arena_A1_00279.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1037,
+   414,
+   24,
+   24
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 56,
+  "image": "arena_A1_00454.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   920,
+   259,
+   26,
+   96
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 57,
+  "image": "arena_A1_01460.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   790,
+   373,
+   28,
+   110
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "not_a_board",
+  "final": "not_a_board",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ }
+]

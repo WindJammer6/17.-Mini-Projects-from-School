@@ -1,0 +1,6781 @@
+[
+ {
+  "name": "arena_A1_00071.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00071_jpg.rf.08990e2a26c31f1f7596.jpg",
+  "split": "train",
+  "idx": 71,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     771,
+     215,
+     297,
+     363
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1108,
+     402,
+     41,
+     43
+    ],
+    "src": "prelabel#0"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00073.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00073_jpg.rf.135caf1c8542ac985523.jpg",
+  "split": "train",
+  "idx": 73,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     770,
+     218,
+     267,
+     352
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1110,
+     400,
+     40,
+     45
+    ],
+    "src": "round2#6"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00077.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00077_jpg.rf.36a6f9ad6210fc02361b.jpg",
+  "split": "train",
+  "idx": 77,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     770,
+     211,
+     300,
+     367
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1108,
+     403,
+     43,
+     45
+    ],
+    "src": "prelabel#1"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00078.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00078_jpg.rf.aa585a8a49566bff6635.jpg",
+  "split": "train",
+  "idx": 78,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     775,
+     210,
+     303,
+     371
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1116,
+     405,
+     43,
+     45
+    ],
+    "src": "prelabel#2"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00094.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00094_jpg.rf.1634a08cd2410e0ba88d.jpg",
+  "split": "train",
+  "idx": 94,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     771,
+     219,
+     298,
+     363
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1109,
+     404,
+     42,
+     45
+    ],
+    "src": "round2#12"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00105.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00105_jpg.rf.4fc0cd23062f09da8e6f.jpg",
+  "split": "train",
+  "idx": 105,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     377,
+     230,
+     275,
+     319
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     758,
+     397,
+     28,
+     34
+    ],
+    "src": "prelabel#3"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00139.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00139_jpg.rf.5b989716d6501fc0dd6c.jpg",
+  "split": "train",
+  "idx": 139,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     532,
+     258,
+     227,
+     286
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     848,
+     406,
+     31,
+     35
+    ],
+    "src": "prelabel#4"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00148.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00148_jpg.rf.8f5cc89d4338583b85f8.jpg",
+  "split": "train",
+  "idx": 148,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     670,
+     270,
+     199,
+     263
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     972,
+     399,
+     36,
+     38
+    ],
+    "src": "prelabel#5"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00156.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00156_jpg.rf.94e6c5e2180b819af372.jpg",
+  "split": "train",
+  "idx": 156,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     950,
+     94,
+     329,
+     576
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_red_star",
+    "box": [
+     824,
+     421,
+     23,
+     36
+    ],
+    "src": "prelabel#6"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00234.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00234_jpg.rf.34be4cf16e4b92cefc12.jpg",
+  "split": "train",
+  "idx": 234,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     1054,
+     112,
+     225,
+     595
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     120,
+     364,
+     128,
+     109
+    ],
+    "src": "prelabel#7"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     556,
+     422,
+     29,
+     43
+    ],
+    "src": "prelabel#8"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00235.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00235_jpg.rf.527c5eb71fff7ba2f1f0.jpg",
+  "split": "train",
+  "idx": 235,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     926,
+     132,
+     353,
+     569
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     0,
+     334,
+     101,
+     127
+    ],
+    "src": "prelabel#9"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     463,
+     411,
+     33,
+     45
+    ],
+    "src": "prelabel#10"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00236.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00236_jpg.rf.cfc992a241d3dcb37953.jpg",
+  "split": "train",
+  "idx": 236,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     694,
+     178,
+     381,
+     459
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     214,
+     394,
+     45,
+     57
+    ],
+    "src": "prelabel#11"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00247.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00247_jpg.rf.030904d7b6d8dee5aea7.jpg",
+  "split": "valid",
+  "idx": 247,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     628,
+     216,
+     271,
+     339
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     46,
+     365,
+     67,
+     65
+    ],
+    "src": "prelabel#12"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00252.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00252_jpg.rf.c303e72d5d765e7ab926.jpg",
+  "split": "train",
+  "idx": 252,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     282,
+     319,
+     97,
+     97
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     627,
+     375,
+     29,
+     44
+    ],
+    "src": "prelabel#13"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00266.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00266_jpg.rf.89d9e26f6c5b1eec76d2.jpg",
+  "split": "train",
+  "idx": 266,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     522,
+     306,
+     124,
+     150
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     999,
+     371,
+     55,
+     67
+    ],
+    "src": "prelabel#14"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     423,
+     344,
+     30,
+     55
+    ],
+    "src": "prelabel#15"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00273.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00273_jpg.rf.f0181a4579dae23e87d0.jpg",
+  "split": "valid",
+  "idx": 273,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     582,
+     268,
+     212,
+     269
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00277.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00277_jpg.rf.0b4515739c8350b0e842.jpg",
+  "split": "train",
+  "idx": 277,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     708,
+     235,
+     235,
+     290
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00278.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00278_jpg.rf.e2551d4cdffa2a359923.jpg",
+  "split": "valid",
+  "idx": 278,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     946,
+     192,
+     333,
+     357
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_red_star",
+    "box": [
+     214,
+     341,
+     70,
+     84
+    ],
+    "src": "prelabel#16"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00279.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00279_jpg.rf.494aa3b6ca3b3eadcd60.jpg",
+  "split": "train",
+  "idx": 279,
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     464,
+     344,
+     66,
+     80
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1009,
+     343,
+     38,
+     69
+    ],
+    "src": "prelabel#17"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1069,
+     338,
+     36,
+     79
+    ],
+    "src": "round2#8"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00310.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00310_jpg.rf.dc0fd8c1f3496172c0f7.jpg",
+  "split": "train",
+  "idx": 310,
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     56,
+     161,
+     382,
+     370
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00311.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00311_jpg.rf.6a8eb98a90d7b772c361.jpg",
+  "split": "train",
+  "idx": 311,
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     0,
+     77,
+     323,
+     522
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00348.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00348_jpg.rf.8612967652ed5e9475f9.jpg",
+  "split": "train",
+  "idx": 348,
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     560,
+     230,
+     225,
+     286
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     208,
+     290,
+     80,
+     84
+    ],
+    "src": "prelabel#18"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     519,
+     373,
+     24,
+     30
+    ],
+    "src": "prelabel#19"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00352.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00352_jpg.rf.bd09dd3af443b3337ff3.jpg",
+  "split": "valid",
+  "idx": 352,
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     615,
+     253,
+     239,
+     303
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     295,
+     310,
+     75,
+     77
+    ],
+    "src": "prelabel#20"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     577,
+     398,
+     25,
+     32
+    ],
+    "src": "prelabel#21"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00378.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00378_jpg.rf.2404512e9a2aa41a91bc.jpg",
+  "split": "train",
+  "idx": 378,
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     628,
+     307,
+     209,
+     268
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     292,
+     393,
+     65,
+     79
+    ],
+    "src": "prelabel#22"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     579,
+     441,
+     21,
+     31
+    ],
+    "src": "prelabel#23"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00383.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00383_jpg.rf.324cc309b3d467501985.jpg",
+  "split": "train",
+  "idx": 383,
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     669,
+     304,
+     188,
+     250
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     349,
+     370,
+     62,
+     75
+    ],
+    "src": "prelabel#24"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     610,
+     424,
+     22,
+     31
+    ],
+    "src": "prelabel#25"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00385.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00385_jpg.rf.015b5b9960bd4629059a.jpg",
+  "split": "train",
+  "idx": 385,
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     740,
+     302,
+     215,
+     276
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     406,
+     377,
+     59,
+     73
+    ],
+    "src": "prelabel#26"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     658,
+     431,
+     23,
+     30
+    ],
+    "src": "prelabel#27"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00389.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00389_jpg.rf.e13013f794df92a2e3ae.jpg",
+  "split": "train",
+  "idx": 389,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     181,
+     304,
+     96,
+     105
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "injured",
+    "box": [
+     984,
+     437,
+     34,
+     50
+    ],
+    "src": "prelabel#28"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     654,
+     399,
+     46,
+     69
+    ],
+    "src": "prelabel#29"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     897,
+     444,
+     23,
+     30
+    ],
+    "src": "prelabel#30"
+   },
+   {
+    "cls": "normal_no_star",
+    "box": [
+     1058,
+     286,
+     222,
+     366
+    ],
+    "src": "prelabel#31"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00390.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00390_jpg.rf.4033a02a2162ce210c5b.jpg",
+  "split": "valid",
+  "idx": 390,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     275,
+     308,
+     93,
+     98
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     727,
+     398,
+     51,
+     69
+    ],
+    "src": "prelabel#32"
+   },
+   {
+    "cls": "injured",
+    "box": [
+     1091,
+     443,
+     41,
+     54
+    ],
+    "src": "prelabel#33"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     984,
+     447,
+     30,
+     31
+    ],
+    "src": "prelabel#34"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00391.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00391_jpg.rf.187e8d0eb87f2b37dbd4.jpg",
+  "split": "valid",
+  "idx": 391,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     388,
+     325,
+     77,
+     89
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     813,
+     404,
+     53,
+     71
+    ],
+    "src": "prelabel#35"
+   },
+   {
+    "cls": "injured",
+    "box": [
+     1240,
+     449,
+     39,
+     60
+    ],
+    "src": "prelabel#36"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1104,
+     453,
+     39,
+     35
+    ],
+    "src": "prelabel#37"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00399.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00399_jpg.rf.67242200400fd15aee5d.jpg",
+  "split": "test",
+  "idx": 399,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     516,
+     337,
+     72,
+     96
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     986,
+     427,
+     73,
+     89
+    ],
+    "src": "prelabel#38"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00403.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00403_jpg.rf.3a6529fa4fac5658142c.jpg",
+  "split": "train",
+  "idx": 403,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     625,
+     363,
+     60,
+     82
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1100,
+     423,
+     73,
+     90
+    ],
+    "src": "prelabel#39"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00409.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00409_jpg.rf.f3add7164ef111eb3ae6.jpg",
+  "split": "train",
+  "idx": 409,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     677,
+     356,
+     75,
+     94
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00420.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00420_jpg.rf.d778b53e1e32aca6374f.jpg",
+  "split": "valid",
+  "idx": 420,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     378,
+     116,
+     247,
+     297
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     909,
+     405,
+     45,
+     60
+    ],
+    "src": "prelabel#40"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00422.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00422_jpg.rf.e76209356ceab4b1b286.jpg",
+  "split": "train",
+  "idx": 422,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     524,
+     208,
+     178,
+     223
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     969,
+     424,
+     50,
+     60
+    ],
+    "src": "prelabel#41"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00428.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00428_jpg.rf.23d945ec5813fcf2ccde.jpg",
+  "split": "test",
+  "idx": 428,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     967,
+     173,
+     312,
+     299
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00445.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00445_jpg.rf.6f35cc87d670155d9493.jpg",
+  "split": "train",
+  "idx": 445,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     839,
+     92,
+     207,
+     364
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00447.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00447_jpg.rf.1bdf5902df6a873918dd.jpg",
+  "split": "valid",
+  "idx": 447,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     643,
+     173,
+     162,
+     274
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00448.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00448_jpg.rf.d07a42bf4b0c68239264.jpg",
+  "split": "train",
+  "idx": 448,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     575,
+     196,
+     150,
+     251
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1200,
+     374,
+     80,
+     110
+    ],
+    "src": "prelabel#42"
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1031,
+     397,
+     23,
+     49
+    ],
+    "src": "round2#17"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00454.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00454_jpg.rf.c50821c45ed9de6cffac.jpg",
+  "split": "train",
+  "idx": 454,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     674,
+     269,
+     122,
+     177
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1144,
+     392,
+     97,
+     93
+    ],
+    "src": "prelabel#43"
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     997,
+     409,
+     18,
+     39
+    ],
+    "src": "round2#23"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00459.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00459_jpg.rf.ee196a1050f7f1038235.jpg",
+  "split": "test",
+  "idx": 459,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     565,
+     118,
+     244,
+     331
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1132,
+     406,
+     148,
+     101
+    ],
+    "src": "prelabel#44"
+   },
+   {
+    "cls": "injured",
+    "box": [
+     1239,
+     441,
+     37,
+     57
+    ],
+    "src": "round2#22"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00464.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00464_jpg.rf.8aa62c51891b8165fdd3.jpg",
+  "split": "valid",
+  "idx": 464,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     809,
+     220,
+     155,
+     231
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1218,
+     400,
+     48,
+     52
+    ],
+    "src": "prelabel#45"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00475.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00475_jpg.rf.84e685d5ad0322750594.jpg",
+  "split": "test",
+  "idx": 475,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     881,
+     414,
+     49,
+     66
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00478.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00478_jpg.rf.2f358c6ffcb194ee3e1a.jpg",
+  "split": "test",
+  "idx": 478,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     735,
+     404,
+     47,
+     78
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1155,
+     454,
+     20,
+     45
+    ],
+    "src": "round2#25"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00481.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00481_jpg.rf.77db4f36a339a3ac0fc9.jpg",
+  "split": "train",
+  "idx": 481,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     550,
+     371,
+     60,
+     107
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     951,
+     434,
+     25,
+     36
+    ],
+    "src": "prelabel#46"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00482.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00482_jpg.rf.14daff0e5c0ca15161ee.jpg",
+  "split": "valid",
+  "idx": 482,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     485,
+     350,
+     72,
+     126
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     922,
+     427,
+     20,
+     38
+    ],
+    "src": "round2#9"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00484.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00484_jpg.rf.081c394fc93f75d51555.jpg",
+  "split": "train",
+  "idx": 484,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     363,
+     339,
+     112,
+     174
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00485.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00485_jpg.rf.831c99b93ee3568c3fe6.jpg",
+  "split": "test",
+  "idx": 485,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     231,
+     311,
+     164,
+     216
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00486.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00486_jpg.rf.733849542bebf875dca0.jpg",
+  "split": "valid",
+  "idx": 486,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     69,
+     282,
+     233,
+     268
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00488.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00488_jpg.rf.019aa36bc75f7f3c7ce8.jpg",
+  "split": "train",
+  "idx": 488,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     311,
+     289,
+     200,
+     266
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00493.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00493_jpg.rf.0184971fae6858706213.jpg",
+  "split": "train",
+  "idx": 493,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     520,
+     240,
+     228,
+     330
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00517.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00517_jpg.rf.af5d91bd0705b3a370c6.jpg",
+  "split": "valid",
+  "idx": 517,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     635,
+     280,
+     162,
+     231
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00527.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00527_jpg.rf.0aaa44436d75e9ae4764.jpg",
+  "split": "valid",
+  "idx": 527,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     494,
+     274,
+     176,
+     255
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00528.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00528_jpg.rf.2d6160bfe48b81410d83.jpg",
+  "split": "train",
+  "idx": 528,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     350,
+     260,
+     200,
+     262
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00529.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00529_jpg.rf.9057480b14835f9079c7.jpg",
+  "split": "valid",
+  "idx": 529,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     0,
+     198,
+     328,
+     328
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00534.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00534_jpg.rf.32b09a0f3361f1ddecd2.jpg",
+  "split": "test",
+  "idx": 534,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     888,
+     317,
+     157,
+     193
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00538.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00538_jpg.rf.478e592f7517a636c500.jpg",
+  "split": "train",
+  "idx": 538,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     854,
+     294,
+     153,
+     191
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     467,
+     382,
+     15,
+     39
+    ],
+    "src": "round2#37"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00542.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00542_jpg.rf.1f555d253e238c2e1d8b.jpg",
+  "split": "train",
+  "idx": 542,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     798,
+     308,
+     160,
+     202
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     383,
+     393,
+     26,
+     42
+    ],
+    "src": "prelabel#47"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00546.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00546_jpg.rf.1ed0218c11be8e01113e.jpg",
+  "split": "train",
+  "idx": 546,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     761,
+     298,
+     172,
+     220
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     318,
+     382,
+     37,
+     44
+    ],
+    "src": "prelabel#48"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00549.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00549_jpg.rf.fd1a48dcddafda118557.jpg",
+  "split": "train",
+  "idx": 549,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     713,
+     260,
+     196,
+     253
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     224,
+     369,
+     47,
+     49
+    ],
+    "src": "prelabel#49"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00551.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00551_jpg.rf.6e11f597b84191c86cf1.jpg",
+  "split": "valid",
+  "idx": 551,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     758,
+     293,
+     171,
+     218
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     311,
+     380,
+     36,
+     45
+    ],
+    "src": "prelabel#50"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00555.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00555_jpg.rf.e5dbafe149e3b7d9d41e.jpg",
+  "split": "train",
+  "idx": 555,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     793,
+     314,
+     153,
+     196
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     379,
+     385,
+     22,
+     45
+    ],
+    "src": "prelabel#51"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00575.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00575_jpg.rf.5d5c507895fe8e29d788.jpg",
+  "split": "train",
+  "idx": 575,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     825,
+     337,
+     152,
+     191
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     422,
+     420,
+     18,
+     43
+    ],
+    "src": "round2#4"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00579.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00579_jpg.rf.f698293d0b53154a3e27.jpg",
+  "split": "train",
+  "idx": 579,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     887,
+     358,
+     144,
+     175
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00581.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00581_jpg.rf.9416b6eba3b6706244c7.jpg",
+  "split": "train",
+  "idx": 581,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     962,
+     362,
+     137,
+     160
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00583.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00583_jpg.rf.93eb15f44f7cc2619df5.jpg",
+  "split": "train",
+  "idx": 583,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     0,
+     238,
+     140,
+     275
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     997,
+     369,
+     140,
+     158
+    ],
+    "src": "prelabel#52"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00586.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00586_jpg.rf.d151f04ed5d827d2b8ed.jpg",
+  "split": "train",
+  "idx": 586,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     1041,
+     357,
+     135,
+     152
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00589.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00589_jpg.rf.0638ef6303a40d9ba243.jpg",
+  "split": "valid",
+  "idx": 589,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     919,
+     360,
+     117,
+     136
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00590.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00590_jpg.rf.ff374071a03702417dac.jpg",
+  "split": "train",
+  "idx": 590,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     792,
+     365,
+     104,
+     129
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00591.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00591_jpg.rf.ca24ee644034cc67f383.jpg",
+  "split": "test",
+  "idx": 591,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     719,
+     358,
+     104,
+     132
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00592.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00592_jpg.rf.cae0c684173fbd9e0469.jpg",
+  "split": "train",
+  "idx": 592,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     670,
+     352,
+     103,
+     135
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     353,
+     393,
+     16,
+     41
+    ],
+    "src": "round2#33"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00594.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00594_jpg.rf.643a148af25a4f71dfde.jpg",
+  "split": "train",
+  "idx": 594,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     704,
+     355,
+     94,
+     127
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00596.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00596_jpg.rf.b8e70c8611e759d3c297.jpg",
+  "split": "train",
+  "idx": 596,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     380,
+     350,
+     103,
+     126
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_red_star",
+    "box": [
+     993,
+     404,
+     31,
+     57
+    ],
+    "src": "round2#11"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00600.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00600_jpg.rf.d0e7321314e20228c71a.jpg",
+  "split": "train",
+  "idx": 600,
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     854,
+     412,
+     34,
+     58
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00603.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00603_jpg.rf.45a96d4b0bc3fe690a46.jpg",
+  "split": "train",
+  "idx": 603,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     925,
+     316,
+     77,
+     119
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00619.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00619_jpg.rf.dff2c112519f6df74d69.jpg",
+  "split": "train",
+  "idx": 619,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     528,
+     184,
+     129,
+     208
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00623.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00623_jpg.rf.7d1bac00a3c77fcddeed.jpg",
+  "split": "test",
+  "idx": 623,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     436,
+     192,
+     146,
+     212
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00625.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00625_jpg.rf.d93917d9b066f04b512b.jpg",
+  "split": "valid",
+  "idx": 625,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     578.7,
+     215.4,
+     135.9,
+     195.7
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00626.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00626_jpg.rf.fa3bec45a7c27d2225e2.jpg",
+  "split": "train",
+  "idx": 626,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     723,
+     168,
+     161,
+     221
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00627.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00627_jpg.rf.98447721957410210359.jpg",
+  "split": "train",
+  "idx": 627,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     811,
+     145,
+     195,
+     237
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00631.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00631_jpg.rf.fd9dcca642f9706383ed.jpg",
+  "split": "train",
+  "idx": 631,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     638,
+     209,
+     151,
+     182
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00675.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00675_jpg.rf.0b921692a8d047eff183.jpg",
+  "split": "test",
+  "idx": 675,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     627,
+     61,
+     173,
+     327
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00682.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00682_jpg.rf.4f32bcc15ee6aa1d5ef3.jpg",
+  "split": "train",
+  "idx": 682,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     285,
+     120,
+     208,
+     329
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     488,
+     236,
+     87,
+     191
+    ],
+    "src": "prelabel#53"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00690.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00690_jpg.rf.1aa01835cc9c342bcc67.jpg",
+  "split": "train",
+  "idx": 690,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     884,
+     14,
+     295,
+     372
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00711.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00711_jpg.rf.62d87f898aecd0397b53.jpg",
+  "split": "test",
+  "idx": 711,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     74,
+     268,
+     202,
+     227
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00721.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00721_jpg.rf.023849542d27ea070766.jpg",
+  "split": "train",
+  "idx": 721,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     700,
+     260,
+     206,
+     244
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "injured",
+    "box": [
+     954,
+     351,
+     35,
+     62
+    ],
+    "src": "prelabel#54"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00730.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00730_jpg.rf.768cd00c81efcb3f89d8.jpg",
+  "split": "train",
+  "idx": 730,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     864,
+     153,
+     291,
+     288
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00739.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00739_jpg.rf.8bc49c79c77ba7e3e85c.jpg",
+  "split": "train",
+  "idx": 739,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1030,
+     145,
+     249,
+     323
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00747.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00747_jpg.rf.d3d56795dd86da666407.jpg",
+  "split": "train",
+  "idx": 747,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     965,
+     108,
+     314,
+     377
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     434,
+     396,
+     32,
+     70
+    ],
+    "src": "round2#29"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     384,
+     397,
+     81,
+     70
+    ],
+    "src": "round2#40"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00750.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00750_jpg.rf.efbf2a4609bfc31b9613.jpg",
+  "split": "test",
+  "idx": 750,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     943,
+     70,
+     336,
+     480
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     277,
+     412,
+     66,
+     81
+    ],
+    "src": "prelabel#55"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00754.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00754_jpg.rf.2d775c50a072fa665050.jpg",
+  "split": "valid",
+  "idx": 754,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     970,
+     0,
+     310,
+     599
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     256,
+     456,
+     71,
+     89
+    ],
+    "src": "prelabel#56"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00757.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00757_jpg.rf.9086f18f628503615081.jpg",
+  "split": "test",
+  "idx": 757,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     293,
+     429,
+     84,
+     103
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     819,
+     364,
+     26,
+     59
+    ],
+    "src": "round2#13"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00761.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00761_jpg.rf.68d5ec47d39e0e720315.jpg",
+  "split": "valid",
+  "idx": 761,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     0,
+     410,
+     130,
+     145
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     740,
+     376,
+     32,
+     65
+    ],
+    "src": "round2#27"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00764.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00764_jpg.rf.4a27b76188765a3bebc3.jpg",
+  "split": "train",
+  "idx": 764,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     65,
+     362,
+     160,
+     131
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     824,
+     361,
+     65,
+     70
+    ],
+    "src": "prelabel#57"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00767.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00767_jpg.rf.995c8e46a3126b15c2a1.jpg",
+  "split": "train",
+  "idx": 767,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     181,
+     369,
+     147,
+     159
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1089,
+     308,
+     114,
+     111
+    ],
+    "src": "prelabel#58"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00769.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00769_jpg.rf.acf98442168ddcb373d2.jpg",
+  "split": "train",
+  "idx": 769,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     0,
+     362,
+     145,
+     208
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1049,
+     309,
+     143,
+     116
+    ],
+    "src": "prelabel#59"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00771.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00771_jpg.rf.264884b1347c9d5d8076.jpg",
+  "split": "train",
+  "idx": 771,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1065,
+     294,
+     151,
+     129
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00772.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00772_jpg.rf.3f2bf2858d50f0469ddc.jpg",
+  "split": "valid",
+  "idx": 772,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1147.5,
+     320.5,
+     132.5,
+     152.2
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00785.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00785_jpg.rf.1e3839a2ffad69300ae1.jpg",
+  "split": "valid",
+  "idx": 785,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     304,
+     176,
+     265,
+     364
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00786.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00786_jpg.rf.680629d9eae6503d0c91.jpg",
+  "split": "train",
+  "idx": 786,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     275,
+     281,
+     316,
+     400
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00787.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00787_jpg.rf.7424bec62cec0c431644.jpg",
+  "split": "train",
+  "idx": 787,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     375,
+     298,
+     283,
+     336
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00788.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00788_jpg.rf.9da96de35266c62590fa.jpg",
+  "split": "train",
+  "idx": 788,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     498,
+     299,
+     225,
+     267
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00789.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00789_jpg.rf.0a753bc24c6ee1a4a6e7.jpg",
+  "split": "train",
+  "idx": 789,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     553,
+     295,
+     184,
+     233
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00790.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00790_jpg.rf.f2a1ee7b997048876db9.jpg",
+  "split": "test",
+  "idx": 790,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     581,
+     304,
+     171,
+     216
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00791.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00791_jpg.rf.fe432d431df67a10f036.jpg",
+  "split": "train",
+  "idx": 791,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     588,
+     304,
+     168,
+     214
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     253,
+     422,
+     47,
+     64
+    ],
+    "src": "round2#19"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00792.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00792_jpg.rf.27bbed5b7d440a299642.jpg",
+  "split": "train",
+  "idx": 792,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     576,
+     299,
+     169,
+     218
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     235,
+     415,
+     47,
+     62
+    ],
+    "src": "prelabel#60"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00794.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00794_jpg.rf.7b81e17ddb074ce95030.jpg",
+  "split": "train",
+  "idx": 794,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     766,
+     195,
+     193,
+     234
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00795.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00795_jpg.rf.10e55f7cd5b943f1542e.jpg",
+  "split": "train",
+  "idx": 795,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     820,
+     207,
+     226,
+     248
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     548,
+     364,
+     33,
+     51
+    ],
+    "src": "round2#32"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00796.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00796_jpg.rf.63545a16f2171c1e5a51.jpg",
+  "split": "valid",
+  "idx": 796,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     866,
+     204,
+     214,
+     231
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     45,
+     368,
+     121,
+     133
+    ],
+    "src": "prelabel#61"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     591,
+     349,
+     33,
+     50
+    ],
+    "src": "prelabel#62"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00797.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00797_jpg.rf.8de8e16b8cacb049af00.jpg",
+  "split": "train",
+  "idx": 797,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     906,
+     230,
+     185,
+     203
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     167,
+     332,
+     96,
+     112
+    ],
+    "src": "prelabel#63"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     630,
+     339,
+     30,
+     47
+    ],
+    "src": "prelabel#64"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00801.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00801_jpg.rf.5de0554c011ba1e3cd29.jpg",
+  "split": "train",
+  "idx": 801,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     378,
+     269,
+     173,
+     217
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     58,
+     382,
+     59,
+     70
+    ],
+    "src": "prelabel#65"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00802.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00802_jpg.rf.b019482fec06ce234fe7.jpg",
+  "split": "valid",
+  "idx": 802,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     475,
+     258,
+     197,
+     235
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00803.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00803_jpg.rf.0fb9151390fc87f692e2.jpg",
+  "split": "train",
+  "idx": 803,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     598,
+     224,
+     211,
+     259
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     14,
+     442,
+     43,
+     55
+    ],
+    "src": "round2#0"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00805.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00805_jpg.rf.d4990e0e1a0dc277ec38.jpg",
+  "split": "valid",
+  "idx": 805,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     611,
+     284,
+     205,
+     252
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     32,
+     490,
+     36,
+     55
+    ],
+    "src": "prelabel#66"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00810.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00810_jpg.rf.90cd5e4aef924027388a.jpg",
+  "split": "train",
+  "idx": 810,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     665,
+     281,
+     188,
+     227
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     135,
+     472,
+     32,
+     47
+    ],
+    "src": "round2#16"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00827.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00827_jpg.rf.6e395c6da2c592323d54.jpg",
+  "split": "train",
+  "idx": 827,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     698,
+     271,
+     175,
+     216
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     166,
+     424,
+     40,
+     46
+    ],
+    "src": "prelabel#67"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     527,
+     382,
+     29,
+     48
+    ],
+    "src": "round2#5"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00843.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00843_jpg.rf.f34a9925cab87e9fa6bd.jpg",
+  "split": "train",
+  "idx": 843,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     781,
+     358,
+     67,
+     93
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00847.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00847_jpg.rf.6d049b2a192a9e4b7c75.jpg",
+  "split": "valid",
+  "idx": 847,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1018,
+     326,
+     174,
+     140
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00852.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00852_jpg.rf.941e0cafc2e567db4dc9.jpg",
+  "split": "train",
+  "idx": 852,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     980,
+     294,
+     197,
+     162
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00865.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00865_jpg.rf.21f39e78a660faa24248.jpg",
+  "split": "train",
+  "idx": 865,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     0,
+     270,
+     345,
+     385
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     849,
+     353,
+     25,
+     37
+    ],
+    "src": "round2#1"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00868.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00868_jpg.rf.ccccbf7c6923a4ae9955.jpg",
+  "split": "train",
+  "idx": 868,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     1139,
+     325,
+     64,
+     63
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     726,
+     383,
+     25,
+     40
+    ],
+    "src": "prelabel#68"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00875.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00875_jpg.rf.06249964e04bd8d2e445.jpg",
+  "split": "valid",
+  "idx": 875,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     541,
+     274,
+     409,
+     360
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00877.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00877_jpg.rf.51c20ea08b8ec5925451.jpg",
+  "split": "train",
+  "idx": 877,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     571,
+     271,
+     338,
+     334
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00885.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00885_jpg.rf.b7907c48460b933405a9.jpg",
+  "split": "valid",
+  "idx": 885,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     558,
+     234,
+     265,
+     338
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00889.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_00889_jpg.rf.bc6afdde979b5218685c.jpg",
+  "split": "valid",
+  "idx": 889,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     758,
+     220,
+     279,
+     300
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00892.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00892_jpg.rf.427d0e5227c32f7b2d70.jpg",
+  "split": "train",
+  "idx": 892,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     617,
+     245,
+     218,
+     296
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00907.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00907_jpg.rf.35dcafc0c702c5c8d009.jpg",
+  "split": "train",
+  "idx": 907,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     574,
+     184,
+     250,
+     346
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00942.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00942_jpg.rf.3724d057fdad65a664b2.jpg",
+  "split": "train",
+  "idx": 942,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     902,
+     223,
+     319,
+     362
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00953.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00953_jpg.rf.eee29a0a204408a1d040.jpg",
+  "split": "train",
+  "idx": 953,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1110,
+     426,
+     42,
+     46
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00958.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_00958_jpg.rf.b4ade4a5ec0a660b738c.jpg",
+  "split": "test",
+  "idx": 958,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     1152,
+     404,
+     59,
+     84
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     939,
+     420,
+     28,
+     41
+    ],
+    "src": "prelabel#69"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00964.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00964_jpg.rf.48f8a3f88f6131285224.jpg",
+  "split": "train",
+  "idx": 964,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     984,
+     381,
+     64,
+     92
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     769,
+     405,
+     27,
+     41
+    ],
+    "src": "prelabel#70"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00968.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00968_jpg.rf.d94554499f15b4336343.jpg",
+  "split": "train",
+  "idx": 968,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     929,
+     370,
+     63,
+     93
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     707,
+     402,
+     29,
+     41
+    ],
+    "src": "prelabel#71"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00972.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00972_jpg.rf.fe5540449c01d6ce1cf6.jpg",
+  "split": "train",
+  "idx": 972,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     0,
+     327,
+     75,
+     122
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     710,
+     383,
+     32,
+     67
+    ],
+    "src": "prelabel#72"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00982.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00982_jpg.rf.60b756b7ab46682df559.jpg",
+  "split": "train",
+  "idx": 982,
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     560,
+     170,
+     372,
+     430
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00993.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00993_jpg.rf.f99dffa63d76ccebfb82.jpg",
+  "split": "train",
+  "idx": 993,
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     767,
+     311,
+     187,
+     225
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     287,
+     387,
+     52,
+     69
+    ],
+    "src": "prelabel#73"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_00995.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_00995_jpg.rf.41f38e62e57abdfec495.jpg",
+  "split": "train",
+  "idx": 995,
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     970.0,
+     329.5,
+     282.6,
+     251.8
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01023.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01023_jpg.rf.22e0fa00152377358d3a.jpg",
+  "split": "train",
+  "idx": 1023,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     0,
+     0,
+     537,
+     700
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01026.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01026_jpg.rf.0cc25c5f2a5d9cf27106.jpg",
+  "split": "train",
+  "idx": 1026,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     469,
+     49,
+     391,
+     503
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01032.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01032_jpg.rf.c6dc29b73539dbf8bdff.jpg",
+  "split": "train",
+  "idx": 1032,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     600,
+     145,
+     357,
+     441
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_no_star",
+    "box": [
+     396,
+     360,
+     69,
+     91
+    ],
+    "src": "prelabel#74"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01038.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01038_jpg.rf.d1d5805ea91ee4135974.jpg",
+  "split": "train",
+  "idx": 1038,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     691,
+     182,
+     377,
+     435
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_no_star",
+    "box": [
+     471,
+     382,
+     61,
+     84
+    ],
+    "src": "prelabel#75"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01044.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01044_jpg.rf.ab5d4f02039368d4db1b.jpg",
+  "split": "train",
+  "idx": 1044,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     552,
+     365,
+     82,
+     100
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     892,
+     406,
+     38,
+     54
+    ],
+    "src": "prelabel#76"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     457,
+     377,
+     38,
+     48
+    ],
+    "src": "prelabel#77"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     424,
+     375,
+     28,
+     46
+    ],
+    "src": "round2#36"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01051.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01051_jpg.rf.917f4a5315b537bdf4ae.jpg",
+  "split": "valid",
+  "idx": 1051,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     232,
+     300,
+     176,
+     171
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     757,
+     396,
+     43,
+     58
+    ],
+    "src": "prelabel#78"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01056.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01056_jpg.rf.0861aea9a41284f6698d.jpg",
+  "split": "train",
+  "idx": 1056,
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     716,
+     317,
+     149,
+     188
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     0,
+     337,
+     67,
+     102
+    ],
+    "src": "prelabel#79"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     601,
+     369,
+     27,
+     56
+    ],
+    "src": "prelabel#80"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01069.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01069_jpg.rf.9b149e09b0611ac2f82f.jpg",
+  "split": "train",
+  "idx": 1069,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     603,
+     378,
+     65,
+     83
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01071.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01071_jpg.rf.dcc13ed1fba6deed1d9d.jpg",
+  "split": "train",
+  "idx": 1071,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     578,
+     373,
+     68,
+     85
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01143.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01143_jpg.rf.710f2bed76613c5a6601.jpg",
+  "split": "valid",
+  "idx": 1143,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1128,
+     375,
+     119,
+     95
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01152.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01152_jpg.rf.cd2338856a8d0e3a1734.jpg",
+  "split": "train",
+  "idx": 1152,
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     653,
+     267,
+     256,
+     313
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     605,
+     399,
+     39,
+     64
+    ],
+    "src": "prelabel#81"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     501,
+     415,
+     21,
+     39
+    ],
+    "src": "round2#14"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     170,
+     341,
+     64,
+     70
+    ],
+    "src": "round2#43"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01153.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_01153_jpg.rf.ac753e866ca3b547e511.jpg",
+  "split": "test",
+  "idx": 1153,
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     556,
+     214,
+     336,
+     412
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     539,
+     388,
+     44,
+     68
+    ],
+    "src": "prelabel#82"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     429,
+     404,
+     25,
+     38
+    ],
+    "src": "prelabel#83"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1,
+     316,
+     76,
+     73
+    ],
+    "src": "round2#31"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01154.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01154_jpg.rf.c56431c6d39aa576c67b.jpg",
+  "split": "train",
+  "idx": 1154,
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     490,
+     171,
+     395,
+     489
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     503,
+     380,
+     46,
+     71
+    ],
+    "src": "prelabel#84"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     390,
+     396,
+     30,
+     41
+    ],
+    "src": "prelabel#85"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01160.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01160_jpg.rf.de7a743a8d5c2d32ccbd.jpg",
+  "split": "train",
+  "idx": 1160,
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     741,
+     315,
+     209,
+     248
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     675,
+     413,
+     36,
+     62
+    ],
+    "src": "prelabel#86"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01164.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01164_jpg.rf.87d397f196145bdd06b1.jpg",
+  "split": "valid",
+  "idx": 1164,
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     346,
+     70,
+     716,
+     649
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     333,
+     411,
+     36,
+     44
+    ],
+    "src": "prelabel#87"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01170.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01170_jpg.rf.215c247f0e3959b0ef68.jpg",
+  "split": "train",
+  "idx": 1170,
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     799,
+     297,
+     203,
+     241
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     726,
+     397,
+     35,
+     61
+    ],
+    "src": "prelabel#88"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     355,
+     356,
+     62,
+     73
+    ],
+    "src": "round2#21"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     624,
+     412,
+     16,
+     37
+    ],
+    "src": "round2#41"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01173.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01173_jpg.rf.d75d668f26ee1c20b154.jpg",
+  "split": "valid",
+  "idx": 1173,
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     1054,
+     226,
+     225,
+     318
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     911,
+     379,
+     42,
+     64
+    ],
+    "src": "prelabel#89"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01180.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01180_jpg.rf.459cc9493dd5ae45a664.jpg",
+  "split": "train",
+  "idx": 1180,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     602,
+     354,
+     61,
+     78
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1063,
+     389,
+     67,
+     87
+    ],
+    "src": "prelabel#90"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1246,
+     419,
+     34,
+     56
+    ],
+    "src": "prelabel#91"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01196.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01196_jpg.rf.6f7b1a9555f4546b74f9.jpg",
+  "split": "train",
+  "idx": 1196,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     201,
+     0,
+     541,
+     386
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     956,
+     383,
+     56,
+     65
+    ],
+    "src": "prelabel#92"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01197.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01197_jpg.rf.4b64bb0db7d794596684.jpg",
+  "split": "valid",
+  "idx": 1197,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     380,
+     0,
+     392,
+     397
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     992,
+     379,
+     61,
+     65
+    ],
+    "src": "prelabel#93"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01201.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01201_jpg.rf.2288f9c025e4fbdff3e2.jpg",
+  "split": "train",
+  "idx": 1201,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     696,
+     227,
+     185,
+     207
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     1194,
+     405,
+     85,
+     73
+    ],
+    "src": "prelabel#94"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01208.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_01208_jpg.rf.c487abdbb19878d3d497.jpg",
+  "split": "test",
+  "idx": 1208,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     595,
+     155,
+     252,
+     286
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     1092,
+     415,
+     75,
+     70
+    ],
+    "src": "prelabel#95"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01227.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01227_jpg.rf.461bafb5470988761bcb.jpg",
+  "split": "train",
+  "idx": 1227,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     791,
+     383,
+     39,
+     58
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01230.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01230_jpg.rf.c01eda6808556e0bf613.jpg",
+  "split": "train",
+  "idx": 1230,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     779,
+     130,
+     237,
+     283
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     620,
+     380,
+     29,
+     49
+    ],
+    "src": "prelabel#96"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01239.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01239_jpg.rf.9b250dce280279667b88.jpg",
+  "split": "train",
+  "idx": 1239,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     550,
+     146,
+     218,
+     264
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     437,
+     375,
+     31,
+     54
+    ],
+    "src": "prelabel#97"
+   }
+  ],
+  "drop": true,
+  "drop_reason": "round2#35: unreadable board in frame"
+ },
+ {
+  "name": "arena_A1_01244.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01244_jpg.rf.182a8a456d57154c4ef5.jpg",
+  "split": "train",
+  "idx": 1244,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     748,
+     250,
+     139,
+     175
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     616,
+     395,
+     28,
+     46
+    ],
+    "src": "prelabel#98"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1042,
+     389,
+     46,
+     75
+    ],
+    "src": "prelabel#99"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01245.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01245_jpg.rf.0c28ea209e6c12a2f159.jpg",
+  "split": "train",
+  "idx": 1245,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     749,
+     238,
+     142,
+     180
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     616,
+     389,
+     26,
+     45
+    ],
+    "src": "prelabel#100"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1047,
+     379,
+     45,
+     75
+    ],
+    "src": "prelabel#101"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01249.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01249_jpg.rf.e3ffcea450f7da3a042e.jpg",
+  "split": "train",
+  "idx": 1249,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     683,
+     164,
+     196,
+     242
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     542,
+     378,
+     29,
+     50
+    ],
+    "src": "prelabel#102"
+   }
+  ],
+  "drop": true,
+  "drop_reason": "round2#30: unreadable board in frame"
+ },
+ {
+  "name": "arena_A1_01259.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01259_jpg.rf.a7ac476bc2f97b189670.jpg",
+  "split": "train",
+  "idx": 1259,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     1035,
+     386,
+     53,
+     81
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     894,
+     405,
+     34,
+     46
+    ],
+    "src": "prelabel#103"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     639,
+     383,
+     36,
+     61
+    ],
+    "src": "prelabel#104"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01261.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01261_jpg.rf.425fa7b28d74879d86ce.jpg",
+  "split": "train",
+  "idx": 1261,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     970,
+     398,
+     55,
+     87
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     551,
+     388,
+     41,
+     69
+    ],
+    "src": "prelabel#105"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     834,
+     418,
+     23,
+     48
+    ],
+    "src": "round2#24"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01262.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01262_jpg.rf.21328f441f23675e7362.jpg",
+  "split": "train",
+  "idx": 1262,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     912,
+     385,
+     57,
+     89
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     469,
+     371,
+     49,
+     80
+    ],
+    "src": "prelabel#106"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01263.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01263_jpg.rf.593b9d4f3ca80855a99b.jpg",
+  "split": "train",
+  "idx": 1263,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     356,
+     348,
+     62,
+     91
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     842,
+     367,
+     61,
+     90
+    ],
+    "src": "prelabel#107"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1191,
+     350,
+     89,
+     136
+    ],
+    "src": "prelabel#108"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01264.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01264_jpg.rf.78f1b399ffaa99205335.jpg",
+  "split": "train",
+  "idx": 1264,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1122,
+     338,
+     133,
+     145
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     202,
+     334,
+     82,
+     107
+    ],
+    "src": "prelabel#109"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     771,
+     360,
+     63,
+     96
+    ],
+    "src": "prelabel#110"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01265.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01265_jpg.rf.00cf0f7aef8099e0674c.jpg",
+  "split": "train",
+  "idx": 1265,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1018,
+     355,
+     112,
+     150
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     667,
+     370,
+     68,
+     101
+    ],
+    "src": "prelabel#111"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     493,
+     392,
+     47,
+     51
+    ],
+    "src": "prelabel#112"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01266.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01266_jpg.rf.9a9044f8be937ed81e7b.jpg",
+  "split": "train",
+  "idx": 1266,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     937,
+     353,
+     105,
+     157
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     556,
+     367,
+     79,
+     115
+    ],
+    "src": "prelabel#113"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     365,
+     388,
+     56,
+     60
+    ],
+    "src": "prelabel#114"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01270.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01270_jpg.rf.5380d73f349dce233615.jpg",
+  "split": "train",
+  "idx": 1270,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     845,
+     333,
+     95,
+     173
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     407,
+     342,
+     98,
+     140
+    ],
+    "src": "prelabel#115"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     163,
+     371,
+     81,
+     78
+    ],
+    "src": "prelabel#116"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01272.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01272_jpg.rf.83e3cc494e0df3a0474d.jpg",
+  "split": "train",
+  "idx": 1272,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     840,
+     369,
+     76,
+     134
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     279,
+     382,
+     49,
+     66
+    ],
+    "src": "prelabel#117"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     495,
+     367,
+     78,
+     111
+    ],
+    "src": "prelabel#118"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01273.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01273_jpg.rf.55bb24458c8c4392e7d2.jpg",
+  "split": "train",
+  "idx": 1273,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     869,
+     372,
+     73,
+     124
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     548,
+     374,
+     70,
+     98
+    ],
+    "src": "prelabel#119"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01274.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_01274_jpg.rf.9c812c3fe3306626bb8c.jpg",
+  "split": "test",
+  "idx": 1274,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     856,
+     370,
+     70,
+     124
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     536,
+     371,
+     73,
+     99
+    ],
+    "src": "prelabel#120"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01275.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01275_jpg.rf.7833a75eeff3e5ff62a5.jpg",
+  "split": "train",
+  "idx": 1275,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     390,
+     347,
+     94,
+     116
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     752,
+     366,
+     64,
+     119
+    ],
+    "src": "prelabel#121"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     123,
+     356,
+     79,
+     72
+    ],
+    "src": "prelabel#122"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01276.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01276_jpg.rf.1de6d95758ac698cd922.jpg",
+  "split": "train",
+  "idx": 1276,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     210,
+     315,
+     130,
+     140
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     656,
+     346,
+     69,
+     133
+    ],
+    "src": "prelabel#123"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1169,
+     405,
+     42,
+     88
+    ],
+    "src": "prelabel#124"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01277.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01277_jpg.rf.6a85c29c49b40ac74fe9.jpg",
+  "split": "train",
+  "idx": 1277,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     16,
+     289,
+     174,
+     172
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     579,
+     333,
+     72,
+     142
+    ],
+    "src": "prelabel#125"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1058,
+     394,
+     46,
+     84
+    ],
+    "src": "round2#7"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01278.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01278_jpg.rf.541c0d491f3f9c8d83be.jpg",
+  "split": "train",
+  "idx": 1278,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     37,
+     318,
+     158,
+     166
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     579,
+     345,
+     72,
+     136
+    ],
+    "src": "prelabel#126"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1050,
+     389,
+     38,
+     75
+    ],
+    "src": "prelabel#127"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01279.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01279_jpg.rf.1d25d872d7f351a4b367.jpg",
+  "split": "train",
+  "idx": 1279,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     44,
+     324,
+     156,
+     156
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     553,
+     344,
+     70,
+     128
+    ],
+    "src": "prelabel#128"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01281.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01281_jpg.rf.0b813c53ce74cb43d68d.jpg",
+  "split": "train",
+  "idx": 1281,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     1091,
+     187,
+     177,
+     234
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     33,
+     328,
+     109,
+     162
+    ],
+    "src": "prelabel#129"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01282.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01282_jpg.rf.f8f3a362068fd55a4bf9.jpg",
+  "split": "train",
+  "idx": 1282,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     986,
+     210,
+     159,
+     224
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01284.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01284_jpg.rf.e0b7113500577a23e9ea.jpg",
+  "split": "train",
+  "idx": 1284,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     800,
+     153,
+     184,
+     270
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01286.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01286_jpg.rf.bc84ff0b8987e663d815.jpg",
+  "split": "valid",
+  "idx": 1286,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     719,
+     77,
+     229,
+     319
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01287.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01287_jpg.rf.76d44c9ea960de6fb992.jpg",
+  "split": "train",
+  "idx": 1287,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     754,
+     121,
+     196,
+     289
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01288.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01288_jpg.rf.b3ce9c5372831472065b.jpg",
+  "split": "train",
+  "idx": 1288,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     810,
+     188,
+     165,
+     243
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01290.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_01290_jpg.rf.8e6999de3565f27590bd.jpg",
+  "split": "test",
+  "idx": 1290,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     892,
+     255,
+     127,
+     192
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     343,
+     397,
+     30,
+     65
+    ],
+    "src": "round2#18"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01295.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01295_jpg.rf.a22dae98cb7bdcc7001e.jpg",
+  "split": "valid",
+  "idx": 1295,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     850,
+     180,
+     151,
+     224
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     228,
+     359,
+     33,
+     75
+    ],
+    "src": "round2#3"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01304.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01304_jpg.rf.acd6cbb4a9db62213b3e.jpg",
+  "split": "train",
+  "idx": 1304,
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     1154,
+     191,
+     125,
+     214
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     193,
+     336,
+     77,
+     134
+    ],
+    "src": "prelabel#130"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     602,
+     385,
+     22,
+     56
+    ],
+    "src": "round2#28"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01305.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01305_jpg.rf.029fa379bbde6268d27a.jpg",
+  "split": "train",
+  "idx": 1305,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     139,
+     311,
+     92,
+     165
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     594,
+     386,
+     21,
+     57
+    ],
+    "src": "round2#26"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1185,
+     199,
+     95,
+     245
+    ],
+    "src": "round2#46"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01314.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01314_jpg.rf.1aebb09724aa5d3f6f5d.jpg",
+  "split": "train",
+  "idx": 1314,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     371,
+     319,
+     93,
+     165
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     852,
+     381,
+     26,
+     69
+    ],
+    "src": "prelabel#131"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01317.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01317_jpg.rf.bc424beff2f1d87e6d2b.jpg",
+  "split": "train",
+  "idx": 1317,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     136,
+     219,
+     207,
+     303
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     901,
+     379,
+     39,
+     82
+    ],
+    "src": "prelabel#132"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01321.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01321_jpg.rf.65ca148b1ade311eaab0.jpg",
+  "split": "valid",
+  "idx": 1321,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     466,
+     265,
+     149,
+     222
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01324.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01324_jpg.rf.b0820d0c44e0f2674e43.jpg",
+  "split": "train",
+  "idx": 1324,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     588,
+     274,
+     164,
+     252
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     2,
+     378,
+     71,
+     85
+    ],
+    "src": "prelabel#133"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01328.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01328_jpg.rf.4cdf4c1fc065005ed58b.jpg",
+  "split": "train",
+  "idx": 1328,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     400,
+     47,
+     379,
+     642
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01331.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01331_jpg.rf.ecf0b827ae22c47cf1db.jpg",
+  "split": "train",
+  "idx": 1331,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     667,
+     249,
+     189,
+     279
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     145,
+     367,
+     72,
+     71
+    ],
+    "src": "prelabel#134"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01334.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01334_jpg.rf.38d05d0ad67304c4e82e.jpg",
+  "split": "train",
+  "idx": 1334,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     805,
+     304,
+     163,
+     205
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     382,
+     397,
+     46,
+     59
+    ],
+    "src": "prelabel#135"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     471,
+     365,
+     44,
+     112
+    ],
+    "src": "prelabel#136"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01337.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01337_jpg.rf.2a1bd008bd930b297cc2.jpg",
+  "split": "valid",
+  "idx": 1337,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     807,
+     198,
+     249,
+     354
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     244,
+     363,
+     68,
+     74
+    ],
+    "src": "prelabel#137"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01340.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01340_jpg.rf.da0571da7fea6afe44de.jpg",
+  "split": "train",
+  "idx": 1340,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     934,
+     249,
+     291,
+     279
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01342.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01342_jpg.rf.c0790cd2213c953e1bb2.jpg",
+  "split": "train",
+  "idx": 1342,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     1054,
+     281,
+     124,
+     223
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     868,
+     383,
+     51,
+     63
+    ],
+    "src": "prelabel#138"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01343.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01343_jpg.rf.4fa8d1e06deba546576f.jpg",
+  "split": "train",
+  "idx": 1343,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     893,
+     378,
+     55,
+     71
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1170,
+     276,
+     110,
+     247
+    ],
+    "src": "prelabel#139"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01344.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01344_jpg.rf.b6d4f4de88496c9b9239.jpg",
+  "split": "train",
+  "idx": 1344,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     115,
+     313,
+     162,
+     149
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     820,
+     378,
+     56,
+     71
+    ],
+    "src": "prelabel#140"
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1141,
+     264,
+     139,
+     271
+    ],
+    "src": "prelabel#141"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01345.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01345_jpg.rf.2a9e4a3c2f409d54e76c.jpg",
+  "split": "valid",
+  "idx": 1345,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     742,
+     373,
+     58,
+     73
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1128,
+     227,
+     152,
+     337
+    ],
+    "src": "prelabel#142"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01347.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01347_jpg.rf.25dac4cb82a162269dab.jpg",
+  "split": "train",
+  "idx": 1347,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     625,
+     398,
+     62,
+     83
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1087,
+     130,
+     193,
+     524
+    ],
+    "src": "prelabel#143"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01348.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01348_jpg.rf.74fd4691252e3e68b115.jpg",
+  "split": "valid",
+  "idx": 1348,
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     607,
+     382,
+     63,
+     84
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01350.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01350_jpg.rf.01f776bc6bbd48045206.jpg",
+  "split": "valid",
+  "idx": 1350,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     1031,
+     165,
+     248,
+     413
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     633,
+     368,
+     59,
+     76
+    ],
+    "src": "prelabel#144"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01351.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01351_jpg.rf.320b9efb7755b5467cfd.jpg",
+  "split": "train",
+  "idx": 1351,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     991,
+     202,
+     266,
+     357
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     660,
+     373,
+     50,
+     72
+    ],
+    "src": "prelabel#145"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01353.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_01353_jpg.rf.8db0718486cf1c03a762.jpg",
+  "split": "test",
+  "idx": 1353,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     990,
+     246,
+     213,
+     298
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     686,
+     383,
+     52,
+     69
+    ],
+    "src": "prelabel#146"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01356.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_01356_jpg.rf.913c586287adf9d7d72a.jpg",
+  "split": "test",
+  "idx": 1356,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     824,
+     249,
+     170,
+     248
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     552,
+     363,
+     56,
+     69
+    ],
+    "src": "prelabel#147"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01358.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01358_jpg.rf.725b3aad6d2ced4f1ced.jpg",
+  "split": "valid",
+  "idx": 1358,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     699,
+     269,
+     146,
+     232
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     420,
+     369,
+     59,
+     72
+    ],
+    "src": "prelabel#148"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01361.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01361_jpg.rf.c627fa8e1c916b9a3815.jpg",
+  "split": "valid",
+  "idx": 1361,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     599,
+     187,
+     250,
+     397
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     269,
+     360,
+     86,
+     98
+    ],
+    "src": "prelabel#149"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01364.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01364_jpg.rf.597bb887e62597953cca.jpg",
+  "split": "valid",
+  "idx": 1364,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     498,
+     80,
+     375,
+     635
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     154,
+     362,
+     107,
+     108
+    ],
+    "src": "prelabel#150"
+   },
+   {
+    "cls": "normal_no_star",
+    "box": [
+     301,
+     373,
+     22,
+     98
+    ],
+    "src": "prelabel#151"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01368.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01368_jpg.rf.1864ff7de80b6dfee81c.jpg",
+  "split": "train",
+  "idx": 1368,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     550,
+     147,
+     307,
+     511
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     206,
+     375,
+     95,
+     103
+    ],
+    "src": "prelabel#152"
+   }
+  ],
+  "drop": true,
+  "drop_reason": "round2#48: unreadable board in frame"
+ },
+ {
+  "name": "arena_A1_01371.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01371_jpg.rf.f90dae52e58280f7673d.jpg",
+  "split": "train",
+  "idx": 1371,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     688,
+     229,
+     201,
+     324
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     377,
+     373,
+     69,
+     81
+    ],
+    "src": "prelabel#153"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01372.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01372_jpg.rf.d6d2e03cd027678001a3.jpg",
+  "split": "train",
+  "idx": 1372,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     743,
+     260,
+     173,
+     271
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     450,
+     375,
+     62,
+     77
+    ],
+    "src": "prelabel#154"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01374.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01374_jpg.rf.f91e678c504594c25325.jpg",
+  "split": "train",
+  "idx": 1374,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     785,
+     270,
+     158,
+     244
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     507,
+     374,
+     53,
+     72
+    ],
+    "src": "prelabel#155"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01376.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01376_jpg.rf.50c2f2ad65595537a1e7.jpg",
+  "split": "train",
+  "idx": 1376,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     815,
+     237,
+     179,
+     281
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     522,
+     374,
+     56,
+     73
+    ],
+    "src": "prelabel#156"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01377.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01377_jpg.rf.a78ffdc8b1ae05b98d3a.jpg",
+  "split": "valid",
+  "idx": 1377,
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     1012,
+     180,
+     267,
+     356
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01378.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01378_jpg.rf.9acd52221de41ee1e148.jpg",
+  "split": "train",
+  "idx": 1378,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     265,
+     303,
+     146,
+     135
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01379.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01379_jpg.rf.2c8eef3fade634d75b58.jpg",
+  "split": "train",
+  "idx": 1379,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     487,
+     306,
+     91,
+     115
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1215,
+     321,
+     65,
+     103
+    ],
+    "src": "prelabel#157"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01380.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01380_jpg.rf.9891d56c8fcda24c0b3f.jpg",
+  "split": "train",
+  "idx": 1380,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     453,
+     322,
+     97,
+     121
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1197,
+     343,
+     82,
+     107
+    ],
+    "src": "prelabel#158"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01381.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01381_jpg.rf.d2f9dc91f1024b2575ba.jpg",
+  "split": "train",
+  "idx": 1381,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     412,
+     322,
+     106,
+     131
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1189,
+     342,
+     89,
+     108
+    ],
+    "src": "prelabel#159"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01398.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01398_jpg.rf.6b2ae8b280e2171c58e4.jpg",
+  "split": "valid",
+  "idx": 1398,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     475,
+     309,
+     149,
+     179
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01402.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01402_jpg.rf.4998b28b9610e7e43479.jpg",
+  "split": "valid",
+  "idx": 1402,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     287,
+     254,
+     234,
+     254
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01406.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01406_jpg.rf.dd0846ee4aee135383c7.jpg",
+  "split": "train",
+  "idx": 1406,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     587,
+     272,
+     196,
+     245
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01408.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01408_jpg.rf.7c41d548d82aabd4ceff.jpg",
+  "split": "train",
+  "idx": 1408,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     422,
+     262,
+     236,
+     274
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01409.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01409_jpg.rf.1f7a111790604bd2b04c.jpg",
+  "split": "train",
+  "idx": 1409,
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     0,
+     171,
+     395,
+     452
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01421.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_01421_jpg.rf.55880aab73a2cb6837f3.jpg",
+  "split": "test",
+  "idx": 1421,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     0,
+     86,
+     202,
+     343
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01423.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01423_jpg.rf.8fa2fc9c4af2bf923659.jpg",
+  "split": "train",
+  "idx": 1423,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     103,
+     134,
+     347,
+     359
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01427.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01427_jpg.rf.e8e0afb7ae864f01172b.jpg",
+  "split": "valid",
+  "idx": 1427,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     76,
+     194,
+     329,
+     350
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01433.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_01433_jpg.rf.af1c4608e344f0c83efe.jpg",
+  "split": "test",
+  "idx": 1433,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     496,
+     229,
+     194,
+     248
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01434.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01434_jpg.rf.596ebbf944e85efa23fa.jpg",
+  "split": "train",
+  "idx": 1434,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     693,
+     247,
+     172,
+     220
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     499,
+     350,
+     35,
+     48
+    ],
+    "src": "round2#20"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01436.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01436_jpg.rf.d58d915aaa64a0610004.jpg",
+  "split": "train",
+  "idx": 1436,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     738,
+     262,
+     156,
+     201
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     0,
+     304,
+     67,
+     129
+    ],
+    "src": "prelabel#160"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     541,
+     352,
+     32,
+     47
+    ],
+    "src": "prelabel#161"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     201,
+     364,
+     28,
+     44
+    ],
+    "src": "round2#2"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01441.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01441_jpg.rf.05db7d4a25813d23a4d2.jpg",
+  "split": "train",
+  "idx": 1441,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     637,
+     273,
+     154,
+     208
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1,
+     361,
+     42,
+     51
+    ],
+    "src": "prelabel#162"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1,
+     359,
+     44,
+     116
+    ],
+    "src": "prelabel#163"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     439,
+     357,
+     34,
+     52
+    ],
+    "src": "prelabel#164"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01448.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01448_jpg.rf.d9c1b64ba26b4d618d40.jpg",
+  "split": "valid",
+  "idx": 1448,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     555,
+     215,
+     129,
+     168
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     331,
+     259,
+     41,
+     53
+    ],
+    "src": "round2#39"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01449.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01449_jpg.rf.95fa61dbddd0840f5fe7.jpg",
+  "split": "train",
+  "idx": 1449,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     481,
+     284,
+     119,
+     158
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     219,
+     337,
+     47,
+     55
+    ],
+    "src": "round2#10"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01454.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01454_jpg.rf.04e58592e4aa837152f4.jpg",
+  "split": "train",
+  "idx": 1454,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     560,
+     332,
+     106,
+     141
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     319,
+     373,
+     38,
+     49
+    ],
+    "src": "prelabel#165"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01457.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01457_jpg.rf.b366a3e2bbbb324d35ee.jpg",
+  "split": "train",
+  "idx": 1457,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     758,
+     346,
+     82,
+     110
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     538,
+     359,
+     35,
+     40
+    ],
+    "src": "prelabel#166"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01458.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01458_jpg.rf.1a423b4c6b9454641a58.jpg",
+  "split": "train",
+  "idx": 1458,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     796,
+     373,
+     83,
+     100
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     584,
+     398,
+     27,
+     39
+    ],
+    "src": "round2#15"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01460.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\valid\\arena_A1_01460_jpg.rf.fc8880cfb4b788e47682.jpg",
+  "split": "valid",
+  "idx": 1460,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     852,
+     381,
+     78,
+     96
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     642,
+     402,
+     28,
+     38
+    ],
+    "src": "prelabel#167"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01463.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01463_jpg.rf.69d931cb274e1e91ce43.jpg",
+  "split": "train",
+  "idx": 1463,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     710,
+     356,
+     63,
+     88
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01465.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01465_jpg.rf.a748afe5dc40bffceaad.jpg",
+  "split": "train",
+  "idx": 1465,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     618,
+     371,
+     57,
+     83
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     93,
+     334,
+     44,
+     90
+    ],
+    "src": "prelabel#168"
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     413,
+     375,
+     29,
+     36
+    ],
+    "src": "prelabel#169"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01467.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01467_jpg.rf.39651eee53e69e204888.jpg",
+  "split": "train",
+  "idx": 1467,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     684,
+     382,
+     51,
+     71
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": true,
+  "drop_reason": "round2#34: unreadable board in frame"
+ },
+ {
+  "name": "arena_A1_01470.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_01470_jpg.rf.41db49d4831919ab2da8.jpg",
+  "split": "test",
+  "idx": 1470,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     780,
+     399,
+     52,
+     68
+    ],
+    "src": "groupmate"
+   },
+   {
+    "cls": "threat",
+    "box": [
+     331,
+     413,
+     28,
+     33
+    ],
+    "src": "prelabel#170"
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     412,
+     393,
+     25,
+     65
+    ],
+    "src": "round2#38"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01481.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\train\\arena_A1_01481_jpg.rf.252190d1ddd306dd3f38.jpg",
+  "split": "train",
+  "idx": 1481,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     127,
+     351,
+     87,
+     87
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ },
+ {
+  "name": "arena_A1_01482.jpg",
+  "file": "C:\\Users\\user\\Downloads\\Arena Poster Recognition-Unique Arena Frames- Job 2.coco\\test\\arena_A1_01482_jpg.rf.3ab0970adb51b1862b6a.jpg",
+  "split": "test",
+  "idx": 1482,
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     0,
+     341,
+     92,
+     94
+    ],
+    "src": "groupmate"
+   }
+  ],
+  "drop": false
+ }
+]

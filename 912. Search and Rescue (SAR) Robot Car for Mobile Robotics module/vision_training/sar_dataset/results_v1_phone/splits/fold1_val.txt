@@ -1,0 +1,17 @@
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_056s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/05_A_hostage-color_t1s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/04_A_man-green-star-cone_t5s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_050s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/06_A_hostage-bw-behind-map-box_t1s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_042s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_054s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_062s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/05_A_hostage-color_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/04_A_man-green-star-cone_t1s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/06_A_hostage-bw-behind-map-box_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_127s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_037s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_049s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/04_A_man-green-star-cone_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/none_A_130s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/none_A_133s.jpg

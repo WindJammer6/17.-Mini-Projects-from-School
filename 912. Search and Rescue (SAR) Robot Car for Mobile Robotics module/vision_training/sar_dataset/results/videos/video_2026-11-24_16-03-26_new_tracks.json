@@ -1,0 +1,1235 @@
+{
+ "stats": {
+  "frames": 981,
+  "frac_frames_with_box": 0.688,
+  "mean_boxes_per_frame": 1.27,
+  "tracks": 68,
+  "tracks_ge10_frames": 29
+ },
+ "tracks": {
+  "1": {
+   "class": "normal_survivor",
+   "vote_share": 0.99,
+   "probs": {
+    "normal_survivor": 0.99,
+    "injured": 0.0,
+    "threat": 0.01,
+    "hostage": 0.0
+   },
+   "frames": 29,
+   "mean_det_conf": 0.88,
+   "t": [
+    0.0,
+    1.3
+   ],
+   "max_box_h_px": 116,
+   "star": "green"
+  },
+  "2": {
+   "class": "threat",
+   "vote_share": 0.67,
+   "probs": {
+    "normal_survivor": 0.07,
+    "injured": 0.11,
+    "threat": 0.67,
+    "hostage": 0.16
+   },
+   "frames": 93,
+   "mean_det_conf": 0.89,
+   "t": [
+    0.5,
+    3.5
+   ],
+   "max_box_h_px": 96,
+   "star": null
+  },
+  "3": {
+   "class": "normal_survivor",
+   "vote_share": 0.72,
+   "probs": {
+    "normal_survivor": 0.72,
+    "injured": 0.05,
+    "threat": 0.15,
+    "hostage": 0.08
+   },
+   "frames": 1,
+   "mean_det_conf": 0.34,
+   "t": [
+    1.7,
+    1.7
+   ],
+   "max_box_h_px": 100,
+   "star": null
+  },
+  "4": {
+   "class": "hostage",
+   "vote_share": 0.63,
+   "probs": {
+    "normal_survivor": 0.31,
+    "injured": 0.01,
+    "threat": 0.05,
+    "hostage": 0.63
+   },
+   "frames": 1,
+   "mean_det_conf": 0.32,
+   "t": [
+    1.9,
+    1.9
+   ],
+   "max_box_h_px": 47,
+   "star": null
+  },
+  "5": {
+   "class": "threat",
+   "vote_share": 0.44,
+   "probs": {
+    "normal_survivor": 0.33,
+    "injured": 0.02,
+    "threat": 0.44,
+    "hostage": 0.21
+   },
+   "frames": 3,
+   "mean_det_conf": 0.84,
+   "t": [
+    2.4,
+    2.5
+   ],
+   "max_box_h_px": 49,
+   "star": null
+  },
+  "6": {
+   "class": "normal_survivor",
+   "vote_share": 0.84,
+   "probs": {
+    "normal_survivor": 0.84,
+    "injured": 0.0,
+    "threat": 0.05,
+    "hostage": 0.11
+   },
+   "frames": 60,
+   "mean_det_conf": 0.87,
+   "t": [
+    2.6,
+    4.6
+   ],
+   "max_box_h_px": 76,
+   "star": "red"
+  },
+  "7": {
+   "class": "threat",
+   "vote_share": 0.56,
+   "probs": {
+    "normal_survivor": 0.1,
+    "injured": 0.25,
+    "threat": 0.56,
+    "hostage": 0.09
+   },
+   "frames": 46,
+   "mean_det_conf": 0.9,
+   "t": [
+    4.0,
+    5.5
+   ],
+   "max_box_h_px": 111,
+   "star": "red"
+  },
+  "8": {
+   "class": "normal_survivor",
+   "vote_share": 0.78,
+   "probs": {
+    "normal_survivor": 0.78,
+    "injured": 0.0,
+    "threat": 0.02,
+    "hostage": 0.2
+   },
+   "frames": 24,
+   "mean_det_conf": 0.87,
+   "t": [
+    4.9,
+    5.7
+   ],
+   "max_box_h_px": 76,
+   "star": "red"
+  },
+  "9": {
+   "class": "normal_survivor",
+   "vote_share": 0.74,
+   "probs": {
+    "normal_survivor": 0.74,
+    "injured": 0.08,
+    "threat": 0.14,
+    "hostage": 0.04
+   },
+   "frames": 5,
+   "mean_det_conf": 0.66,
+   "t": [
+    6.3,
+    6.5
+   ],
+   "max_box_h_px": 118,
+   "star": null
+  },
+  "10": {
+   "class": "normal_survivor",
+   "vote_share": 0.82,
+   "probs": {
+    "normal_survivor": 0.82,
+    "injured": 0.0,
+    "threat": 0.07,
+    "hostage": 0.1
+   },
+   "frames": 21,
+   "mean_det_conf": 0.82,
+   "t": [
+    6.4,
+    7.1
+   ],
+   "max_box_h_px": 79,
+   "star": "red"
+  },
+  "11": {
+   "class": "hostage",
+   "vote_share": 0.81,
+   "probs": {
+    "normal_survivor": 0.12,
+    "injured": 0.01,
+    "threat": 0.06,
+    "hostage": 0.81
+   },
+   "frames": 47,
+   "mean_det_conf": 0.87,
+   "t": [
+    7.4,
+    9.0
+   ],
+   "max_box_h_px": 403,
+   "star": "none"
+  },
+  "12": {
+   "class": "normal_survivor",
+   "vote_share": 0.9,
+   "probs": {
+    "normal_survivor": 0.9,
+    "injured": 0.01,
+    "threat": 0.07,
+    "hostage": 0.02
+   },
+   "frames": 49,
+   "mean_det_conf": 0.86,
+   "t": [
+    7.9,
+    9.5
+   ],
+   "max_box_h_px": 118,
+   "star": "red"
+  },
+  "13": {
+   "class": "normal_survivor",
+   "vote_share": 0.85,
+   "probs": {
+    "normal_survivor": 0.85,
+    "injured": 0.04,
+    "threat": 0.08,
+    "hostage": 0.02
+   },
+   "frames": 59,
+   "mean_det_conf": 0.85,
+   "t": [
+    8.1,
+    10.0
+   ],
+   "max_box_h_px": 168,
+   "star": "yellow"
+  },
+  "14": {
+   "class": "threat",
+   "vote_share": 0.88,
+   "probs": {
+    "normal_survivor": 0.06,
+    "injured": 0.02,
+    "threat": 0.88,
+    "hostage": 0.04
+   },
+   "frames": 67,
+   "mean_det_conf": 0.83,
+   "t": [
+    8.1,
+    10.3
+   ],
+   "max_box_h_px": 157,
+   "star": null
+  },
+  "15": {
+   "class": "threat",
+   "vote_share": 0.68,
+   "probs": {
+    "normal_survivor": 0.1,
+    "injured": 0.08,
+    "threat": 0.68,
+    "hostage": 0.14
+   },
+   "frames": 2,
+   "mean_det_conf": 0.39,
+   "t": [
+    8.2,
+    8.5
+   ],
+   "max_box_h_px": 33,
+   "star": null
+  },
+  "16": {
+   "class": "threat",
+   "vote_share": 0.69,
+   "probs": {
+    "normal_survivor": 0.06,
+    "injured": 0.18,
+    "threat": 0.69,
+    "hostage": 0.08
+   },
+   "frames": 6,
+   "mean_det_conf": 0.47,
+   "t": [
+    8.8,
+    9.0
+   ],
+   "max_box_h_px": 35,
+   "star": null
+  },
+  "17": {
+   "class": "threat",
+   "vote_share": 0.76,
+   "probs": {
+    "normal_survivor": 0.03,
+    "injured": 0.13,
+    "threat": 0.76,
+    "hostage": 0.07
+   },
+   "frames": 2,
+   "mean_det_conf": 0.34,
+   "t": [
+    9.2,
+    9.2
+   ],
+   "max_box_h_px": 37,
+   "star": null
+  },
+  "18": {
+   "class": "threat",
+   "vote_share": 0.65,
+   "probs": {
+    "normal_survivor": 0.06,
+    "injured": 0.18,
+    "threat": 0.65,
+    "hostage": 0.11
+   },
+   "frames": 1,
+   "mean_det_conf": 0.48,
+   "t": [
+    9.4,
+    9.4
+   ],
+   "max_box_h_px": 36,
+   "star": null
+  },
+  "19": {
+   "class": "threat",
+   "vote_share": 0.56,
+   "probs": {
+    "normal_survivor": 0.04,
+    "injured": 0.27,
+    "threat": 0.56,
+    "hostage": 0.13
+   },
+   "frames": 1,
+   "mean_det_conf": 0.31,
+   "t": [
+    9.6,
+    9.6
+   ],
+   "max_box_h_px": 36,
+   "star": null
+  },
+  "20": {
+   "class": "threat",
+   "vote_share": 0.55,
+   "probs": {
+    "normal_survivor": 0.15,
+    "injured": 0.17,
+    "threat": 0.55,
+    "hostage": 0.13
+   },
+   "frames": 5,
+   "mean_det_conf": 0.53,
+   "t": [
+    9.7,
+    9.8
+   ],
+   "max_box_h_px": 40,
+   "star": null
+  },
+  "21": {
+   "class": "hostage",
+   "vote_share": 0.71,
+   "probs": {
+    "normal_survivor": 0.01,
+    "injured": 0.01,
+    "threat": 0.27,
+    "hostage": 0.71
+   },
+   "frames": 11,
+   "mean_det_conf": 0.81,
+   "t": [
+    10.1,
+    10.4
+   ],
+   "max_box_h_px": 914,
+   "star": null
+  },
+  "22": {
+   "class": "normal_survivor",
+   "vote_share": 0.94,
+   "probs": {
+    "normal_survivor": 0.94,
+    "injured": 0.04,
+    "threat": 0.02,
+    "hostage": 0.0
+   },
+   "frames": 76,
+   "mean_det_conf": 0.88,
+   "t": [
+    10.1,
+    12.6
+   ],
+   "max_box_h_px": 249,
+   "star": "yellow"
+  },
+  "23": {
+   "class": "hostage",
+   "vote_share": 0.65,
+   "probs": {
+    "normal_survivor": 0.05,
+    "injured": 0.13,
+    "threat": 0.17,
+    "hostage": 0.65
+   },
+   "frames": 53,
+   "mean_det_conf": 0.89,
+   "t": [
+    10.5,
+    12.3
+   ],
+   "max_box_h_px": 109,
+   "star": null
+  },
+  "24": {
+   "class": "threat",
+   "vote_share": 0.84,
+   "probs": {
+    "normal_survivor": 0.1,
+    "injured": 0.03,
+    "threat": 0.84,
+    "hostage": 0.03
+   },
+   "frames": 68,
+   "mean_det_conf": 0.83,
+   "t": [
+    11.3,
+    13.6
+   ],
+   "max_box_h_px": 366,
+   "star": "yellow"
+  },
+  "25": {
+   "class": "normal_survivor",
+   "vote_share": 0.57,
+   "probs": {
+    "normal_survivor": 0.57,
+    "injured": 0.01,
+    "threat": 0.37,
+    "hostage": 0.05
+   },
+   "frames": 34,
+   "mean_det_conf": 0.7,
+   "t": [
+    13.8,
+    14.9
+   ],
+   "max_box_h_px": 104,
+   "star": "yellow"
+  },
+  "26": {
+   "class": "normal_survivor",
+   "vote_share": 1.0,
+   "probs": {
+    "normal_survivor": 1.0,
+    "injured": 0.0,
+    "threat": 0.0,
+    "hostage": 0.0
+   },
+   "frames": 1,
+   "mean_det_conf": 0.32,
+   "t": [
+    13.9,
+    13.9
+   ],
+   "max_box_h_px": 94,
+   "star": "yellow"
+  },
+  "27": {
+   "class": "threat",
+   "vote_share": 0.68,
+   "probs": {
+    "normal_survivor": 0.3,
+    "injured": 0.0,
+    "threat": 0.68,
+    "hostage": 0.02
+   },
+   "frames": 15,
+   "mean_det_conf": 0.82,
+   "t": [
+    15.0,
+    15.8
+   ],
+   "max_box_h_px": 109,
+   "star": "yellow"
+  },
+  "28": {
+   "class": "threat",
+   "vote_share": 0.92,
+   "probs": {
+    "normal_survivor": 0.06,
+    "injured": 0.0,
+    "threat": 0.92,
+    "hostage": 0.02
+   },
+   "frames": 8,
+   "mean_det_conf": 0.83,
+   "t": [
+    15.2,
+    15.4
+   ],
+   "max_box_h_px": 107,
+   "star": null
+  },
+  "29": {
+   "class": "normal_survivor",
+   "vote_share": 0.5,
+   "probs": {
+    "normal_survivor": 0.5,
+    "injured": 0.24,
+    "threat": 0.17,
+    "hostage": 0.08
+   },
+   "frames": 4,
+   "mean_det_conf": 0.49,
+   "t": [
+    15.2,
+    15.3
+   ],
+   "max_box_h_px": 682,
+   "star": "none"
+  },
+  "30": {
+   "class": "threat",
+   "vote_share": 0.86,
+   "probs": {
+    "normal_survivor": 0.09,
+    "injured": 0.0,
+    "threat": 0.86,
+    "hostage": 0.05
+   },
+   "frames": 46,
+   "mean_det_conf": 0.87,
+   "t": [
+    16.0,
+    17.5
+   ],
+   "max_box_h_px": 145,
+   "star": null
+  },
+  "31": {
+   "class": "normal_survivor",
+   "vote_share": 0.99,
+   "probs": {
+    "normal_survivor": 0.99,
+    "injured": 0.0,
+    "threat": 0.0,
+    "hostage": 0.0
+   },
+   "frames": 1,
+   "mean_det_conf": 0.26,
+   "t": [
+    16.3,
+    16.3
+   ],
+   "max_box_h_px": 69,
+   "star": "yellow"
+  },
+  "32": {
+   "class": "normal_survivor",
+   "vote_share": 0.68,
+   "probs": {
+    "normal_survivor": 0.68,
+    "injured": 0.15,
+    "threat": 0.12,
+    "hostage": 0.05
+   },
+   "frames": 1,
+   "mean_det_conf": 0.49,
+   "t": [
+    16.8,
+    16.8
+   ],
+   "max_box_h_px": 510,
+   "star": "yellow"
+  },
+  "33": {
+   "class": "normal_survivor",
+   "vote_share": 0.5,
+   "probs": {
+    "normal_survivor": 0.5,
+    "injured": 0.01,
+    "threat": 0.29,
+    "hostage": 0.21
+   },
+   "frames": 32,
+   "mean_det_conf": 0.83,
+   "t": [
+    17.2,
+    18.6
+   ],
+   "max_box_h_px": 117,
+   "star": "red"
+  },
+  "34": {
+   "class": "threat",
+   "vote_share": 0.67,
+   "probs": {
+    "normal_survivor": 0.13,
+    "injured": 0.03,
+    "threat": 0.67,
+    "hostage": 0.17
+   },
+   "frames": 112,
+   "mean_det_conf": 0.89,
+   "t": [
+    17.3,
+    21.3
+   ],
+   "max_box_h_px": 295,
+   "star": "red"
+  },
+  "35": {
+   "class": "normal_survivor",
+   "vote_share": 1.0,
+   "probs": {
+    "normal_survivor": 1.0,
+    "injured": 0.0,
+    "threat": 0.0,
+    "hostage": 0.0
+   },
+   "frames": 2,
+   "mean_det_conf": 0.86,
+   "t": [
+    17.4,
+    17.5
+   ],
+   "max_box_h_px": 92,
+   "star": "yellow"
+  },
+  "36": {
+   "class": "normal_survivor",
+   "vote_share": 0.93,
+   "probs": {
+    "normal_survivor": 0.93,
+    "injured": 0.02,
+    "threat": 0.04,
+    "hostage": 0.02
+   },
+   "frames": 1,
+   "mean_det_conf": 0.41,
+   "t": [
+    17.4,
+    17.4
+   ],
+   "max_box_h_px": 84,
+   "star": null
+  },
+  "37": {
+   "class": "normal_survivor",
+   "vote_share": 1.0,
+   "probs": {
+    "normal_survivor": 1.0,
+    "injured": 0.0,
+    "threat": 0.0,
+    "hostage": 0.0
+   },
+   "frames": 2,
+   "mean_det_conf": 0.89,
+   "t": [
+    17.4,
+    17.5
+   ],
+   "max_box_h_px": 87,
+   "star": "yellow"
+  },
+  "38": {
+   "class": "normal_survivor",
+   "vote_share": 0.99,
+   "probs": {
+    "normal_survivor": 0.99,
+    "injured": 0.0,
+    "threat": 0.0,
+    "hostage": 0.0
+   },
+   "frames": 2,
+   "mean_det_conf": 0.87,
+   "t": [
+    17.5,
+    17.6
+   ],
+   "max_box_h_px": 93,
+   "star": "yellow"
+  },
+  "39": {
+   "class": "normal_survivor",
+   "vote_share": 0.98,
+   "probs": {
+    "normal_survivor": 0.98,
+    "injured": 0.01,
+    "threat": 0.0,
+    "hostage": 0.0
+   },
+   "frames": 2,
+   "mean_det_conf": 0.87,
+   "t": [
+    17.5,
+    17.6
+   ],
+   "max_box_h_px": 92,
+   "star": "yellow"
+  },
+  "40": {
+   "class": "normal_survivor",
+   "vote_share": 0.98,
+   "probs": {
+    "normal_survivor": 0.98,
+    "injured": 0.01,
+    "threat": 0.0,
+    "hostage": 0.0
+   },
+   "frames": 2,
+   "mean_det_conf": 0.88,
+   "t": [
+    17.5,
+    17.6
+   ],
+   "max_box_h_px": 86,
+   "star": "yellow"
+  },
+  "41": {
+   "class": "normal_survivor",
+   "vote_share": 1.0,
+   "probs": {
+    "normal_survivor": 1.0,
+    "injured": 0.0,
+    "threat": 0.0,
+    "hostage": 0.0
+   },
+   "frames": 2,
+   "mean_det_conf": 0.88,
+   "t": [
+    17.6,
+    17.7
+   ],
+   "max_box_h_px": 86,
+   "star": "yellow"
+  },
+  "42": {
+   "class": "normal_survivor",
+   "vote_share": 0.93,
+   "probs": {
+    "normal_survivor": 0.93,
+    "injured": 0.04,
+    "threat": 0.02,
+    "hostage": 0.01
+   },
+   "frames": 19,
+   "mean_det_conf": 0.89,
+   "t": [
+    17.6,
+    18.3
+   ],
+   "max_box_h_px": 92,
+   "star": "yellow"
+  },
+  "43": {
+   "class": "normal_survivor",
+   "vote_share": 0.9,
+   "probs": {
+    "normal_survivor": 0.9,
+    "injured": 0.0,
+    "threat": 0.08,
+    "hostage": 0.01
+   },
+   "frames": 27,
+   "mean_det_conf": 0.82,
+   "t": [
+    17.6,
+    18.6
+   ],
+   "max_box_h_px": 176,
+   "star": "yellow"
+  },
+  "44": {
+   "class": "hostage",
+   "vote_share": 0.5,
+   "probs": {
+    "normal_survivor": 0.03,
+    "injured": 0.17,
+    "threat": 0.3,
+    "hostage": 0.5
+   },
+   "frames": 1,
+   "mean_det_conf": 0.8,
+   "t": [
+    17.9,
+    17.9
+   ],
+   "max_box_h_px": 40,
+   "star": null
+  },
+  "45": {
+   "class": "hostage",
+   "vote_share": 0.57,
+   "probs": {
+    "normal_survivor": 0.01,
+    "injured": 0.33,
+    "threat": 0.09,
+    "hostage": 0.57
+   },
+   "frames": 1,
+   "mean_det_conf": 0.66,
+   "t": [
+    18.0,
+    18.0
+   ],
+   "max_box_h_px": 41,
+   "star": null
+  },
+  "46": {
+   "class": "hostage",
+   "vote_share": 0.86,
+   "probs": {
+    "normal_survivor": 0.01,
+    "injured": 0.08,
+    "threat": 0.04,
+    "hostage": 0.86
+   },
+   "frames": 1,
+   "mean_det_conf": 0.65,
+   "t": [
+    18.0,
+    18.0
+   ],
+   "max_box_h_px": 43,
+   "star": null
+  },
+  "47": {
+   "class": "hostage",
+   "vote_share": 0.6,
+   "probs": {
+    "normal_survivor": 0.26,
+    "injured": 0.07,
+    "threat": 0.07,
+    "hostage": 0.6
+   },
+   "frames": 1,
+   "mean_det_conf": 0.81,
+   "t": [
+    18.0,
+    18.0
+   ],
+   "max_box_h_px": 41,
+   "star": null
+  },
+  "48": {
+   "class": "threat",
+   "vote_share": 0.52,
+   "probs": {
+    "normal_survivor": 0.42,
+    "injured": 0.01,
+    "threat": 0.52,
+    "hostage": 0.04
+   },
+   "frames": 2,
+   "mean_det_conf": 0.44,
+   "t": [
+    18.1,
+    18.5
+   ],
+   "max_box_h_px": 264,
+   "star": null
+  },
+  "49": {
+   "class": "hostage",
+   "vote_share": 0.83,
+   "probs": {
+    "normal_survivor": 0.05,
+    "injured": 0.09,
+    "threat": 0.04,
+    "hostage": 0.83
+   },
+   "frames": 1,
+   "mean_det_conf": 0.8,
+   "t": [
+    18.2,
+    18.2
+   ],
+   "max_box_h_px": 40,
+   "star": null
+  },
+  "50": {
+   "class": "normal_survivor",
+   "vote_share": 0.92,
+   "probs": {
+    "normal_survivor": 0.92,
+    "injured": 0.01,
+    "threat": 0.06,
+    "hostage": 0.01
+   },
+   "frames": 1,
+   "mean_det_conf": 0.27,
+   "t": [
+    18.2,
+    18.2
+   ],
+   "max_box_h_px": 72,
+   "star": null
+  },
+  "51": {
+   "class": "hostage",
+   "vote_share": 0.88,
+   "probs": {
+    "normal_survivor": 0.03,
+    "injured": 0.08,
+    "threat": 0.02,
+    "hostage": 0.88
+   },
+   "frames": 1,
+   "mean_det_conf": 0.82,
+   "t": [
+    18.2,
+    18.2
+   ],
+   "max_box_h_px": 41,
+   "star": null
+  },
+  "52": {
+   "class": "hostage",
+   "vote_share": 0.77,
+   "probs": {
+    "normal_survivor": 0.02,
+    "injured": 0.14,
+    "threat": 0.07,
+    "hostage": 0.77
+   },
+   "frames": 24,
+   "mean_det_conf": 0.8,
+   "t": [
+    18.3,
+    19.1
+   ],
+   "max_box_h_px": 43,
+   "star": null
+  },
+  "53": {
+   "class": "hostage",
+   "vote_share": 0.62,
+   "probs": {
+    "normal_survivor": 0.04,
+    "injured": 0.1,
+    "threat": 0.24,
+    "hostage": 0.62
+   },
+   "frames": 6,
+   "mean_det_conf": 0.6,
+   "t": [
+    19.2,
+    19.4
+   ],
+   "max_box_h_px": 46,
+   "star": null
+  },
+  "54": {
+   "class": "hostage",
+   "vote_share": 0.4,
+   "probs": {
+    "normal_survivor": 0.38,
+    "injured": 0.11,
+    "threat": 0.11,
+    "hostage": 0.4
+   },
+   "frames": 17,
+   "mean_det_conf": 0.72,
+   "t": [
+    19.5,
+    20.0
+   ],
+   "max_box_h_px": 50,
+   "star": "red"
+  },
+  "55": {
+   "class": "normal_survivor",
+   "vote_share": 0.83,
+   "probs": {
+    "normal_survivor": 0.83,
+    "injured": 0.01,
+    "threat": 0.08,
+    "hostage": 0.08
+   },
+   "frames": 1,
+   "mean_det_conf": 0.32,
+   "t": [
+    19.8,
+    19.8
+   ],
+   "max_box_h_px": 55,
+   "star": null
+  },
+  "56": {
+   "class": "normal_survivor",
+   "vote_share": 0.86,
+   "probs": {
+    "normal_survivor": 0.86,
+    "injured": 0.01,
+    "threat": 0.09,
+    "hostage": 0.04
+   },
+   "frames": 7,
+   "mean_det_conf": 0.6,
+   "t": [
+    20.1,
+    20.3
+   ],
+   "max_box_h_px": 61,
+   "star": null
+  },
+  "57": {
+   "class": "hostage",
+   "vote_share": 0.67,
+   "probs": {
+    "normal_survivor": 0.15,
+    "injured": 0.04,
+    "threat": 0.14,
+    "hostage": 0.67
+   },
+   "frames": 1,
+   "mean_det_conf": 0.53,
+   "t": [
+    20.1,
+    20.1
+   ],
+   "max_box_h_px": 50,
+   "star": null
+  },
+  "58": {
+   "class": "normal_survivor",
+   "vote_share": 0.7,
+   "probs": {
+    "normal_survivor": 0.7,
+    "injured": 0.07,
+    "threat": 0.17,
+    "hostage": 0.06
+   },
+   "frames": 1,
+   "mean_det_conf": 0.28,
+   "t": [
+    20.1,
+    20.1
+   ],
+   "max_box_h_px": 211,
+   "star": null
+  },
+  "59": {
+   "class": "normal_survivor",
+   "vote_share": 0.63,
+   "probs": {
+    "normal_survivor": 0.63,
+    "injured": 0.09,
+    "threat": 0.11,
+    "hostage": 0.17
+   },
+   "frames": 3,
+   "mean_det_conf": 0.39,
+   "t": [
+    20.2,
+    20.2
+   ],
+   "max_box_h_px": 53,
+   "star": null
+  },
+  "60": {
+   "class": "normal_survivor",
+   "vote_share": 0.85,
+   "probs": {
+    "normal_survivor": 0.85,
+    "injured": 0.03,
+    "threat": 0.06,
+    "hostage": 0.06
+   },
+   "frames": 24,
+   "mean_det_conf": 0.47,
+   "t": [
+    22.7,
+    23.7
+   ],
+   "max_box_h_px": 602,
+   "star": "yellow"
+  },
+  "61": {
+   "class": "normal_survivor",
+   "vote_share": 0.99,
+   "probs": {
+    "normal_survivor": 0.99,
+    "injured": 0.0,
+    "threat": 0.0,
+    "hostage": 0.01
+   },
+   "frames": 1,
+   "mean_det_conf": 0.25,
+   "t": [
+    23.7,
+    23.7
+   ],
+   "max_box_h_px": 379,
+   "star": "red"
+  },
+  "62": {
+   "class": "normal_survivor",
+   "vote_share": 0.82,
+   "probs": {
+    "normal_survivor": 0.82,
+    "injured": 0.0,
+    "threat": 0.02,
+    "hostage": 0.16
+   },
+   "frames": 11,
+   "mean_det_conf": 0.89,
+   "t": [
+    26.5,
+    26.9
+   ],
+   "max_box_h_px": 90,
+   "star": "red"
+  },
+  "63": {
+   "class": "threat",
+   "vote_share": 0.64,
+   "probs": {
+    "normal_survivor": 0.18,
+    "injured": 0.14,
+    "threat": 0.64,
+    "hostage": 0.04
+   },
+   "frames": 21,
+   "mean_det_conf": 0.87,
+   "t": [
+    26.7,
+    27.3
+   ],
+   "max_box_h_px": 160,
+   "star": "yellow"
+  },
+  "64": {
+   "class": "injured",
+   "vote_share": 0.56,
+   "probs": {
+    "normal_survivor": 0.32,
+    "injured": 0.56,
+    "threat": 0.04,
+    "hostage": 0.09
+   },
+   "frames": 7,
+   "mean_det_conf": 0.61,
+   "t": [
+    27.0,
+    27.2
+   ],
+   "max_box_h_px": 974,
+   "star": "none"
+  },
+  "65": {
+   "class": "normal_survivor",
+   "vote_share": 0.91,
+   "probs": {
+    "normal_survivor": 0.91,
+    "injured": 0.0,
+    "threat": 0.06,
+    "hostage": 0.02
+   },
+   "frames": 27,
+   "mean_det_conf": 0.87,
+   "t": [
+    31.8,
+    32.7
+   ],
+   "max_box_h_px": 87,
+   "star": "red"
+  },
+  "66": {
+   "class": "threat",
+   "vote_share": 0.9,
+   "probs": {
+    "normal_survivor": 0.02,
+    "injured": 0.05,
+    "threat": 0.9,
+    "hostage": 0.04
+   },
+   "frames": 25,
+   "mean_det_conf": 0.83,
+   "t": [
+    31.9,
+    32.7
+   ],
+   "max_box_h_px": 138,
+   "star": null
+  },
+  "67": {
+   "class": "normal_survivor",
+   "vote_share": 0.59,
+   "probs": {
+    "normal_survivor": 0.59,
+    "injured": 0.12,
+    "threat": 0.15,
+    "hostage": 0.14
+   },
+   "frames": 3,
+   "mean_det_conf": 0.42,
+   "t": [
+    32.2,
+    32.3
+   ],
+   "max_box_h_px": 120,
+   "star": null
+  },
+  "68": {
+   "class": "normal_survivor",
+   "vote_share": 0.84,
+   "probs": {
+    "normal_survivor": 0.84,
+    "injured": 0.03,
+    "threat": 0.03,
+    "hostage": 0.1
+   },
+   "frames": 14,
+   "mean_det_conf": 0.78,
+   "t": [
+    32.2,
+    32.7
+   ],
+   "max_box_h_px": 256,
+   "star": "yellow"
+  }
+ }
+}

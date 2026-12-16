@@ -1,0 +1,2909 @@
+[
+ {
+  "id": 0,
+  "image": "arena_A1_00071.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1108,
+   402,
+   41,
+   43
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 1,
+  "image": "arena_A1_00077.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1108,
+   403,
+   43,
+   45
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 2,
+  "image": "arena_A1_00078.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1116,
+   405,
+   43,
+   45
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 3,
+  "image": "arena_A1_00105.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   758,
+   397,
+   28,
+   34
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 4,
+  "image": "arena_A1_00139.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   848,
+   406,
+   31,
+   35
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 5,
+  "image": "arena_A1_00148.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   972,
+   399,
+   36,
+   38
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 6,
+  "image": "arena_A1_00156.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   824,
+   421,
+   23,
+   36
+  ],
+  "model_pred": "normal_red_star",
+  "my_suggestion": "normal_red_star",
+  "final": "normal_red_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 7,
+  "image": "arena_A1_00234.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   120,
+   364,
+   128,
+   109
+  ],
+  "model_pred": "normal_blue_star",
+  "my_suggestion": "normal_blue_star",
+  "final": "normal_blue_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 8,
+  "image": "arena_A1_00234.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   556,
+   422,
+   29,
+   43
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 9,
+  "image": "arena_A1_00235.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   0,
+   334,
+   101,
+   127
+  ],
+  "model_pred": "normal_blue_star",
+  "my_suggestion": "normal_blue_star",
+  "final": "normal_blue_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 10,
+  "image": "arena_A1_00235.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   463,
+   411,
+   33,
+   45
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 11,
+  "image": "arena_A1_00236.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   214,
+   394,
+   45,
+   57
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 12,
+  "image": "arena_A1_00247.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   46,
+   365,
+   67,
+   65
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 13,
+  "image": "arena_A1_00252.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   627,
+   375,
+   29,
+   44
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 14,
+  "image": "arena_A1_00266.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   999,
+   371,
+   55,
+   67
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 15,
+  "image": "arena_A1_00266.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   423,
+   344,
+   30,
+   55
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 16,
+  "image": "arena_A1_00278.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   214,
+   341,
+   70,
+   84
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "normal_star_unknown",
+  "final": "normal_red_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 17,
+  "image": "arena_A1_00279.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1009,
+   343,
+   38,
+   69
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 18,
+  "image": "arena_A1_00348.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   208,
+   290,
+   80,
+   84
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 19,
+  "image": "arena_A1_00348.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   519,
+   373,
+   24,
+   30
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 20,
+  "image": "arena_A1_00352.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   295,
+   310,
+   75,
+   77
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 21,
+  "image": "arena_A1_00352.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   577,
+   398,
+   25,
+   32
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 22,
+  "image": "arena_A1_00378.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   292,
+   393,
+   65,
+   79
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 23,
+  "image": "arena_A1_00378.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   579,
+   441,
+   21,
+   31
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 24,
+  "image": "arena_A1_00383.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   349,
+   370,
+   62,
+   75
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 25,
+  "image": "arena_A1_00383.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   610,
+   424,
+   22,
+   31
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 26,
+  "image": "arena_A1_00385.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   406,
+   377,
+   59,
+   73
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 27,
+  "image": "arena_A1_00385.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   658,
+   431,
+   23,
+   30
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 28,
+  "image": "arena_A1_00389.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   984,
+   437,
+   34,
+   50
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "injured",
+  "final": "injured",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 29,
+  "image": "arena_A1_00389.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   654,
+   399,
+   46,
+   69
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 30,
+  "image": "arena_A1_00389.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   897,
+   444,
+   23,
+   30
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 31,
+  "image": "arena_A1_00389.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1058,
+   286,
+   222,
+   366
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_no_star",
+  "final": "normal_no_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 32,
+  "image": "arena_A1_00390.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   727,
+   398,
+   51,
+   69
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 33,
+  "image": "arena_A1_00390.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   1091,
+   443,
+   41,
+   54
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "injured",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 34,
+  "image": "arena_A1_00390.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   984,
+   447,
+   30,
+   31
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 35,
+  "image": "arena_A1_00391.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   813,
+   404,
+   53,
+   71
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 36,
+  "image": "arena_A1_00391.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   1240,
+   449,
+   39,
+   60
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "injured",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 37,
+  "image": "arena_A1_00391.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   1104,
+   453,
+   39,
+   35
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 38,
+  "image": "arena_A1_00399.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   986,
+   427,
+   73,
+   89
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 39,
+  "image": "arena_A1_00403.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1100,
+   423,
+   73,
+   90
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 40,
+  "image": "arena_A1_00420.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   909,
+   405,
+   45,
+   60
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 41,
+  "image": "arena_A1_00422.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   969,
+   424,
+   50,
+   60
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 42,
+  "image": "arena_A1_00448.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1200,
+   374,
+   80,
+   110
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 43,
+  "image": "arena_A1_00454.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1144,
+   392,
+   97,
+   93
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 44,
+  "image": "arena_A1_00459.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   1132,
+   406,
+   148,
+   101
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 45,
+  "image": "arena_A1_00464.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   1218,
+   400,
+   48,
+   52
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "normal_star_unknown",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 46,
+  "image": "arena_A1_00481.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   951,
+   434,
+   25,
+   36
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 47,
+  "image": "arena_A1_00542.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   383,
+   393,
+   26,
+   42
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 48,
+  "image": "arena_A1_00546.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   318,
+   382,
+   37,
+   44
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 49,
+  "image": "arena_A1_00549.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   224,
+   369,
+   47,
+   49
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 50,
+  "image": "arena_A1_00551.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   311,
+   380,
+   36,
+   45
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 51,
+  "image": "arena_A1_00555.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   379,
+   385,
+   22,
+   45
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 52,
+  "image": "arena_A1_00583.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   997,
+   369,
+   140,
+   158
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 53,
+  "image": "arena_A1_00682.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   488,
+   236,
+   87,
+   191
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 54,
+  "image": "arena_A1_00721.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   954,
+   351,
+   35,
+   62
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "injured",
+  "final": "injured",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 55,
+  "image": "arena_A1_00750.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   277,
+   412,
+   66,
+   81
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 56,
+  "image": "arena_A1_00754.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   256,
+   456,
+   71,
+   89
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 57,
+  "image": "arena_A1_00764.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   824,
+   361,
+   65,
+   70
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 58,
+  "image": "arena_A1_00767.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1089,
+   308,
+   114,
+   111
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 59,
+  "image": "arena_A1_00769.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1049,
+   309,
+   143,
+   116
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 60,
+  "image": "arena_A1_00792.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   235,
+   415,
+   47,
+   62
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 61,
+  "image": "arena_A1_00796.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   45,
+   368,
+   121,
+   133
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 62,
+  "image": "arena_A1_00796.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   591,
+   349,
+   33,
+   50
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 63,
+  "image": "arena_A1_00797.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   167,
+   332,
+   96,
+   112
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 64,
+  "image": "arena_A1_00797.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   630,
+   339,
+   30,
+   47
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 65,
+  "image": "arena_A1_00801.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   58,
+   382,
+   59,
+   70
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 66,
+  "image": "arena_A1_00805.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   32,
+   490,
+   36,
+   55
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 67,
+  "image": "arena_A1_00827.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   166,
+   424,
+   40,
+   46
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 68,
+  "image": "arena_A1_00868.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   726,
+   383,
+   25,
+   40
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 69,
+  "image": "arena_A1_00958.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   939,
+   420,
+   28,
+   41
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 70,
+  "image": "arena_A1_00964.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   769,
+   405,
+   27,
+   41
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 71,
+  "image": "arena_A1_00968.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   707,
+   402,
+   29,
+   41
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 72,
+  "image": "arena_A1_00972.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   710,
+   383,
+   32,
+   67
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 73,
+  "image": "arena_A1_00993.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   287,
+   387,
+   52,
+   69
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 74,
+  "image": "arena_A1_01032.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   396,
+   360,
+   69,
+   91
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_no_star",
+  "final": "normal_no_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 75,
+  "image": "arena_A1_01038.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   471,
+   382,
+   61,
+   84
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "normal_no_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 76,
+  "image": "arena_A1_01044.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   892,
+   406,
+   38,
+   54
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 77,
+  "image": "arena_A1_01044.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   457,
+   377,
+   38,
+   48
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 78,
+  "image": "arena_A1_01051.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   757,
+   396,
+   43,
+   58
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 79,
+  "image": "arena_A1_01056.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   0,
+   337,
+   67,
+   102
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 80,
+  "image": "arena_A1_01056.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   601,
+   369,
+   27,
+   56
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 81,
+  "image": "arena_A1_01152.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   605,
+   399,
+   39,
+   64
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 82,
+  "image": "arena_A1_01153.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   539,
+   388,
+   44,
+   68
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 83,
+  "image": "arena_A1_01153.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   429,
+   404,
+   25,
+   38
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 84,
+  "image": "arena_A1_01154.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   503,
+   380,
+   46,
+   71
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 85,
+  "image": "arena_A1_01154.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   390,
+   396,
+   30,
+   41
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 86,
+  "image": "arena_A1_01160.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   675,
+   413,
+   36,
+   62
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 87,
+  "image": "arena_A1_01164.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   333,
+   411,
+   36,
+   44
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 88,
+  "image": "arena_A1_01170.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   726,
+   397,
+   35,
+   61
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 89,
+  "image": "arena_A1_01173.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   911,
+   379,
+   42,
+   64
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 90,
+  "image": "arena_A1_01180.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1063,
+   389,
+   67,
+   87
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 91,
+  "image": "arena_A1_01180.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1246,
+   419,
+   34,
+   56
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 92,
+  "image": "arena_A1_01196.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   956,
+   383,
+   56,
+   65
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 93,
+  "image": "arena_A1_01197.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   992,
+   379,
+   61,
+   65
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 94,
+  "image": "arena_A1_01201.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1194,
+   405,
+   85,
+   73
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 95,
+  "image": "arena_A1_01208.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   1092,
+   415,
+   75,
+   70
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 96,
+  "image": "arena_A1_01230.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   620,
+   380,
+   29,
+   49
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 97,
+  "image": "arena_A1_01239.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   437,
+   375,
+   31,
+   54
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 98,
+  "image": "arena_A1_01244.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   616,
+   395,
+   28,
+   46
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 99,
+  "image": "arena_A1_01244.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1042,
+   389,
+   46,
+   75
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 100,
+  "image": "arena_A1_01245.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   616,
+   389,
+   26,
+   45
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 101,
+  "image": "arena_A1_01245.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1047,
+   379,
+   45,
+   75
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 102,
+  "image": "arena_A1_01249.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   542,
+   378,
+   29,
+   50
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 103,
+  "image": "arena_A1_01259.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   894,
+   405,
+   34,
+   46
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 104,
+  "image": "arena_A1_01259.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   639,
+   383,
+   36,
+   61
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 105,
+  "image": "arena_A1_01261.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   551,
+   388,
+   41,
+   69
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 106,
+  "image": "arena_A1_01262.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   469,
+   371,
+   49,
+   80
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 107,
+  "image": "arena_A1_01263.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   842,
+   367,
+   61,
+   90
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 108,
+  "image": "arena_A1_01263.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1191,
+   350,
+   89,
+   136
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 109,
+  "image": "arena_A1_01264.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   202,
+   334,
+   82,
+   107
+  ],
+  "model_pred": "normal_green_star",
+  "my_suggestion": "normal_green_star",
+  "final": "normal_green_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 110,
+  "image": "arena_A1_01264.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   771,
+   360,
+   63,
+   96
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 111,
+  "image": "arena_A1_01265.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   667,
+   370,
+   68,
+   101
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 112,
+  "image": "arena_A1_01265.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   493,
+   392,
+   47,
+   51
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 113,
+  "image": "arena_A1_01266.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   556,
+   367,
+   79,
+   115
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 114,
+  "image": "arena_A1_01266.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   365,
+   388,
+   56,
+   60
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 115,
+  "image": "arena_A1_01270.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   407,
+   342,
+   98,
+   140
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 116,
+  "image": "arena_A1_01270.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   163,
+   371,
+   81,
+   78
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 117,
+  "image": "arena_A1_01272.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   279,
+   382,
+   49,
+   66
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 118,
+  "image": "arena_A1_01272.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   495,
+   367,
+   78,
+   111
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 119,
+  "image": "arena_A1_01273.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   548,
+   374,
+   70,
+   98
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 120,
+  "image": "arena_A1_01274.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   536,
+   371,
+   73,
+   99
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 121,
+  "image": "arena_A1_01275.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   752,
+   366,
+   64,
+   119
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 122,
+  "image": "arena_A1_01275.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   123,
+   356,
+   79,
+   72
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 123,
+  "image": "arena_A1_01276.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   656,
+   346,
+   69,
+   133
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 124,
+  "image": "arena_A1_01276.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1169,
+   405,
+   42,
+   88
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 125,
+  "image": "arena_A1_01277.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   579,
+   333,
+   72,
+   142
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 126,
+  "image": "arena_A1_01278.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   579,
+   345,
+   72,
+   136
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 127,
+  "image": "arena_A1_01278.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1050,
+   389,
+   38,
+   75
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 128,
+  "image": "arena_A1_01279.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   553,
+   344,
+   70,
+   128
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 129,
+  "image": "arena_A1_01281.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   33,
+   328,
+   109,
+   162
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 130,
+  "image": "arena_A1_01304.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   193,
+   336,
+   77,
+   134
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 131,
+  "image": "arena_A1_01314.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   852,
+   381,
+   26,
+   69
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 132,
+  "image": "arena_A1_01317.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   901,
+   379,
+   39,
+   82
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 133,
+  "image": "arena_A1_01324.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   2,
+   378,
+   71,
+   85
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 134,
+  "image": "arena_A1_01331.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   145,
+   367,
+   72,
+   71
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 135,
+  "image": "arena_A1_01334.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   382,
+   397,
+   46,
+   59
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 136,
+  "image": "arena_A1_01334.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   471,
+   365,
+   44,
+   112
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 137,
+  "image": "arena_A1_01337.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   244,
+   363,
+   68,
+   74
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 138,
+  "image": "arena_A1_01342.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   868,
+   383,
+   51,
+   63
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 139,
+  "image": "arena_A1_01343.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1170,
+   276,
+   110,
+   247
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_no_star",
+  "final": "normal_star_unknown",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 140,
+  "image": "arena_A1_01344.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   820,
+   378,
+   56,
+   71
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 141,
+  "image": "arena_A1_01344.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1141,
+   264,
+   139,
+   271
+  ],
+  "model_pred": "normal_red_star",
+  "my_suggestion": "normal_red_star",
+  "final": "normal_star_unknown",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 142,
+  "image": "arena_A1_01345.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   1128,
+   227,
+   152,
+   337
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_no_star",
+  "final": "normal_star_unknown",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 143,
+  "image": "arena_A1_01347.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1087,
+   130,
+   193,
+   524
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_star_unknown",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 144,
+  "image": "arena_A1_01350.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   633,
+   368,
+   59,
+   76
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 145,
+  "image": "arena_A1_01351.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   660,
+   373,
+   50,
+   72
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 146,
+  "image": "arena_A1_01353.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   686,
+   383,
+   52,
+   69
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 147,
+  "image": "arena_A1_01356.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   552,
+   363,
+   56,
+   69
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 148,
+  "image": "arena_A1_01358.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   420,
+   369,
+   59,
+   72
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 149,
+  "image": "arena_A1_01361.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   269,
+   360,
+   86,
+   98
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 150,
+  "image": "arena_A1_01364.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   154,
+   362,
+   107,
+   108
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 151,
+  "image": "arena_A1_01364.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   301,
+   373,
+   22,
+   98
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "drop_image",
+  "final": "normal_no_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 152,
+  "image": "arena_A1_01368.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   206,
+   375,
+   95,
+   103
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 153,
+  "image": "arena_A1_01371.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   377,
+   373,
+   69,
+   81
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 154,
+  "image": "arena_A1_01372.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   450,
+   375,
+   62,
+   77
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 155,
+  "image": "arena_A1_01374.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   507,
+   374,
+   53,
+   72
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 156,
+  "image": "arena_A1_01376.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   522,
+   374,
+   56,
+   73
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 157,
+  "image": "arena_A1_01379.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1215,
+   321,
+   65,
+   103
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 158,
+  "image": "arena_A1_01380.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1197,
+   343,
+   82,
+   107
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 159,
+  "image": "arena_A1_01381.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1189,
+   342,
+   89,
+   108
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 160,
+  "image": "arena_A1_01436.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   0,
+   304,
+   67,
+   129
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 161,
+  "image": "arena_A1_01436.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   541,
+   352,
+   32,
+   47
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 162,
+  "image": "arena_A1_01441.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1,
+   361,
+   42,
+   51
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 163,
+  "image": "arena_A1_01441.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   1,
+   359,
+   44,
+   116
+  ],
+  "model_pred": "threat",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 164,
+  "image": "arena_A1_01441.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   439,
+   357,
+   34,
+   52
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 165,
+  "image": "arena_A1_01454.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   319,
+   373,
+   38,
+   49
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 166,
+  "image": "arena_A1_01457.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   538,
+   359,
+   35,
+   40
+  ],
+  "model_pred": "normal_no_star",
+  "my_suggestion": "normal_star_unknown",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 167,
+  "image": "arena_A1_01460.jpg",
+  "split": "valid",
+  "box_xywh_px": [
+   642,
+   402,
+   28,
+   38
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 168,
+  "image": "arena_A1_01465.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   93,
+   334,
+   44,
+   90
+  ],
+  "model_pred": "normal_yellow_star",
+  "my_suggestion": "normal_yellow_star",
+  "final": "normal_yellow_star",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 169,
+  "image": "arena_A1_01465.jpg",
+  "split": "train",
+  "box_xywh_px": [
+   413,
+   375,
+   29,
+   36
+  ],
+  "model_pred": "injured",
+  "my_suggestion": "hostage",
+  "final": "hostage",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ },
+ {
+  "id": 170,
+  "image": "arena_A1_01470.jpg",
+  "split": "test",
+  "box_xywh_px": [
+   331,
+   413,
+   28,
+   33
+  ],
+  "model_pred": "hostage",
+  "my_suggestion": "threat",
+  "final": "threat",
+  "reviewed": true,
+  "box_wrong": false,
+  "note": ""
+ }
+]

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>sar_perception</name>
+  <version>0.1.0</version>
+  <description>The team's search-and-rescue CV pipeline (YOLO11s + ByteTrack, DINOv2-small + SVM, star colour rule) as a ROS 2 node feeding sar_nav's mission.</description>
+  <maintainer email="team@example.com">team</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <!-- pip, not rosdep: torch (NVIDIA Jetson wheel on the car), ultralytics==8.4.218, transformers, lap -->
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

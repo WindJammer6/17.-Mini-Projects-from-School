@@ -1,0 +1,15 @@
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_029s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_036s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_031s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_035s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/14_B_hostage-then-kid_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/14_B_hostage-then-kid_t5s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_030s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/15_B_bw-hostage-robber-star-man_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_025s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_022s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/photo_2026-11-23_02-27-13.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/photo_2026-11-23_02-27-18.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/photo_2026-11-23_02-27-07.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/none_B_039s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/none_B_040s.jpg

@@ -1,0 +1,12 @@
+# Generated 2026-12-02 from ~/Downloads/2_12_2026_cleaned.zip (3D scan .glb) with tools/glb_to_map.py:
+#   python3 -I tools/glb_to_map.py 2_12_2026_cleaned.glb maps map --free=2.488,3.511,3.248,4.531 --free=-3.200,3.335,-2.420,4.555 --free=2.459,-4.965,3.219,-3.945 --free=-3.150,-4.987,-2.390,-3.907
+# Frame = the scan frame (glTF Y-up -> ROS Z-up), floor levelled. Obstacles = surface 0.08-1.2 m above floor.
+# The 4 coloured squares are forced free (the green one had a 10-25 cm scan bump; the texture shows a flat mat).
+# Clutter outside the court walls is removed (unknown), see --keep-m.
+image: map.pgm
+mode: trinary
+resolution: 0.050
+origin: [-4.700, -5.900, 0.0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.25

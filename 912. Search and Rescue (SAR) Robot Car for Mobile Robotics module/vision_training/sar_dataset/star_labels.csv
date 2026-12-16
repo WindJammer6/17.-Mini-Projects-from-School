@@ -1,0 +1,203 @@
+file,cx,cy,star,note
+01_A_man-blue-star_t1s,0.516,0.438,blue,
+multi_A_023s,0.65,0.418,none,
+multi_A_023s,0.053,0.421,blue,
+01_A_man-blue-star_t3s,0.493,0.453,blue,
+multi_A_003s,0.486,0.428,blue,
+multi_A_016s,0.238,0.444,yellow,
+09_A_robber-board_t5s,0.344,0.306,none,
+09_A_robber-board_t5s,0.168,0.306,blue,motion blur
+multi_B_036s,0.603,0.503,green,red cone behind board
+07_A_man-red-star_t3s,0.724,0.528,red,
+04_A_man-green-star-cone_t1s,0.697,0.676,green,star cut by box edge
+03_A_man-blue-star-2_t5s,0.65,0.5,blue,
+multi_A_109s,0.441,0.24,green,blurred; red cone behind board
+multi_A_008s,0.443,0.48,blue,
+multi_A_000s,0.626,0.396,blue,
+multi_A_000s,0.959,0.453,green,star cut by box edge
+multi_A_127s,0.066,0.512,red,
+multi_B_035s,0.636,0.494,green,red cone behind board
+multi_A_037s,0.559,0.587,green,
+multi_A_009s,0.424,0.551,blue,
+multi_A_071s,0.725,0.547,red,star cut by box edge
+multi_A_049s,0.5,0.316,green,blurred
+multi_A_049s,0.642,0.262,blue,heavy blur
+multi_A_049s,0.807,0.268,none,heavy blur
+multi_A_024s,0.188,0.437,blue,
+multi_A_024s,0.877,0.421,none,
+04_A_man-green-star-cone_t3s,0.565,0.564,green,
+04_A_man-green-star-cone_t3s,0.379,0.26,?,left of cone; star hidden by cone
+04_A_man-green-star-cone_t3s,0.6995,0.274,none,right of cone; narrow sliver
+02_A_man-yellow-star_t5s,0.156,0.444,yellow,
+02_A_man-yellow-star_t3s,0.361,0.541,yellow,
+new_C_000-5s,0.058,0.424,green,locked test
+new_C_000-5s,0.182,0.365,none,locked test; blurred
+multi_A_001s,0.578,0.402,blue,
+multi_A_001s,0.945,0.463,green,blurred
+03_A_man-blue-star-2_t3s,0.434,0.438,blue,
+multi_A_070s,0.69,0.577,red,
+photo_2026-11-23_02-27-07,0.458,0.402,none,different board artwork
+arena_A1_00156,0.652734,0.609722,red,Z_A1 import
+arena_A1_00234,0.143750,0.581250,blue,Z_A1 import
+arena_A1_00234,0.445703,0.615972,green,Z_A1 import
+arena_A1_00235,0.039453,0.552083,blue,Z_A1 import
+arena_A1_00235,0.374609,0.602083,green,Z_A1 import
+arena_A1_00236,0.184766,0.586806,green,Z_A1 import
+arena_A1_00247,0.062109,0.552083,green,Z_A1 import
+arena_A1_00252,0.258203,0.510417,blue,Z_A1 import
+arena_A1_00252,0.501172,0.551389,green,Z_A1 import
+arena_A1_00266,0.456250,0.529167,blue,Z_A1 import
+arena_A1_00266,0.801953,0.561806,green,Z_A1 import
+arena_A1_00273,0.537500,0.559028,blue,Z_A1 import
+arena_A1_00277,0.644922,0.527778,blue,Z_A1 import
+arena_A1_00278,0.869141,0.514583,blue,Z_A1 import
+arena_A1_00278,0.194531,0.531944,red,Z_A1 import
+arena_A1_00279,0.388281,0.533333,red,Z_A1 import
+arena_A1_00310,0.192969,0.480556,red,Z_A1 import
+arena_A1_00311,0.126172,0.469444,red,Z_A1 import
+arena_A1_00348,0.525391,0.518056,none,Z_A1 import
+arena_A1_00352,0.573828,0.561806,none,Z_A1 import
+arena_A1_00378,0.572266,0.612500,none,Z_A1 import
+arena_A1_00383,0.596094,0.595833,none,Z_A1 import
+arena_A1_00385,0.662109,0.611111,none,Z_A1 import
+arena_A1_00389,0.913281,0.651389,none,Z_A1 import
+arena_A1_00420,0.727734,0.604167,green,Z_A1 import
+arena_A1_00422,0.776563,0.630556,green,Z_A1 import
+arena_A1_00448,0.814453,0.585417,?,Z_A1 import: star not readable
+arena_A1_00454,0.785937,0.595139,?,Z_A1 import: star not readable
+arena_A1_00464,0.970313,0.591667,?,Z_A1 import: star not readable
+arena_A1_00475,0.707422,0.620833,green,Z_A1 import
+arena_A1_00478,0.592578,0.615278,green,Z_A1 import
+arena_A1_00481,0.453125,0.589583,green,Z_A1 import
+arena_A1_00482,0.407031,0.573611,green,Z_A1 import
+arena_A1_00484,0.327344,0.591667,green,Z_A1 import
+arena_A1_00485,0.244531,0.581944,green,Z_A1 import
+arena_A1_00486,0.144922,0.577778,green,Z_A1 import
+arena_A1_00488,0.321094,0.586111,green,Z_A1 import
+arena_A1_00493,0.495312,0.562500,green,Z_A1 import
+arena_A1_00517,0.559375,0.549306,green,Z_A1 import
+arena_A1_00527,0.454688,0.557639,green,Z_A1 import
+arena_A1_00528,0.351562,0.543056,green,Z_A1 import
+arena_A1_00529,0.128125,0.502778,green,Z_A1 import
+arena_A1_00534,0.755078,0.574306,yellow,Z_A1 import
+arena_A1_00538,0.726953,0.540972,yellow,Z_A1 import
+arena_A1_00542,0.685937,0.568056,yellow,Z_A1 import
+arena_A1_00546,0.661719,0.566667,yellow,Z_A1 import
+arena_A1_00549,0.633594,0.536806,yellow,Z_A1 import
+arena_A1_00551,0.658984,0.558333,yellow,Z_A1 import
+arena_A1_00555,0.679297,0.572222,yellow,Z_A1 import
+arena_A1_00575,0.703906,0.600694,yellow,Z_A1 import
+arena_A1_00579,0.749219,0.618750,yellow,Z_A1 import
+arena_A1_00581,0.805078,0.613889,yellow,Z_A1 import
+arena_A1_00583,0.054688,0.521528,green,Z_A1 import
+arena_A1_00583,0.833594,0.622222,yellow,Z_A1 import
+arena_A1_00586,0.866016,0.601389,yellow,Z_A1 import
+arena_A1_00589,0.763672,0.594444,yellow,Z_A1 import
+arena_A1_00590,0.659375,0.596528,yellow,Z_A1 import
+arena_A1_00591,0.602344,0.588889,yellow,Z_A1 import
+arena_A1_00592,0.563672,0.582639,yellow,Z_A1 import
+arena_A1_00594,0.586719,0.581250,yellow,Z_A1 import
+arena_A1_00596,0.337109,0.573611,yellow,Z_A1 import
+arena_A1_00596,0.787891,0.600694,red,Z_A1 import
+arena_A1_00600,0.680469,0.612500,red,Z_A1 import
+arena_A1_00747,0.351562,0.598611,green,Z_A1 import
+arena_A1_00747,0.331641,0.600000,green,Z_A1 import
+arena_A1_00750,0.242188,0.628472,green,Z_A1 import
+arena_A1_00754,0.227734,0.695139,green,Z_A1 import
+arena_A1_00757,0.261719,0.667361,green,Z_A1 import
+arena_A1_00761,0.050781,0.670139,green,Z_A1 import
+arena_A1_00764,0.113281,0.593750,green,Z_A1 import
+arena_A1_00767,0.198828,0.622917,green,Z_A1 import
+arena_A1_00769,0.056641,0.647222,green,Z_A1 import
+arena_A1_00796,0.082422,0.603472,yellow,Z_A1 import
+arena_A1_00797,0.167969,0.538889,yellow,Z_A1 import
+arena_A1_00843,0.636328,0.561806,yellow,Z_A1 import
+arena_A1_00958,0.923047,0.619444,blue,Z_A1 import
+arena_A1_00964,0.793750,0.593056,blue,Z_A1 import
+arena_A1_00968,0.750391,0.578472,blue,Z_A1 import
+arena_A1_00972,0.029297,0.538889,blue,Z_A1 import
+arena_A1_00972,0.567187,0.578472,green,Z_A1 import
+arena_A1_00982,0.582812,0.534722,none,Z_A1 import
+arena_A1_00993,0.672266,0.588194,none,Z_A1 import
+arena_A1_00993,0.244531,0.585417,green,Z_A1 import
+arena_A1_00995,0.868203,0.632500,none,Z_A1 import
+arena_A1_01032,0.336328,0.563194,none,Z_A1 import
+arena_A1_01038,0.391797,0.588889,none,Z_A1 import
+arena_A1_01044,0.463281,0.576389,blue,Z_A1 import
+arena_A1_01044,0.711719,0.601389,green,Z_A1 import
+arena_A1_01051,0.250000,0.535417,blue,Z_A1 import
+arena_A1_01051,0.608203,0.590278,green,Z_A1 import
+arena_A1_01056,0.617578,0.570833,blue,Z_A1 import
+arena_A1_01152,0.610156,0.588194,red,Z_A1 import
+arena_A1_01152,0.399609,0.603472,green,Z_A1 import
+arena_A1_01153,0.565625,0.583333,red,Z_A1 import
+arena_A1_01153,0.344922,0.587500,green,Z_A1 import
+arena_A1_01154,0.537109,0.577083,red,Z_A1 import
+arena_A1_01154,0.316406,0.578472,green,Z_A1 import
+arena_A1_01160,0.660547,0.609722,red,Z_A1 import
+arena_A1_01164,0.550000,0.547917,red,Z_A1 import
+arena_A1_01164,0.274219,0.601389,green,Z_A1 import
+arena_A1_01170,0.703516,0.579861,red,Z_A1 import
+arena_A1_01170,0.493750,0.597917,green,Z_A1 import
+arena_A1_01173,0.911328,0.534722,red,Z_A1 import
+arena_A1_01196,0.768750,0.577083,green,Z_A1 import
+arena_A1_01197,0.798828,0.571528,green,Z_A1 import
+arena_A1_01201,0.966016,0.613194,green,Z_A1 import
+arena_A1_01208,0.882422,0.625000,green,Z_A1 import
+arena_A1_01227,0.633203,0.572222,green,Z_A1 import
+arena_A1_01230,0.495703,0.561806,green,Z_A1 import
+arena_A1_01244,0.492188,0.580556,green,Z_A1 import
+arena_A1_01245,0.491406,0.571528,green,Z_A1 import
+arena_A1_01259,0.829297,0.592361,yellow,Z_A1 import
+arena_A1_01259,0.513281,0.574306,green,Z_A1 import
+arena_A1_01261,0.779297,0.613194,yellow,Z_A1 import
+arena_A1_01261,0.446484,0.586806,green,Z_A1 import
+arena_A1_01262,0.734766,0.596528,yellow,Z_A1 import
+arena_A1_01262,0.385547,0.570833,green,Z_A1 import
+arena_A1_01263,0.302344,0.546528,green,Z_A1 import
+arena_A1_01263,0.681641,0.572222,yellow,Z_A1 import
+arena_A1_01264,0.189844,0.538194,green,Z_A1 import
+arena_A1_01264,0.626953,0.566667,yellow,Z_A1 import
+arena_A1_01265,0.547656,0.584028,yellow,Z_A1 import
+arena_A1_01266,0.465234,0.589583,yellow,Z_A1 import
+arena_A1_01270,0.356250,0.572222,yellow,Z_A1 import
+arena_A1_01272,0.417187,0.586806,yellow,Z_A1 import
+arena_A1_01273,0.455469,0.587500,yellow,Z_A1 import
+arena_A1_01274,0.447266,0.584028,yellow,Z_A1 import
+arena_A1_01275,0.341406,0.562500,yellow,Z_A1 import
+arena_A1_01276,0.214844,0.534722,yellow,Z_A1 import
+arena_A1_01277,0.080469,0.520833,yellow,Z_A1 import
+arena_A1_01278,0.090625,0.556944,yellow,Z_A1 import
+arena_A1_01279,0.095312,0.558333,yellow,Z_A1 import
+arena_A1_01334,0.385156,0.584722,yellow,Z_A1 import
+arena_A1_01342,0.871875,0.545139,yellow,Z_A1 import
+arena_A1_01343,0.957031,0.554861,?,Z_A1 import: star not readable
+arena_A1_01344,0.153125,0.538194,green,Z_A1 import
+arena_A1_01344,0.945703,0.554861,?,Z_A1 import: star not readable
+arena_A1_01345,0.940625,0.549306,?,Z_A1 import: star not readable
+arena_A1_01347,0.924609,0.544444,?,Z_A1 import: star not readable
+arena_A1_01350,0.902344,0.515972,yellow,Z_A1 import
+arena_A1_01351,0.878125,0.528472,yellow,Z_A1 import
+arena_A1_01353,0.856641,0.548611,yellow,Z_A1 import
+arena_A1_01356,0.710156,0.518056,yellow,Z_A1 import
+arena_A1_01358,0.603125,0.534722,yellow,Z_A1 import
+arena_A1_01361,0.565625,0.535417,yellow,Z_A1 import
+arena_A1_01364,0.535547,0.552083,yellow,Z_A1 import
+arena_A1_01364,0.243750,0.586111,none,Z_A1 import
+arena_A1_01371,0.616016,0.543056,yellow,Z_A1 import
+arena_A1_01372,0.648047,0.549306,yellow,Z_A1 import
+arena_A1_01374,0.675000,0.544444,yellow,Z_A1 import
+arena_A1_01376,0.706641,0.524306,yellow,Z_A1 import
+arena_A1_01377,0.894922,0.497222,yellow,Z_A1 import
+arena_A1_01378,0.264062,0.514583,green,Z_A1 import
+arena_A1_01379,0.416016,0.504861,green,Z_A1 import
+arena_A1_01380,0.391797,0.531250,green,Z_A1 import
+arena_A1_01381,0.363281,0.538194,green,Z_A1 import
+arena_A1_01398,0.429297,0.553472,green,Z_A1 import
+arena_A1_01402,0.315625,0.529167,green,Z_A1 import
+arena_A1_01406,0.535156,0.547917,green,Z_A1 import
+arena_A1_01408,0.421875,0.554167,green,Z_A1 import
+arena_A1_01409,0.154297,0.551389,green,Z_A1 import
+arena_A1_01436,0.026172,0.511806,yellow,Z_A1 import
+arena_A1_01465,0.089844,0.526389,yellow,Z_A1 import
+arena_A1_01470,0.331641,0.590972,?,Z_A1 import: star not readable

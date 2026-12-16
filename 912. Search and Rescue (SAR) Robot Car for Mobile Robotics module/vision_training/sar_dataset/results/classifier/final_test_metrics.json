@@ -1,0 +1,37 @@
+{
+ "accuracy": 0.8571428571428571,
+ "macro_f1": 0.8771929824561403,
+ "per_class_recall": {
+  "normal_survivor": 1.0,
+  "injured": 1.0,
+  "threat": 1.0,
+  "hostage": 0.5
+ },
+ "confusion(rows=true,cols=pred)": [
+  [
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   5,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   8,
+   0
+  ],
+  [
+   0,
+   0,
+   3,
+   3
+  ]
+ ],
+ "n": 21
+}

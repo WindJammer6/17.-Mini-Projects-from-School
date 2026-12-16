@@ -1,0 +1,206 @@
+{
+ "29": {
+  "class": "normal_survivor",
+  "vote_share": 0.716291489280833,
+  "frames": 27,
+  "star": "none"
+ },
+ "36": {
+  "class": "normal_survivor",
+  "vote_share": 0.44682963230864897,
+  "frames": 2,
+  "star": "none"
+ },
+ "38": {
+  "class": "injured",
+  "vote_share": 0.4129525221102675,
+  "frames": 89,
+  "star": null
+ },
+ "59": {
+  "class": "normal_survivor",
+  "vote_share": 0.7387827584838175,
+  "frames": 13,
+  "star": "none"
+ },
+ "61": {
+  "class": "normal_survivor",
+  "vote_share": 0.6928198968562039,
+  "frames": 2,
+  "star": "red"
+ },
+ "64": {
+  "class": "normal_survivor",
+  "vote_share": 0.5237272723861202,
+  "frames": 100,
+  "star": "red"
+ },
+ "65": {
+  "class": "hostage",
+  "vote_share": 0.634127026851889,
+  "frames": 3,
+  "star": null
+ },
+ "70": {
+  "class": "injured",
+  "vote_share": 0.6320234773118925,
+  "frames": 42,
+  "star": null
+ },
+ "74": {
+  "class": "hostage",
+  "vote_share": 0.8920683601566718,
+  "frames": 41,
+  "star": null
+ },
+ "76": {
+  "class": "normal_survivor",
+  "vote_share": 0.7489146984456676,
+  "frames": 47,
+  "star": "red"
+ },
+ "77": {
+  "class": "normal_survivor",
+  "vote_share": 0.5920257619728229,
+  "frames": 48,
+  "star": "none"
+ },
+ "78": {
+  "class": "threat",
+  "vote_share": 0.5557327990673301,
+  "frames": 44,
+  "star": "none"
+ },
+ "82": {
+  "class": "threat",
+  "vote_share": 0.4311238742491656,
+  "frames": 14,
+  "star": null
+ },
+ "88": {
+  "class": "hostage",
+  "vote_share": 0.7196773596812389,
+  "frames": 7,
+  "star": null
+ },
+ "89": {
+  "class": "normal_survivor",
+  "vote_share": 0.6779515726429035,
+  "frames": 71,
+  "star": "none"
+ },
+ "96": {
+  "class": "injured",
+  "vote_share": 0.3525667759592923,
+  "frames": 50,
+  "star": null
+ },
+ "97": {
+  "class": "threat",
+  "vote_share": 0.8865038416458538,
+  "frames": 56,
+  "star": null
+ },
+ "101": {
+  "class": "normal_survivor",
+  "vote_share": 0.3498166863813996,
+  "frames": 91,
+  "star": "none"
+ },
+ "110": {
+  "class": "normal_survivor",
+  "vote_share": 0.4581814245939437,
+  "frames": 2,
+  "star": "none"
+ },
+ "118": {
+  "class": "normal_survivor",
+  "vote_share": 0.458523665614656,
+  "frames": 25,
+  "star": "none"
+ },
+ "119": {
+  "class": "normal_survivor",
+  "vote_share": 0.5033874666273771,
+  "frames": 20,
+  "star": "none"
+ },
+ "130": {
+  "class": "injured",
+  "vote_share": 0.5323002356705188,
+  "frames": 1,
+  "star": null
+ },
+ "131": {
+  "class": "threat",
+  "vote_share": 0.47284011444903573,
+  "frames": 105,
+  "star": null
+ },
+ "133": {
+  "class": "injured",
+  "vote_share": 0.40255068302763836,
+  "frames": 20,
+  "star": null
+ },
+ "144": {
+  "class": "hostage",
+  "vote_share": 0.40860717376247013,
+  "frames": 25,
+  "star": "none"
+ },
+ "156": {
+  "class": "normal_survivor",
+  "vote_share": 0.5809878515766694,
+  "frames": 8,
+  "star": "none"
+ },
+ "163": {
+  "class": "normal_survivor",
+  "vote_share": 0.8272736985629194,
+  "frames": 4,
+  "star": "none"
+ },
+ "177": {
+  "class": "normal_survivor",
+  "vote_share": 0.5158542942864174,
+  "frames": 8,
+  "star": "red"
+ },
+ "178": {
+  "class": "injured",
+  "vote_share": 0.6061429489397937,
+  "frames": 18,
+  "star": null
+ },
+ "179": {
+  "class": "threat",
+  "vote_share": 0.44026041510790137,
+  "frames": 5,
+  "star": "none"
+ },
+ "183": {
+  "class": "normal_survivor",
+  "vote_share": 0.6890853328976014,
+  "frames": 5,
+  "star": "none"
+ },
+ "187": {
+  "class": "normal_survivor",
+  "vote_share": 0.629070842614281,
+  "frames": 26,
+  "star": "red"
+ },
+ "188": {
+  "class": "threat",
+  "vote_share": 0.4791380449543671,
+  "frames": 24,
+  "star": null
+ },
+ "190": {
+  "class": "hostage",
+  "vote_share": 0.31796510724557936,
+  "frames": 9,
+  "star": "none"
+ }
+}

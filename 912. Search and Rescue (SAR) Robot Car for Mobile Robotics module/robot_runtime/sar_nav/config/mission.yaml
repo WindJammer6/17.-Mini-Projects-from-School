@@ -1,0 +1,90 @@
+# "/**" (not "sar_mission") so values the launch file passes (start_color, ...) override these on Foxy,
+# where a node-named section would win over the launch file.
+/**:
+  ros__parameters:
+    # waypoints_file / viewpoints_file are filled in by the launch file
+    start_color: red              # overridden by launch arg start_color
+    start_yaw: 'wall'             # 'wall' = parallel to the long wall, facing the next square on that wall
+                                  # (red -> green, green -> red, yellow -> blue, blue -> yellow). Place the
+                                  # car like that. Or radians (0 = map +x), or 'auto' = facing arena centre.
+    base_frame: zed_camera_link
+    scan_topic: /scan
+    cmd_vel_topic: /cmd_vel
+
+    # --- car geometry (physical; measure once, see README) ---
+    wheelbase_m: 0.27             # measured
+    min_turn_radius_m: 0.49       # measured (full lock, half the circle diameter)
+    control_point_offset_m: 0.32  # measured: ZED is this far in front of the rear axle
+    body_front_m: 0.33            # measured: rear axle -> front bumper
+    body_rear_m: 0.06             # measured: rear axle -> rear bumper (body_margin_m adds clearance)
+    body_half_width_m: 0.18       # measured
+    body_margin_m: 0.09           # extra clearance required around the body during manoeuvres (0.06 -> 0.09 2026-12-09: bumps)
+    fast_on_straights: false      # true = throttle 105 on long clear straights
+    max_speed_mps: 0.25           # speed limit: 104 until this fast, neutral until 0.05 slower (104 alone reaches 0.56 m/s)
+    drive_pulse_on_s: 0.5         # slower driving: throttle 104 on this long ...
+    drive_pulse_off_s: 0.0        # 0 = continuous 104. Pulsing (e.g. 0.4) did NOT work on the real car: no progress, and brake after neutral = reverse
+
+    # --- forward-only driving (2026-12-08) ---
+    # Paths made only of forward arcs (turn radius fwd_turn_radius_m) that end at each viewpoint already facing
+    # the right way: no K-turns. If an obstacle blocks the path it re-plans forward; a viewpoint it can't reach
+    # driving forward is skipped. Reversing only when the car can't drive forward anywhere (last resort).
+    # false = the old A* + K-turn behaviour.
+    forward_only: false             # false = Friday's A* + K-turn planning (with the new reverse), 2026-12-08
+    fwd_turn_radius_m: 0.65
+    fwd_clear_m: 0.20               # body gap to obstacles on planned paths (covers ~0.2 m localisation error)
+    fwd_arrive_heading: false       # false = shortest smooth path to each viewpoint, no loops to face it exactly
+    fwd_yaw_tol_deg: 12.0
+    fwd_lookahead_m: 0.40
+
+    # --- path following ---
+    lookahead_m: 0.7
+    goal_tolerance_m: 0.35
+    approach_distance_m: 1.0
+    final_lookahead_m: 0.4
+    reverse_heading_threshold_deg: 80.0
+
+    # --- planner clearance (robot half-width ~0.15 m) ---
+    lethal_radius_m: 0.22
+    inflation_radius_m: 0.43      # 0.38 -> 0.43 2026-12-09 (still hitting obstacles)
+    soft_radius_m: 0.8
+
+    # --- safety ---
+    stop_distance_m: 0.45          # Friday value again (0.7 on 12-07 for the old 15 cm roll; nudge now needs only 0.15 m + jerk fallback)
+    stop_cone_deg: 30.0
+    reverse_time_s: 1.2
+    reverse_neutral_s: 0.5         # neutral before the first pull
+    # Reverse = what the driver does on the controller (recorded on the floor 2026-12-07):
+    # 85 for 0.8 s (mostly brakes), let go 0.8 s, 85 again -> the car starts after ~0.6 s and backs up fast
+    # (up to 0.74 m/s). 90 was too weak to move the car on the floor.
+    reverse_tap_linear_x: -3.0     # first pull: throttle 85
+    reverse_tap_s: 0.8
+    reverse_wait_s: 0.8            # let go
+    reverse_linear_x: -3.0         # second pull: throttle 85 (needed to START moving)
+    reverse_max_speed_mps: 0.08    # ease off as soon as the car rolls back faster than this; pull 85 again below half of it
+    reverse_hold_linear_x: -1.6    # throttle 92 while rolling (was 90): gentler; 85 is pulled again if the car slows
+    reverse_max_m: 0.15            # back up at most this far per reverse (+ coast); 0.35 -> 0.25 -> 0.20 -> 0.15 (2026-12-10)
+    escape_time_s: 1.2            # boxed in (no safe turn): length of one short escape manoeuvre (car needs ~0.6 s to start)
+    stuck_time_s: 4.0
+    turn_timeout_s: 15.0          # K-turn gives up sooner (was 25: long back-and-forth on the spot, 2026-12-09)
+    goal_timeout_s: 45.0
+    max_recoveries_per_goal: 3
+
+    # --- mission ---
+    dwell_s: 1.5
+    turn_cost_next_m: 1.5         # route order penalises turning around: next leg (from the real heading) ...
+    turn_cost_m: 0.3              # ... and later legs, in metres per 180 deg
+    viewpoint_budget_s: 15.0      # per viewpoint: 15 s + route length / viewpoint_travel_mps (recoveries included), then skip it
+    viewpoint_travel_mps: 0.2
+    pass_pause_s: 1.0             # lane route: stop this long at each route point (~every 2 m) for sharp frames
+    viewpoint_done_radius_m: 0.0  # viewpoint done once the car passes within this distance (0 = must reach + dwell)
+    viewpoint_done_margin_m: 0.15 # + this, so reaching the edge of the circle counts
+    time_limit_s: 240.0           # head for the exit at 4:00 at the latest (user, 2026-12-11: whole run incl. exit within 5 min)
+    mission_deadline_s: 300.0     # must be AT the exit by 5:00 (full time points): leaves earlier when the drive there needs it
+    exit_speed_mps: 0.10          # time-to-exit estimate = path length / this + exit_margin_s
+    exit_margin_s: 35.0
+    loc_guard: true               # ignore AMCL jumps into walls / outside the arena; re-seed AMCL after loc_reseed_s
+    loc_reseed_s: 4.0
+    fallback_exit_color: ''
+    expected_labels: ['SAFE', 'INJURED', 'HOSTAGE', 'THREAT']
+    target_merge_radius_m: 0.6    # perception reports closer than this are the same board
+    control_rate_hz: 15.0

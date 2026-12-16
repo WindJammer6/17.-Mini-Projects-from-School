@@ -1,0 +1,7 @@
+﻿locked_test
+  [phone] frames 21 gt 21 | det recall 1.0 precision 0.84 false boxes 4 | class acc on found 0.857 | e2e correct 18/21 macroF1 0.774
+       normal_survivor [2 0 0 0]  missed 0
+               injured [0 5 0 0]  missed 0
+                threat [0 0 8 0]  missed 0
+               hostage [0 0 3 3]  missed 0
+-> C:\Users\user\Downloads\hmk4_robotics_export\hmk4_robotics\sar_dataset\results\eval_new_final.json

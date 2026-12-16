@@ -1,0 +1,34 @@
+# Coloured corner squares detected from the 2_12_2026_cleaned scan texture. Frame: map (metres).
+# Layout (map +y = "top"): yellow top-left, red top-right, blue bottom-left, green bottom-right.
+# Roles are NOT assigned yet: choose which colour is START and which is EXIT.
+# yaw is in radians, 0.0 = facing +x. Set it to the heading you want at each point.
+frame_id: map
+waypoints:
+  yellow:
+    corner: top-left
+    x: -2.810
+    y: 3.945
+    yaw: 0.0
+    square_size_m: [0.88, 1.32]
+    position_estimated: false
+  red:
+    corner: top-right
+    x: 2.868
+    y: 4.021
+    yaw: 0.0
+    square_size_m: [0.86, 1.12]
+    position_estimated: false
+  blue:
+    corner: bottom-left
+    x: -2.770
+    y: -4.447
+    yaw: 0.0
+    square_size_m: [0.86, 1.18]
+    position_estimated: false
+  green:
+    corner: bottom-right
+    x: 2.839
+    y: -4.455
+    yaw: 0.0
+    square_size_m: [0.86, 1.12]
+    position_estimated: false

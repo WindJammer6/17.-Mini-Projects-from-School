@@ -1,0 +1,153 @@
+# 18 of the 33 viewpoints in viewpoints.yaml (2026-12-09, user: too slow). Greedy set cover: every obstacle
+# is still seen from all 4 sides, counting a viewpoint for the sides within 70 deg of its direction.
+generated_by: sar_nav viewpoint_gen
+map: maps/map.yaml
+obstacles:
+- {id: 1, x: -1.542, y: -3.12, radius: 0.511}
+- {id: 2, x: 0.746, y: -3.08, radius: 0.177}
+- {id: 3, x: 1.991, y: -3.057, radius: 0.2}
+- {id: 4, x: -1.855, y: -1.127, radius: 0.189}
+- {id: 5, x: 2.025, y: -1.136, radius: 0.167}
+- {id: 6, x: 0.119, y: -0.46, radius: 0.775}
+- {id: 7, x: 1.86, y: 1.64, radius: 0.369}
+- {id: 8, x: -1.795, y: 1.677, radius: 0.189}
+- {id: 9, x: -0.447, y: 2.39, radius: 0.303}
+- {id: 10, x: -2.87, y: 0.392, radius: 0.424}
+viewpoints:
+- id: 1
+  x: -1.475
+  y: 0.125
+  yaw: 1.571
+  looks_at:
+  - [-1.795, 1.677]
+  - [-0.447, 2.39]
+  obstacle_ids: [8, 9]
+- id: 2
+  x: -0.675
+  y: -3.475
+  yaw: 0.0
+  looks_at:
+  - [0.746, -3.08]
+  - [1.991, -3.057]
+  obstacle_ids: [2, 3]
+- id: 3
+  x: -0.675
+  y: 1.325
+  yaw: -2.356
+  looks_at:
+  - [-1.855, -1.127]
+  - [-2.87, 0.392]
+  obstacle_ids: [4, 10]
+- id: 4
+  x: 0.525
+  y: -2.275
+  yaw: -3.142
+  looks_at:
+  - [-1.542, -3.12]
+  - [-1.855, -1.127]
+  obstacle_ids: [1, 4]
+- id: 5
+  x: 0.925
+  y: 1.325
+  yaw: -1.571
+  looks_at:
+  - [2.025, -1.136]
+  - [0.119, -0.46]
+  obstacle_ids: [5, 6]
+- id: 6
+  x: 1.325
+  y: -1.475
+  yaw: -1.571
+  looks_at:
+  - [0.746, -3.08]
+  - [1.991, -3.057]
+  obstacle_ids: [2, 3]
+- id: 7
+  x: -2.675
+  y: -2.275
+  yaw: 1.178
+  looks_at:
+  - [-1.855, -1.127]
+  - [-2.87, 0.392]
+  obstacle_ids: [4, 10]
+- id: 9
+  x: 0.125
+  y: -2.675
+  yaw: 1.178
+  looks_at:
+  - [2.025, -1.136]
+  - [0.119, -0.46]
+  obstacle_ids: [5, 6]
+- id: 11
+  x: 2.525
+  y: -2.675
+  yaw: 1.963
+  looks_at:
+  - [2.025, -1.136]
+  - [0.119, -0.46]
+  obstacle_ids: [5, 6]
+- id: 12
+  x: -2.675
+  y: -1.475
+  yaw: -0.785
+  looks_at:
+  - [-1.542, -3.12]
+  obstacle_ids: [1]
+- id: 13
+  x: -2.675
+  y: 2.525
+  yaw: -1.178
+  looks_at:
+  - [-1.795, 1.677]
+  - [-2.87, 0.392]
+  obstacle_ids: [8, 10]
+- id: 14
+  x: -0.675
+  y: 0.525
+  yaw: 0.393
+  looks_at:
+  - [1.86, 1.64]
+  obstacle_ids: [7]
+- id: 15
+  x: -0.675
+  y: 3.725
+  yaw: -1.571
+  looks_at:
+  - [-1.795, 1.677]
+  - [-0.447, 2.39]
+  obstacle_ids: [8, 9]
+- id: 17
+  x: 0.925
+  y: -4.275
+  yaw: 1.571
+  looks_at:
+  - [0.746, -3.08]
+  obstacle_ids: [2]
+- id: 18
+  x: 2.125
+  y: -0.275
+  yaw: 1.571
+  looks_at:
+  - [1.86, 1.64]
+  obstacle_ids: [7]
+- id: 20
+  x: -2.675
+  y: -3.875
+  yaw: 1.178
+  looks_at:
+  - [-1.542, -3.12]
+  obstacle_ids: [1]
+- id: 23
+  x: -2.675
+  y: -0.275
+  yaw: -1.178
+  looks_at:
+  - [-1.855, -1.127]
+  obstacle_ids: [4]
+- id: 32
+  x: 2.125
+  y: 2.925
+  yaw: -1.178
+  looks_at:
+  - [1.86, 1.64]
+  obstacle_ids: [7]

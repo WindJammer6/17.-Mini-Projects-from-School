@@ -1,0 +1,27 @@
+sar_perception:
+  ros__parameters:
+    # model files: filled in by the launch file (package share/models) unless set here
+    svm_backend: numpy            # numpy = models/svm_final.npz (works on Python 3.8); sklearn = the team's .pkl
+    device: auto                  # auto = cuda if available, else cpu
+    # the team's settings (infer_video.py) - change only together with the team
+    conf: 0.25
+    imgsz: 960
+    classify_every: 2             # team: 3; 2 since the frame rate is capped at 1.5/s (votes still arrive every ~1.3 s)
+    tracker: bytetrack.yaml
+    # ZED topics
+    image_topic: /zed/zed_node/rgb/image_rect_color
+    depth_topic: /zed/zed_node/depth/depth_registered
+    camera_info_topic: /zed/zed_node/rgb/camera_info
+    map_frame: map
+    # gating before a track is reported to the mission
+    min_votes: 3                  # classifier votes (one every 3rd frame) -> the track was seen for >= 7 frames
+    min_share: 0.5                # winning class's share of the accumulated probabilities
+    min_star_votes: 3             # frames that read the winning star colour before it is published as the exit
+                                  # (v2: the star is read on every frame, weighted by box height)
+    max_depth_age_s: 0.25
+    max_range_m: 8.0
+    republish_period_s: 1.0
+    publish_debug_image: false
+    max_rate_hz: 1.5              # frames/s cap (2026-12-09: CV load made the ZED odometry glitch, 0-20 -> 100-156 per run)
+    torch_threads: 2
+    snapshot_dir: /home/nvidia/sar_reports/snapshots   # a picture of every reported board, used in the end-of-run report

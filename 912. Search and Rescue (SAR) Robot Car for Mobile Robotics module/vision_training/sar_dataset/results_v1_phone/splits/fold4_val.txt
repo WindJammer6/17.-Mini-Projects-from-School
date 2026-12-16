@@ -1,0 +1,15 @@
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_023s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/12_A_far-boards-approach-robber_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_008s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/12_A_far-boards-approach-robber_t5s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/03_A_man-blue-star-2_t5s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_109s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_003s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/13_A_hostage-sketch_t1s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_005s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_110s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_024s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_000s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_B_010s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/03_A_man-blue-star-2_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/none_A_114s.jpg

@@ -1,0 +1,7 @@
+train: /home/jovyan/hmk4_robotics/sar_dataset/results/splits/fold2_train.txt
+val: /home/jovyan/hmk4_robotics/sar_dataset/results/splits/fold2_val.txt
+names:
+  0: normal_survivor
+  1: injured
+  2: threat
+  3: hostage

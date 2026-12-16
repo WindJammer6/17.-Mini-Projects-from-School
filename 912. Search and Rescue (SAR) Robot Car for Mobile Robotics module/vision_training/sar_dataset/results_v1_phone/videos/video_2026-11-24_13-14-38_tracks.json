@@ -1,0 +1,44 @@
+{
+ "1": {
+  "class": "hostage",
+  "vote_share": 0.8806050768174518,
+  "frames": 13,
+  "star": null
+ },
+ "3": {
+  "class": "normal_survivor",
+  "vote_share": 0.5149086667155621,
+  "frames": 8,
+  "star": "none"
+ },
+ "9": {
+  "class": "normal_survivor",
+  "vote_share": 0.9688212129172212,
+  "frames": 11,
+  "star": "none"
+ },
+ "13": {
+  "class": "normal_survivor",
+  "vote_share": 0.4709617598564046,
+  "frames": 21,
+  "star": "none"
+ },
+ "20": {
+  "class": "hostage",
+  "vote_share": 0.9679326303297113,
+  "frames": 26,
+  "star": null
+ },
+ "25": {
+  "class": "injured",
+  "vote_share": 0.8201489807748092,
+  "frames": 22,
+  "star": null
+ },
+ "29": {
+  "class": "injured",
+  "vote_share": 0.9175401038098561,
+  "frames": 75,
+  "star": null
+ }
+}

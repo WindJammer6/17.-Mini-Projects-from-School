@@ -1,0 +1,6 @@
+﻿
+LOCKED TEST end-to-end (conf 0.25, IoU 0.5):
+   normal_survivor: TP 2  FP 1  FN 0  P 0.67  R 1.0
+           injured: TP 5  FP 1  FN 0  P 0.83  R 1.0
+            threat: TP 8  FP 3  FN 0  P 0.73  R 1.0
+           hostage: TP 3  FP 2  FN 3  P 0.6  R 0.5

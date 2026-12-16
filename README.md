@@ -425,6 +425,10 @@ nil
 
 ## [12. Search and Rescue (SAR) Robot Car for Mobile Robotics module](https://github.com/WindJammer6/17.-Mini-Projects-from-School/tree/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module) <a name = "sar"></a>
 <p align="center"> 
+  The arena with obstacles (a squash court)<br>
+  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/Arena%20with%20obstacles%20(squash%20court).jpg"  width="520" height="240"><br>
+  Our robot car searching the arena for target boards<br>
+  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/Robot%20car%20in%20the%20arena.jpg"  width="400" height="300"><br>
   View from the robot car's ZED2 stereo camera in the arena (a squash court)<br>
   <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/ZED2%20camera%20view%20of%20the%20arena.jpg"  width="500" height="280"><br>
   Object detection and classification of the target boards on a test video (YOLO11s + ByteTrack + DINOv2 + SVM)<br>

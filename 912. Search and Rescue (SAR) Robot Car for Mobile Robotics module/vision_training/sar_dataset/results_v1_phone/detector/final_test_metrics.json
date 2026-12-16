@@ -1,0 +1,8 @@
+{
+ "precision": 0.9411158844655514,
+ "recall": 0.7611200273633327,
+ "mAP50": 0.885,
+ "mAP50_95": 0.6160039682539682,
+ "epochs": 150,
+ "weights": "/home/jovyan/hmk4_robotics/sar_dataset/results/detector/final/weights/last.pt"
+}

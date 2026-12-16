@@ -1,0 +1,8 @@
+path: .
+train: train/images
+val: test/images
+names:
+  0: normal_survivor
+  1: injured
+  2: threat
+  3: hostage

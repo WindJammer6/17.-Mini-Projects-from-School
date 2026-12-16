@@ -1,0 +1,26 @@
+﻿
+CV linear_C1 (pooled over folds): acc 0.928  macro-F1 0.914  n=538
+  confusion (rows true, cols pred): ['normal_survivor', 'injured', 'threat', 'hostage']
+   normal_survivor [197   1   2   0]
+           injured [ 3 59  6  0]
+            threat [  4   3 172  11]
+           hostage [ 2  1  6 71]
+  per-fold macro-F1 mean 0.873 sd 0.074
+
+CV linear_C10 (pooled over folds): acc 0.924  macro-F1 0.912  n=538
+  confusion (rows true, cols pred): ['normal_survivor', 'injured', 'threat', 'hostage']
+   normal_survivor [195   1   4   0]
+           injured [ 0 63  5  0]
+            threat [  4   5 173   8]
+           hostage [ 2  1 11 66]
+  per-fold macro-F1 mean 0.885 sd 0.044
+
+CV rbf_C10 (pooled over folds): acc 0.929  macro-F1 0.917  n=538
+  confusion (rows true, cols pred): ['normal_survivor', 'injured', 'threat', 'hostage']
+   normal_survivor [197   0   3   0]
+           injured [ 2 60  6  0]
+            threat [  4   2 175   9]
+           hostage [ 2  1  9 68]
+  per-fold macro-F1 mean 0.881 sd 0.057
+
+chosen by CV: rbf_C10

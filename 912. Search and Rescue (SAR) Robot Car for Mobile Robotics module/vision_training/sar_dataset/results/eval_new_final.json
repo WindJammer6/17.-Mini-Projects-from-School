@@ -1,0 +1,66 @@
+{
+ "locked_test": {
+  "phone": {
+   "frames": 21,
+   "gt_boxes": 21,
+   "detection_recall": 1.0,
+   "detection_precision": 0.84,
+   "false_boxes": 4,
+   "class_acc_on_found_boxes": 0.857,
+   "e2e_macro_f1": 0.774,
+   "e2e_correct_of_gt": "18/21",
+   "per_class": {
+    "normal_survivor": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 0,
+     "missed_by_detector": 0
+    },
+    "injured": {
+     "tp": 5,
+     "fp": 1,
+     "fn": 0,
+     "missed_by_detector": 0
+    },
+    "threat": {
+     "tp": 8,
+     "fp": 3,
+     "fn": 0,
+     "missed_by_detector": 0
+    },
+    "hostage": {
+     "tp": 3,
+     "fp": 2,
+     "fn": 3,
+     "missed_by_detector": 0
+    }
+   },
+   "confusion_on_found(rows=true,cols=pred)": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     8,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     3
+    ]
+   ]
+  }
+ }
+}

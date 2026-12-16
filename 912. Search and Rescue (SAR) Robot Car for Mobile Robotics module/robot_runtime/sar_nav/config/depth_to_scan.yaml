@@ -1,0 +1,10 @@
+# ZED left camera is 13-14 cm off the floor (measured 2026-12-02; the depth image agrees: 0.14 m) and
+# pitched ~6-8 deg nose up. scan_level (robot.launch.py) moves the scan rows to the horizon with the IMU, so the
+# scan is a horizontal slice at camera height: it sees anything taller than ~14 cm (walls, cones, boxes).
+depthimage_to_laserscan:
+  ros__parameters:
+    scan_time: 0.066
+    range_min: 0.3
+    range_max: 8.0
+    scan_height: 10            # rows averaged around the image centre row (more robust than 1)
+    output_frame: zed_left_camera_frame

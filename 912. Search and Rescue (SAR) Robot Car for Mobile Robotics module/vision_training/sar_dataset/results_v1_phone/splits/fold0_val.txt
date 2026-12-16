@@ -1,0 +1,17 @@
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/10_A_kid-laughing_t1s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_084s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/09_A_robber-board_t5s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/08_A_kid-sitting_t1s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/09_A_robber-board_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/10_A_kid-laughing_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_086s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/11_A_robber-woman-near-cone_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_099s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/08_A_kid-sitting_t5s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_101s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/multi_A_096s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/11_A_robber-woman-near-cone_t5s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/09_A_robber-board_t1s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/10_A_kid-laughing_t5s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/08_A_kid-sitting_t3s.jpg
+/home/jovyan/hmk4_robotics/sar_dataset/train/images/none_A_103s.jpg

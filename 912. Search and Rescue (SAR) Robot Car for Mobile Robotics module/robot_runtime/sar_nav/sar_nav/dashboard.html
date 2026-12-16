@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAR car – live</title>
+<style>
+  :root {
+    --bg: #111418; --panel: #1a1f26; --line: #2a313b; --text: #e6e9ee; --dim: #8b95a3;
+    --ok: #3ccf6e; --warn: #f2b33d; --bad: #ff5a5a; --accent: #4aa8ff;
+    --red: #e5484d; --blue: #3b82f6; --green: #22c55e; --yellow: #facc15;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.35 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { display: flex; gap: 10px; padding: 10px 12px; align-items: stretch; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+  .tile { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; min-width: 120px; }
+  .tile .k { color: var(--dim); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+  .tile .v { font-size: 22px; font-weight: 650; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .tile .s { color: var(--dim); font-size: 12px; margin-top: 2px; }
+  #clockTile { min-width: 230px; }
+  .bar { height: 6px; background: #2b323c; border-radius: 3px; margin-top: 6px; overflow: hidden; position: relative; }
+  .bar > div { height: 100%; background: var(--accent); width: 0; }
+  .chip { display: inline-block; width: 18px; height: 18px; border-radius: 4px; vertical-align: -3px; margin-right: 6px; border: 1px solid #0006; }
+  #conn { margin-left: auto; align-self: center; font-size: 12px; color: var(--dim); }
+  #conn b { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--bad); margin-right: 6px; vertical-align: -1px; }
+  #alerts { padding: 0 12px; }
+  .alert { margin-top: 8px; padding: 8px 12px; border-radius: 6px; background: #3a1d1d; border: 1px solid var(--bad); color: #ffd0d0; }
+  .alert.warn { background: #3a311a; border-color: var(--warn); color: #ffe9b8; }
+  main { display: grid; grid-template-columns: minmax(420px, 1.25fr) minmax(360px, 1fr); gap: 12px; padding: 12px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px; min-width: 0; }
+  .panel h2 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .07em; color: var(--dim); font-weight: 600; display: flex; align-items: center; gap: 8px; }
+  .panel h2 .r { margin-left: auto; text-transform: none; letter-spacing: 0; font-weight: 400; }
+  #mapWrap { position: relative; }
+  #map { width: 100%; display: block; border-radius: 6px; background: #0b0d10; cursor: grab; }
+  #legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--dim); margin-top: 6px; }
+  #legend span i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+  #camWrap { position: relative; background: #000; border-radius: 6px; overflow: hidden; aspect-ratio: 16/9; }
+  #cam { width: 100%; height: 100%; object-fit: contain; display: block; }
+  #camMsg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--dim); }
+  #inview { margin-top: 6px; font-size: 13px; min-height: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  th { color: var(--dim); font-weight: 500; font-size: 11px; text-transform: uppercase; }
+  td.num { font-variant-numeric: tabular-nums; }
+  img.thumb { height: 48px; border-radius: 4px; cursor: zoom-in; display: block; }
+  .lab { padding: 2px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; color: #111; white-space: nowrap; }
+  #log { height: 260px; overflow-y: auto; font: 12px/1.4 ui-monospace, Menlo, Consolas, monospace; background: #0d1014; border-radius: 6px; padding: 6px 8px; }
+  #log div { white-space: pre-wrap; word-break: break-word; }
+  #log .WARN { color: var(--warn); } #log .ERROR, #log .FATAL { color: var(--bad); }
+  #log .t { color: var(--dim); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; font-size: 13px; }
+  .grid2 .k { color: var(--dim); }
+  .grid2 .v { text-align: right; font-variant-numeric: tabular-nums; }
+  .ok { color: var(--ok); } .warnc { color: var(--warn); } .badc { color: var(--bad); }
+  .col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  #lightbox { position: fixed; inset: 0; background: #000c; display: none; align-items: center; justify-content: center; z-index: 9; cursor: zoom-out; }
+  #lightbox img { max-width: 92vw; max-height: 92vh; border-radius: 6px; }
+  a { color: var(--accent); }
+  label { color: var(--dim); font-size: 12px; cursor: pointer; }
+  button { background: #2a313b; color: var(--text); border: 1px solid var(--line); border-radius: 5px; padding: 2px 8px; font-size: 12px; cursor: pointer; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="tile"><div class="k">Start</div><div class="v" id="start">–</div></div>
+  <div class="tile" id="clockTile"><div class="k">Mission time</div>
+    <div class="v" id="clock">0:00</div>
+    <div class="bar"><div id="clockBar"></div></div>
+    <div class="s" id="clockSub">not started</div></div>
+  <div class="tile"><div class="k">Phase</div><div class="v" id="phase">–</div><div class="s" id="stateSub">–</div></div>
+  <div class="tile"><div class="k">Exit (star colour)</div><div class="v" id="exit">–</div><div class="s" id="exitSub">no star seen yet</div></div>
+  <div class="tile"><div class="k">Viewpoints</div><div class="v" id="vps">–</div><div class="s" id="vpsSub">–</div></div>
+  <div class="tile"><div class="k">Boards found</div><div class="v" id="nTargets">0</div><div class="s" id="targetsSub">–</div></div>
+  <div id="conn"><b></b><span>connecting…</span></div>
+</header>
+<div id="alerts"></div>
+<main>
+  <div class="col">
+    <div class="panel">
+      <h2>Map &amp; localisation <span class="r"><label><input type="checkbox" id="showScan" checked> scan</label>
+        &nbsp;<label><input type="checkbox" id="showTrail" checked> trail</label>
+        &nbsp;<label><input type="checkbox" id="follow"> follow car</label>
+        &nbsp;<button id="fit">fit</button></span></h2>
+      <div id="mapWrap"><canvas id="map" width="900" height="900"></canvas></div>
+      <div id="legend">
+        <span><i style="background:#4aa8ff"></i>car (ring = 2σ AMCL)</span>
+        <span><i style="background:#ff6b6b"></i>scan</span>
+        <span><i style="background:#9a7bff"></i>driven trail</span>
+        <span><i style="background:#2dd4bf"></i>planned path</span>
+        <span><i style="background:#3ccf6e"></i>viewpoint done</span>
+        <span><i style="background:#8b95a3"></i>to do</span>
+        <span><i style="background:#ff5a5a"></i>dropped</span>
+        <span>◆ board found</span>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Mission log <span class="r"><label><input type="checkbox" id="warnOnly"> warnings only</label>
+        &nbsp;<label><input type="checkbox" id="autoscroll" checked> follow</label></span></h2>
+      <div id="log"></div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="panel">
+      <h2>Camera (CV, annotated) <span class="r" id="camRate"></span></h2>
+      <div id="camWrap"><img id="cam" alt=""><div id="camMsg">waiting for camera…</div></div>
+      <div id="inview"></div>
+    </div>
+    <div class="panel">
+      <h2>Boards found <span class="r" id="reportLinks"></span></h2>
+      <table><thead><tr><th>#</th><th>Photo</th><th>Label</th><th>Conf.</th><th>Map x, y</th><th>Seen at</th></tr></thead>
+        <tbody id="targets"><tr><td colspan="6" style="color:var(--dim)">none yet</td></tr></tbody></table>
+    </div>
+    <div class="panel">
+      <h2>Health</h2>
+      <div class="grid2" id="health"></div>
+    </div>
+  </div>
+</main>
+<div id="lightbox"><img alt=""></div>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const COLOR = { red: '#e5484d', blue: '#3b82f6', green: '#22c55e', yellow: '#facc15' };
+const LABEL_RAW = { safe: ['#3ccf6e', 'SAFE'], normal_survivor: ['#3ccf6e', 'SAFE'], injured: ['#ffa53d', 'INJURED'],
+  threat: ['#ff5a5a', 'THREAT'], hostage: ['#c77dff', 'HOSTAGE'] };
+const LABEL = new Proxy({}, { get: (_, k) => typeof k === 'string' ? LABEL_RAW[k.toLowerCase()] : undefined });
+const fmt = s => { if (s == null || isNaN(s)) return '–'; s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const chip = c => c ? `<span class="chip" style="background:${COLOR[c] || '#888'}"></span>${esc(c)}` : '–';
+
+let S = null, ST = { waypoints: {}, viewpoints: [], obstacles: [] }, mapImg = null, mapStamp = null;
+let trail = [], trailKnown = 0, needFullTrail = true, logSince = 0, lastOk = 0;
+let view = null;   // {cx, cy, scale}: world centre, px per metre
+
+fetch('static.json').then(r => r.json()).then(j => { ST = j; view = null; }).catch(() => {});
+
+// ---------------------------------------------------------------- polling
+async function poll() {
+  try {
+    const r = await fetch(`state.json?since=${logSince}${needFullTrail ? '&trail=full' : ''}`, { cache: 'no-store' });
+    S = await r.json();
+    lastOk = Date.now();
+    mergeTrail();
+    if (S.map && S.map.stamp !== mapStamp) loadMap(S.map.stamp);
+    for (const e of S.log) addLog(e);
+    if (S.log.length) logSince = S.log[S.log.length - 1].n;
+    render();
+  } catch (e) { /* shown by the connection indicator */ }
+  setConn();
+  setTimeout(poll, 500);
+}
+function mergeTrail() {
+  if (needFullTrail || S.trail_len < trailKnown) { trail = S.trail.slice(); needFullTrail = false; }
+  else {
+    const n = S.trail_len - trailKnown;
+    if (n > S.trail.length) { needFullTrail = true; }
+    else if (n > 0) trail.push(...S.trail.slice(S.trail.length - n));
+  }
+  trailKnown = S.trail_len;
+}
+let mapLoading = null;
+function loadMap(stamp) {
+  if (mapLoading === stamp) return;
+  mapLoading = stamp;
+  const im = new Image();
+  im.onload = () => { mapImg = im; mapStamp = stamp; drawMap(); };
+  im.onerror = () => { mapLoading = null; };
+  im.src = 'map.png?v=' + stamp;
+}
+function setConn() {
+  const age = (Date.now() - lastOk) / 1000;
+  const ok = lastOk && age < 3;
+  $('conn').querySelector('b').style.background = ok ? 'var(--ok)' : 'var(--bad)';
+  $('conn').querySelector('span').textContent = ok ? 'live' : (lastOk ? `NO DATA for ${Math.round(age)} s` : 'connecting…');
+}
+
+// camera: swap frames without flicker
+function camLoop() {
+  const im = new Image();
+  const done = () => setTimeout(camLoop, 400);
+  im.onload = () => { $('cam').src = im.src; $('camMsg').style.display = 'none'; done(); };
+  im.onerror = () => { $('camMsg').style.display = 'flex'; done(); };
+  im.src = 'cam.jpg?t=' + Date.now();
+}
+
+// ---------------------------------------------------------------- header / panels
+function render() {
+  const R = S.report || {};
+  $('start').innerHTML = chip(R.start_color);
+  const el = R.elapsed_s || 0, lim = R.time_limit_s || 540;
+  $('clock').textContent = fmt(el);
+  $('clockBar').style.width = Math.min(100, 100 * el / lim) + '%';
+  $('clockBar').style.background = R.going_to_exit || el > lim ? 'var(--warn)' : (el > lim - 60 ? 'var(--warn)' : 'var(--accent)');
+  $('clockSub').textContent = !el ? 'not started (waiting for localisation / start)' :
+    R.finished ? 'finished' : R.going_to_exit ? `exit phase since ${fmt(lim)}` : `exit at ${fmt(lim)} — in ${fmt(lim - el)}`;
+
+  let phase = 'exploring', cls = '';
+  if (R.finished) { phase = 'DONE'; cls = 'ok'; }
+  else if (R.going_to_exit) { phase = 'TO EXIT'; cls = 'warnc'; }
+  else if (!el) phase = 'waiting';
+  $('phase').innerHTML = `<span class="${cls}">${phase}</span>`;
+  const g = R.goal;
+  $('stateSub').textContent = (R.finished ? R.finished : (S.state || R.state || '')) +
+    (g && !R.finished ? ` · goal: ${g.kind === 'exit' ? 'exit ' + (g.color || '') : 'viewpoint ' + g.id}` : '');
+
+  const ex = R.exit_color;
+  $('exit').innerHTML = ex ? chip(ex) : '<span class="warnc">none</span>';
+  const votes = Object.entries(R.star_votes || {}).sort((a, b) => b[1] - a[1]).map(([c, n]) => `${c} ${n}`).join(', ');
+  $('exitSub').textContent = ex ? `star readings: ${votes || '–'}` + (S.star ? ` · last ${Math.round(S.star.age)} s ago` : '')
+    : (R.going_to_exit ? 'no star seen: fallback = easiest square' : 'no star seen yet');
+
+  const nvp = ST.viewpoints.length;
+  const vis = (R.visited_ids || []).length, drop = (R.dropped_ids || []).length;
+  $('vps').textContent = nvp ? `${vis}/${nvp}` : (R.viewpoints_visited ?? '–');
+  $('vpsSub').textContent = `${R.viewpoints_left ?? '–'} queued · ${drop} dropped`;
+
+  const T = R.targets || [];
+  $('nTargets').textContent = T.length;
+  const cnt = {};
+  for (const t of T) cnt[t.label] = (cnt[t.label] || 0) + 1;
+  $('targetsSub').textContent = Object.entries(cnt).map(([l, n]) => `${(LABEL[l] || [0, l])[1]} ${n}`).join(' · ') || '–';
+  renderTargets(T);
+  renderInView();
+  renderHealth();
+  renderAlerts();
+  drawMap();
+}
+
+let targetsKey = '';
+function renderTargets(T) {
+  const key = JSON.stringify(T.map(t => [t.id, t.label, t.label_share, t.snapshot, t.x, t.y]));
+  if (key === targetsKey) return;
+  targetsKey = key;
+  if (!T.length) { $('targets').innerHTML = '<tr><td colspan="6" style="color:var(--dim)">none yet</td></tr>'; return; }
+  const v = Date.now();
+  $('targets').innerHTML = T.slice().reverse().map(t => {
+    const [c, name] = LABEL[t.label] || ['#aaa', t.label];
+    const ph = t.snapshot ? `<img class="thumb" src="file?p=${encodeURIComponent(t.snapshot)}&v=${v}" alt="">` : '';
+    return `<tr><td class="num">${t.id}</td><td>${ph}</td><td><span class="lab" style="background:${c}">${esc(name)}</span></td>
+      <td class="num">${Math.round(100 * t.label_share)}%</td><td class="num">${t.x.toFixed(2)}, ${t.y.toFixed(2)}</td>
+      <td class="num">${fmt(t.first_seen_s)}</td></tr>`;
+  }).join('');
+}
+function renderInView() {
+  const tr = S.tracks || [];
+  $('camRate').textContent = S.cam_age == null ? 'no frames' : `${S.rates.camera} fps · ${S.cam_age < 3 ? 'live' : S.cam_age + ' s old'}`;
+  $('inview').innerHTML = tr.length ? 'In view: ' + tr.map(t => {
+    const [c, name] = LABEL[t.label] || ['#666', t.label ? t.label : 'classifying…'];
+    return `<span class="lab" style="background:${c}">#${t.id} ${esc(name)}${t.star ? ' ★' + esc(t.star) : ''}${t.range ? ' ' + t.range + ' m' : ''}</span>`;
+  }).join(' ') : '<span style="color:var(--dim)">no board in view</span>';
+}
+function renderHealth() {
+  const c = S.cov, sys = S.sys || {}, r = S.rates || {};
+  const sx = c ? Math.sqrt(Math.max(0, c[0])) : null, sy = c ? Math.sqrt(Math.max(0, c[2])) : null;
+  const sth = c ? Math.sqrt(Math.max(0, c[3])) * 180 / Math.PI : null;
+  const lev = (v, w, b) => v == null ? '' : v >= b ? 'badc' : v >= w ? 'warnc' : 'ok';
+  const row = (k, v, cl = '') => `<div class="k">${k}</div><div class="v ${cl}">${v}</div>`;
+  const p = S.pose;
+  const lin = S.cmd.lin;
+  $('health').innerHTML =
+    row('Car pose (axle)', p ? `${p[0].toFixed(2)}, ${p[1].toFixed(2)} · ${Math.round(p[2] * 180 / Math.PI)}°` : 'not localised', p ? '' : 'badc') +
+    row('AMCL σx / σy', sx == null ? '–' : `${sx.toFixed(2)} / ${sy.toFixed(2)} m`, lev(Math.max(sx, sy), 0.25, 0.5)) +
+    row('AMCL σθ', sth == null ? '–' : `${sth.toFixed(1)}°`, lev(sth, 10, 20)) +
+    row('AMCL last update', S.amcl_age == null ? '–' : `${S.amcl_age} s ago`, lev(S.amcl_age, 5, 15)) +
+    row('Speed', `${S.speed.toFixed(2)} m/s`) +
+    row('Command', S.cmd.age == null || S.cmd.age > 2 ? 'none' : `${lin > 0 ? 'fwd' : lin < 0 ? '<b>REVERSE</b>' : 'stop'} ${lin} · steer ${S.cmd.ang}`) +
+    row('Scan rate', `${r.scan} Hz`, lev(-r.scan, -2, -0.5)) +
+    row('CV rate', `${r.tracks} Hz`, lev(-r.tracks, -0.8, -0.2)) +
+    row('CPU', sys.cpu == null ? '–' : `${sys.cpu}% · load ${sys.load}`, lev(sys.cpu, 85, 97)) +
+    row('Memory', sys.mem == null ? '–' : `${sys.mem}%`, lev(sys.mem, 85, 95)) +
+    row('Temperature', sys.temp == null ? '–' : `${sys.temp} °C`, lev(sys.temp, 75, 88)) +
+    row('Trail points', S.trail_len);
+}
+function renderAlerts() {
+  const a = [], R = S.report || {}, c = S.cov;
+  if (!S.pose) a.push(['bad', 'Not localised: no map → car transform yet (AMCL / ZED running?).']);
+  if (S.amcl_age != null && S.amcl_age > 15) a.push(['warn', `AMCL has not updated for ${S.amcl_age} s.`]);
+  if (c && Math.max(c[0], c[2]) > 0.25) a.push(['warn', `Localisation uncertain: σ ≈ ${Math.sqrt(Math.max(c[0], c[2])).toFixed(2)} m.`]);
+  if (S.rates && S.rates.scan < 0.5) a.push(['bad', 'No /scan: the car cannot see obstacles.']);
+  if (S.cam_age != null && S.cam_age > 5) a.push(['warn', `Camera/CV frames are ${S.cam_age} s old.`]);
+  if (!R.state && !S.state) a.push(['warn', 'No mission node data (launched with mission:=false?).']);
+  $('alerts').innerHTML = a.map(([k, t]) => `<div class="alert ${k === 'warn' ? 'warn' : ''}">${esc(t)}</div>`).join('');
+}
+
+// ---------------------------------------------------------------- log
+function addLog(e) {
+  const d = document.createElement('div');
+  d.className = e.level;
+  d.innerHTML = `<span class="t">${esc(e.t)} ${esc(e.node.replace('sar_', ''))}</span> ${esc(e.msg)}`;
+  if ($('warnOnly').checked && e.level === 'INFO') d.style.display = 'none';
+  const L = $('log');
+  L.appendChild(d);
+  while (L.children.length > 400) L.removeChild(L.firstChild);
+  if ($('autoscroll').checked) L.scrollTop = L.scrollHeight;
+}
+$('warnOnly').onchange = () => { for (const d of $('log').children) d.style.display = $('warnOnly').checked && d.className === 'INFO' ? 'none' : ''; };
+
+// ---------------------------------------------------------------- map
+const cv = $('map'), ctx = cv.getContext('2d');
+function fitView() {
+  let xs = [], ys = [];
+  for (const w of Object.values(ST.waypoints)) { xs.push(w.x); ys.push(w.y); }
+  for (const v of ST.viewpoints) { xs.push(v.x); ys.push(v.y); }
+  if (!xs.length && S && S.map) { const m = S.map; xs = [m.ox, m.ox + m.w * m.res]; ys = [m.oy, m.oy + m.h * m.res]; }
+  if (!xs.length) return null;
+  const x0 = Math.min(...xs) - 0.9, x1 = Math.max(...xs) + 0.9, y0 = Math.min(...ys) - 0.9, y1 = Math.max(...ys) + 0.9;
+  return { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, scale: Math.min(cv.width / (x1 - x0), cv.height / (y1 - y0)) };
+}
+$('fit').onclick = () => { view = null; $('follow').checked = false; };
+function resizeCanvas() {
+  const w = cv.clientWidth, dpr = window.devicePixelRatio || 1;
+  const h = Math.min(w, window.innerHeight * 0.72);
+  if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) {
+    cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); cv.style.height = h + 'px'; view = null;
+  }
+}
+window.addEventListener('resize', resizeCanvas);
+// pan / zoom
+let drag = null;
+cv.addEventListener('mousedown', e => { drag = { x: e.clientX, y: e.clientY }; cv.style.cursor = 'grabbing'; });
+window.addEventListener('mouseup', () => { drag = null; cv.style.cursor = 'grab'; });
+window.addEventListener('mousemove', e => {
+  if (!drag || !view) return;
+  const dpr = window.devicePixelRatio || 1;
+  view.cx -= (e.clientX - drag.x) * dpr / view.scale; view.cy += (e.clientY - drag.y) * dpr / view.scale;
+  drag = { x: e.clientX, y: e.clientY }; $('follow').checked = false; drawMap();
+});
+cv.addEventListener('wheel', e => { if (!view) return; e.preventDefault(); view.scale *= e.deltaY < 0 ? 1.15 : 1 / 1.15; drawMap(); }, { passive: false });
+
+function drawMap() {
+  if (!S) return;
+  resizeCanvas();
+  if (!view) view = fitView();
+  if (!view) return;
+  const R = S.report || {};
+  if ($('follow').checked && S.pose) { view.cx = S.pose[0]; view.cy = S.pose[1]; }
+  const W = cv.width, H = cv.height, k = view.scale, dpr = window.devicePixelRatio || 1;
+  const X = x => W / 2 + (x - view.cx) * k, Y = y => H / 2 - (y - view.cy) * k;
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = '#0b0d10'; ctx.fillRect(0, 0, W, H);
+  const m = S.map;
+  if (mapImg && m) {
+    ctx.imageSmoothingEnabled = false;
+    ctx.drawImage(mapImg, X(m.ox), Y(m.oy + m.h * m.res), m.w * m.res * k, m.h * m.res * k);
+  }
+  // 1 m grid
+  ctx.strokeStyle = 'rgba(74,168,255,0.10)'; ctx.lineWidth = 1;
+  for (let gx = Math.floor(view.cx - W / 2 / k); gx < view.cx + W / 2 / k; gx++) { ctx.beginPath(); ctx.moveTo(X(gx), 0); ctx.lineTo(X(gx), H); ctx.stroke(); }
+  for (let gy = Math.floor(view.cy - H / 2 / k); gy < view.cy + H / 2 / k; gy++) { ctx.beginPath(); ctx.moveTo(0, Y(gy)); ctx.lineTo(W, Y(gy)); ctx.stroke(); }
+
+  // corner squares
+  const font = s => `${Math.round(s * dpr)}px system-ui, sans-serif`;
+  for (const [c, w] of Object.entries(ST.waypoints)) {
+    const sw = (w.size || [0.9, 0.9])[0], sh = (w.size || [0.9, 0.9])[1];
+    const isExit = R.exit_color === c, isStart = R.start_color === c, isGoal = R.goal && R.goal.kind === 'exit' && R.goal.color === c;
+    ctx.globalAlpha = isExit || isGoal ? 0.55 : 0.28; ctx.fillStyle = COLOR[c] || '#888';
+    ctx.fillRect(X(w.x - sw / 2), Y(w.y + sh / 2), sw * k, sh * k);
+    ctx.globalAlpha = 1;
+    if (isExit || isGoal) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 3 * dpr; ctx.strokeRect(X(w.x - sw / 2), Y(w.y + sh / 2), sw * k, sh * k); }
+    ctx.fillStyle = '#fff'; ctx.font = font(12); ctx.textAlign = 'center';
+    ctx.fillText((isExit ? '★ EXIT ' : isStart ? 'START ' : '') + c, X(w.x), Y(w.y) + 4 * dpr);
+  }
+  // planned path
+  if (S.path && S.path.length > 1) {
+    ctx.strokeStyle = '#2dd4bf'; ctx.lineWidth = 2 * dpr; ctx.setLineDash([6 * dpr, 5 * dpr]);
+    ctx.beginPath(); S.path.forEach(([x, y], i) => i ? ctx.lineTo(X(x), Y(y)) : ctx.moveTo(X(x), Y(y))); ctx.stroke(); ctx.setLineDash([]);
+  }
+  // trail
+  if ($('showTrail').checked && trail.length > 1) {
+    ctx.strokeStyle = 'rgba(154,123,255,0.85)'; ctx.lineWidth = 2 * dpr;
+    ctx.beginPath(); trail.forEach(([x, y], i) => i ? ctx.lineTo(X(x), Y(y)) : ctx.moveTo(X(x), Y(y))); ctx.stroke();
+  }
+  // viewpoints
+  const visited = new Set(R.visited_ids || []), dropped = new Set(R.dropped_ids || []);
+  const goalId = R.goal && R.goal.kind === 'viewpoint' ? R.goal.id : null;
+  for (const v of ST.viewpoints) {
+    const col = dropped.has(v.id) ? '#ff5a5a' : visited.has(v.id) ? '#3ccf6e' : '#8b95a3';
+    const r = 5 * dpr;
+    ctx.fillStyle = col; ctx.strokeStyle = col; ctx.lineWidth = 2 * dpr;
+    ctx.beginPath(); ctx.arc(X(v.x), Y(v.y), r, 0, 7); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(X(v.x), Y(v.y)); ctx.lineTo(X(v.x + 0.3 * Math.cos(v.yaw)), Y(v.y + 0.3 * Math.sin(v.yaw))); ctx.stroke();
+    if (v.id === goalId) { ctx.strokeStyle = '#fff'; ctx.beginPath(); ctx.arc(X(v.x), Y(v.y), r + 5 * dpr, 0, 7); ctx.stroke(); }
+    ctx.fillStyle = '#cfd6df'; ctx.font = font(10); ctx.textAlign = 'left'; ctx.fillText(v.id, X(v.x) + 7 * dpr, Y(v.y) - 6 * dpr);
+  }
+  // scan
+  if ($('showScan').checked && S.scan) {
+    ctx.fillStyle = '#ff6b6b';
+    for (const [x, y] of S.scan) ctx.fillRect(X(x) - 1.5 * dpr, Y(y) - 1.5 * dpr, 3 * dpr, 3 * dpr);
+  }
+  // boards
+  for (const t of (R.targets || [])) {
+    const [c] = LABEL[t.label] || ['#aaa'];
+    const s = 7 * dpr, px = X(t.x), py = Y(t.y);
+    ctx.fillStyle = c; ctx.strokeStyle = '#000'; ctx.lineWidth = 1.5 * dpr;
+    ctx.beginPath(); ctx.moveTo(px, py - s); ctx.lineTo(px + s, py); ctx.lineTo(px, py + s); ctx.lineTo(px - s, py); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#fff'; ctx.font = font(11); ctx.textAlign = 'left'; ctx.fillText('#' + t.id, px + s + 2, py + 4 * dpr);
+  }
+  // car + uncertainty
+  if (S.pose) {
+    const [x, y, yaw] = S.pose, c = S.cov;
+    if (c) {   // 2-sigma ellipse from the xy covariance
+      const a = c[0], b = c[1], d = c[2], tr = (a + d) / 2, det = Math.sqrt(Math.max(0, ((a - d) / 2) ** 2 + b * b));
+      const l1 = tr + det, l2 = Math.max(0, tr - det), ang = Math.atan2(l1 - a, b || 1e-9);
+      ctx.save(); ctx.translate(X(x), Y(y)); ctx.rotate(-ang);
+      ctx.strokeStyle = 'rgba(74,168,255,0.9)'; ctx.fillStyle = 'rgba(74,168,255,0.15)'; ctx.lineWidth = 1.5 * dpr;
+      ctx.beginPath(); ctx.ellipse(0, 0, Math.max(2, 2 * Math.sqrt(l1) * k), Math.max(2, 2 * Math.sqrt(l2) * k), 0, 0, 7); ctx.fill(); ctx.stroke();
+      ctx.restore();
+    }
+    ctx.save(); ctx.translate(X(x), Y(y)); ctx.rotate(-yaw);
+    const L0 = -0.10 * k, L1 = 0.42 * k, hw = 0.14 * k;   // body from just behind the rear axle to the bumper
+    ctx.fillStyle = 'rgba(74,168,255,0.85)'; ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5 * dpr;
+    ctx.beginPath(); ctx.rect(L0, -hw, L1 - L0, 2 * hw); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.moveTo(L1, 0); ctx.lineTo(L1 - 0.12 * k, -hw * 0.7); ctx.lineTo(L1 - 0.12 * k, hw * 0.7); ctx.closePath(); ctx.fill();
+    ctx.restore();
+  }
+}
+
+// ---------------------------------------------------------------- report links + lightbox
+async function reportLinks() {
+  try {
+    const j = await (await fetch('reports.json', { cache: 'no-store' })).json();
+    const want = j.files.filter(f => /\.(pdf|csv|txt)$/.test(f.name));
+    $('reportLinks').innerHTML = j.run ? `saved report (${esc(j.run)}): ` + want.map(f => `<a href="file?p=${encodeURIComponent(f.path)}&dl=1">${esc(f.name.split('.').pop())}</a>`).join(' · ') : '';
+  } catch (e) {}
+  setTimeout(reportLinks, 10000);
+}
+document.addEventListener('click', e => {
+  if (e.target.classList.contains('thumb')) { $('lightbox').querySelector('img').src = e.target.src; $('lightbox').style.display = 'flex'; }
+});
+$('lightbox').onclick = () => { $('lightbox').style.display = 'none'; };
+
+poll(); camLoop(); reportLinks();
+</script>
+</body>
+</html>

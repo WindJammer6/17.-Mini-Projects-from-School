@@ -1,0 +1,6903 @@
+[
+ {
+  "file": "arena_A1_00071",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00071.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 281,
+  "time": 9.37,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     771,
+     215,
+     297,
+     363
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1108,
+     402,
+     41,
+     43
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00073",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00073.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 289,
+  "time": 9.63,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     770,
+     218,
+     267,
+     352
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1110,
+     400,
+     40,
+     45
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00077",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00077.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 304,
+  "time": 10.13,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     770,
+     211,
+     300,
+     367
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1108,
+     403,
+     43,
+     45
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00078",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00078.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 308,
+  "time": 10.27,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     775,
+     210,
+     303,
+     371
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1116,
+     405,
+     43,
+     45
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00094",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00094.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 372,
+  "time": 12.4,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     771,
+     219,
+     298,
+     363
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1109,
+     404,
+     42,
+     45
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00105",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00105.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 492,
+  "time": 16.4,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     377,
+     230,
+     275,
+     319
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     758,
+     397,
+     28,
+     34
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00139",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00139.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 534,
+  "time": 17.8,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     532,
+     258,
+     227,
+     286
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     848,
+     406,
+     31,
+     35
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00148",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00148.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 566,
+  "time": 18.87,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     670,
+     270,
+     199,
+     263
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     972,
+     399,
+     36,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00156",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00156.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 596,
+  "time": 19.87,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     950,
+     94,
+     329,
+     576
+    ]
+   },
+   {
+    "cls": "normal_red_star",
+    "box": [
+     824,
+     421,
+     23,
+     36
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00234",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00234.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 901,
+  "time": 30.03,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     1054,
+     112,
+     225,
+     595
+    ]
+   },
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     120,
+     364,
+     128,
+     109
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     556,
+     422,
+     29,
+     43
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00235",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00235.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 905,
+  "time": 30.17,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     926,
+     132,
+     353,
+     569
+    ]
+   },
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     0,
+     334,
+     101,
+     127
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     463,
+     411,
+     33,
+     45
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00236",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00236.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 909,
+  "time": 30.3,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     694,
+     178,
+     381,
+     459
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     214,
+     394,
+     45,
+     57
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00247",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00247.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 955,
+  "time": 31.83,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     628,
+     216,
+     271,
+     339
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     46,
+     365,
+     67,
+     65
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00252",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00252.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 975,
+  "time": 32.5,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     282,
+     319,
+     97,
+     97
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     627,
+     375,
+     29,
+     44
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00266",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00266.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1031,
+  "time": 34.37,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     522,
+     306,
+     124,
+     150
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     999,
+     371,
+     55,
+     67
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     423,
+     344,
+     30,
+     55
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00273",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00273.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1057,
+  "time": 35.23,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     582,
+     268,
+     212,
+     269
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00277",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00277.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1075,
+  "time": 35.83,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     708,
+     235,
+     235,
+     290
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00278",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00278.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1079,
+  "time": 35.97,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     946,
+     192,
+     333,
+     357
+    ]
+   },
+   {
+    "cls": "normal_red_star",
+    "box": [
+     214,
+     341,
+     70,
+     84
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00279",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00279.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1083,
+  "time": 36.1,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     464,
+     344,
+     66,
+     80
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1009,
+     343,
+     38,
+     69
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1069,
+     338,
+     36,
+     79
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00310",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00310.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1207,
+  "time": 40.23,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     56,
+     161,
+     382,
+     370
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00311",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00311.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1211,
+  "time": 40.37,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     0,
+     77,
+     323,
+     522
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00348",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00348.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1358,
+  "time": 45.27,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     560,
+     230,
+     225,
+     286
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     208,
+     290,
+     80,
+     84
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     519,
+     373,
+     24,
+     30
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00352",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00352.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1377,
+  "time": 45.9,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     615,
+     253,
+     239,
+     303
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     295,
+     310,
+     75,
+     77
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     577,
+     398,
+     25,
+     32
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00378",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00378.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1477,
+  "time": 49.23,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     628,
+     307,
+     209,
+     268
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     292,
+     393,
+     65,
+     79
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     579,
+     441,
+     21,
+     31
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00383",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00383.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1497,
+  "time": 49.9,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     669,
+     304,
+     188,
+     250
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     349,
+     370,
+     62,
+     75
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     610,
+     424,
+     22,
+     31
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00385",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00385.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1505,
+  "time": 50.17,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     740,
+     302,
+     215,
+     276
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     406,
+     377,
+     59,
+     73
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     658,
+     431,
+     23,
+     30
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00389",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00389.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1521,
+  "time": 50.7,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     181,
+     304,
+     96,
+     105
+    ]
+   },
+   {
+    "cls": "injured",
+    "box": [
+     984,
+     437,
+     34,
+     50
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     654,
+     399,
+     46,
+     69
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     897,
+     444,
+     23,
+     30
+    ]
+   },
+   {
+    "cls": "normal_no_star",
+    "box": [
+     1058,
+     286,
+     222,
+     366
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00390",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00390.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1525,
+  "time": 50.83,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     275,
+     308,
+     93,
+     98
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     727,
+     398,
+     51,
+     69
+    ]
+   },
+   {
+    "cls": "injured",
+    "box": [
+     1091,
+     443,
+     41,
+     54
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     984,
+     447,
+     30,
+     31
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00391",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00391.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1529,
+  "time": 50.97,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     388,
+     325,
+     77,
+     89
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     813,
+     404,
+     53,
+     71
+    ]
+   },
+   {
+    "cls": "injured",
+    "box": [
+     1240,
+     449,
+     39,
+     60
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1104,
+     453,
+     39,
+     35
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00399",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00399.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1561,
+  "time": 52.03,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     516,
+     337,
+     72,
+     96
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     986,
+     427,
+     73,
+     89
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00403",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00403.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1577,
+  "time": 52.57,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     625,
+     363,
+     60,
+     82
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1100,
+     423,
+     73,
+     90
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00409",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00409.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1601,
+  "time": 53.37,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     677,
+     356,
+     75,
+     94
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00420",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00420.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1645,
+  "time": 54.83,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     378,
+     116,
+     247,
+     297
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     909,
+     405,
+     45,
+     60
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00422",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00422.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1653,
+  "time": 55.1,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     524,
+     208,
+     178,
+     223
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     969,
+     424,
+     50,
+     60
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00428",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00428.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1677,
+  "time": 55.9,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     967,
+     173,
+     312,
+     299
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00445",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00445.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1746,
+  "time": 58.2,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     839,
+     92,
+     207,
+     364
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00447",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00447.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1754,
+  "time": 58.47,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     643,
+     173,
+     162,
+     274
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00448",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00448.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1758,
+  "time": 58.6,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     575,
+     196,
+     150,
+     251
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1200,
+     374,
+     80,
+     110
+    ]
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1031,
+     397,
+     23,
+     49
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00454",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00454.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1782,
+  "time": 59.4,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     674,
+     269,
+     122,
+     177
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1144,
+     392,
+     97,
+     93
+    ]
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     997,
+     409,
+     18,
+     39
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00459",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00459.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1801,
+  "time": 60.03,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     565,
+     118,
+     244,
+     331
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1132,
+     406,
+     148,
+     101
+    ]
+   },
+   {
+    "cls": "injured",
+    "box": [
+     1239,
+     441,
+     37,
+     57
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00464",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00464.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1821,
+  "time": 60.7,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     809,
+     220,
+     155,
+     231
+    ]
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1218,
+     400,
+     48,
+     52
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00475",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00475.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1865,
+  "time": 62.17,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     881,
+     414,
+     49,
+     66
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00478",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00478.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1877,
+  "time": 62.57,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     735,
+     404,
+     47,
+     78
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1155,
+     454,
+     20,
+     45
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00481",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00481.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1889,
+  "time": 62.97,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     550,
+     371,
+     60,
+     107
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     951,
+     434,
+     25,
+     36
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00482",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00482.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1893,
+  "time": 63.1,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     485,
+     350,
+     72,
+     126
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     922,
+     427,
+     20,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00484",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00484.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1901,
+  "time": 63.37,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     363,
+     339,
+     112,
+     174
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00485",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00485.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1905,
+  "time": 63.5,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     231,
+     311,
+     164,
+     216
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00486",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00486.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1909,
+  "time": 63.63,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     69,
+     282,
+     233,
+     268
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00488",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00488.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1917,
+  "time": 63.9,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     311,
+     289,
+     200,
+     266
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00493",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00493.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1937,
+  "time": 64.57,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     520,
+     240,
+     228,
+     330
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00517",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00517.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2033,
+  "time": 67.77,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     635,
+     280,
+     162,
+     231
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00527",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00527.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2073,
+  "time": 69.1,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     494,
+     274,
+     176,
+     255
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00528",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00528.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2077,
+  "time": 69.23,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     350,
+     260,
+     200,
+     262
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00529",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00529.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2081,
+  "time": 69.37,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     0,
+     198,
+     328,
+     328
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00534",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00534.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2101,
+  "time": 70.03,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     888,
+     317,
+     157,
+     193
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00538",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00538.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2116,
+  "time": 70.53,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     854,
+     294,
+     153,
+     191
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     467,
+     382,
+     15,
+     39
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00542",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00542.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2132,
+  "time": 71.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     798,
+     308,
+     160,
+     202
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     383,
+     393,
+     26,
+     42
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00546",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00546.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2148,
+  "time": 71.6,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     761,
+     298,
+     172,
+     220
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     318,
+     382,
+     37,
+     44
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00549",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00549.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2160,
+  "time": 72.0,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     713,
+     260,
+     196,
+     253
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     224,
+     369,
+     47,
+     49
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00551",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00551.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2168,
+  "time": 72.27,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     758,
+     293,
+     171,
+     218
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     311,
+     380,
+     36,
+     45
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00555",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00555.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2184,
+  "time": 72.8,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     793,
+     314,
+     153,
+     196
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     379,
+     385,
+     22,
+     45
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00575",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00575.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2264,
+  "time": 75.47,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     825,
+     337,
+     152,
+     191
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     422,
+     420,
+     18,
+     43
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00579",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00579.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2280,
+  "time": 76.0,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     887,
+     358,
+     144,
+     175
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00581",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00581.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2288,
+  "time": 76.27,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     962,
+     362,
+     137,
+     160
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00583",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00583.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2296,
+  "time": 76.53,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     0,
+     238,
+     140,
+     275
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     997,
+     369,
+     140,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00586",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00586.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2308,
+  "time": 76.93,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     1041,
+     357,
+     135,
+     152
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00589",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00589.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2319,
+  "time": 77.3,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     919,
+     360,
+     117,
+     136
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00590",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00590.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2323,
+  "time": 77.43,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     792,
+     365,
+     104,
+     129
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00591",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00591.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2327,
+  "time": 77.57,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     719,
+     358,
+     104,
+     132
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00592",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00592.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2330,
+  "time": 77.67,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     670,
+     352,
+     103,
+     135
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     353,
+     393,
+     16,
+     41
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00594",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00594.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2338,
+  "time": 77.93,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     704,
+     355,
+     94,
+     127
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00596",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00596.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2346,
+  "time": 78.2,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     380,
+     350,
+     103,
+     126
+    ]
+   },
+   {
+    "cls": "normal_red_star",
+    "box": [
+     993,
+     404,
+     31,
+     57
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00600",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00600.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2362,
+  "time": 78.73,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     854,
+     412,
+     34,
+     58
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00603",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00603.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2374,
+  "time": 79.13,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     925,
+     316,
+     77,
+     119
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00619",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00619.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2439,
+  "time": 81.3,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     528,
+     184,
+     129,
+     208
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00623",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00623.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2455,
+  "time": 81.83,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     436,
+     192,
+     146,
+     212
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00625",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00625.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2463,
+  "time": 82.1,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     578.7,
+     215.4,
+     135.9,
+     195.7
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00626",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00626.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2467,
+  "time": 82.23,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     723,
+     168,
+     161,
+     221
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00627",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00627.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2471,
+  "time": 82.37,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     811,
+     145,
+     195,
+     237
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00631",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00631.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2487,
+  "time": 82.9,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     638,
+     209,
+     151,
+     182
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00675",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00675.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2663,
+  "time": 88.77,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     627,
+     61,
+     173,
+     327
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00682",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00682.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2692,
+  "time": 89.73,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     285,
+     120,
+     208,
+     329
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     488,
+     236,
+     87,
+     191
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00690",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00690.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2723,
+  "time": 90.77,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     884,
+     14,
+     295,
+     372
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00711",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00711.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2810,
+  "time": 93.67,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     74,
+     268,
+     202,
+     227
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00721",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00721.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2851,
+  "time": 95.03,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     700,
+     260,
+     206,
+     244
+    ]
+   },
+   {
+    "cls": "injured",
+    "box": [
+     954,
+     351,
+     35,
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00730",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00730.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2886,
+  "time": 96.2,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     864,
+     153,
+     291,
+     288
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00739",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00739.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2945,
+  "time": 98.17,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1030,
+     145,
+     249,
+     323
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00747",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00747.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2957,
+  "time": 98.57,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     965,
+     108,
+     314,
+     377
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     434,
+     396,
+     32,
+     70
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     384,
+     397,
+     81,
+     70
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00750",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00750.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2969,
+  "time": 98.97,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     943,
+     70,
+     336,
+     480
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     277,
+     412,
+     66,
+     81
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00754",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00754.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2985,
+  "time": 99.5,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     970,
+     0,
+     310,
+     599
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     256,
+     456,
+     71,
+     89
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00757",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00757.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2997,
+  "time": 99.9,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     293,
+     429,
+     84,
+     103
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     819,
+     364,
+     26,
+     59
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00761",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00761.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3013,
+  "time": 100.43,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     0,
+     410,
+     130,
+     145
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     740,
+     376,
+     32,
+     65
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00764",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00764.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3025,
+  "time": 100.83,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     65,
+     362,
+     160,
+     131
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     824,
+     361,
+     65,
+     70
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00767",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00767.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3037,
+  "time": 101.23,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     181,
+     369,
+     147,
+     159
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1089,
+     308,
+     114,
+     111
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00769",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00769.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3045,
+  "time": 101.5,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     0,
+     362,
+     145,
+     208
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1049,
+     309,
+     143,
+     116
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00771",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00771.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3054,
+  "time": 101.8,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1065,
+     294,
+     151,
+     129
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00772",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00772.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3058,
+  "time": 101.93,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1147.5,
+     320.5,
+     132.5,
+     152.2
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00785",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00785.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3111,
+  "time": 103.7,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     304,
+     176,
+     265,
+     364
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00786",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00786.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3115,
+  "time": 103.83,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     275,
+     281,
+     316,
+     400
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00787",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00787.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3119,
+  "time": 103.97,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     375,
+     298,
+     283,
+     336
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00788",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00788.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3123,
+  "time": 104.1,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     498,
+     299,
+     225,
+     267
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00789",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00789.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3127,
+  "time": 104.23,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     553,
+     295,
+     184,
+     233
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00790",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00790.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3131,
+  "time": 104.37,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     581,
+     304,
+     171,
+     216
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00791",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00791.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3135,
+  "time": 104.5,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     588,
+     304,
+     168,
+     214
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     253,
+     422,
+     47,
+     64
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00792",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00792.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3139,
+  "time": 104.63,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     576,
+     299,
+     169,
+     218
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     235,
+     415,
+     47,
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00794",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00794.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3147,
+  "time": 104.9,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     766,
+     195,
+     193,
+     234
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00795",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00795.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3151,
+  "time": 105.03,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     820,
+     207,
+     226,
+     248
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     548,
+     364,
+     33,
+     51
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00796",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00796.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3155,
+  "time": 105.17,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     866,
+     204,
+     214,
+     231
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     45,
+     368,
+     121,
+     133
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     591,
+     349,
+     33,
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00797",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00797.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3159,
+  "time": 105.3,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     906,
+     230,
+     185,
+     203
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     167,
+     332,
+     96,
+     112
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     630,
+     339,
+     30,
+     47
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00801",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00801.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3175,
+  "time": 105.83,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     378,
+     269,
+     173,
+     217
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     58,
+     382,
+     59,
+     70
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00802",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00802.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3179,
+  "time": 105.97,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     475,
+     258,
+     197,
+     235
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00803",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00803.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3183,
+  "time": 106.1,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     598,
+     224,
+     211,
+     259
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     14,
+     442,
+     43,
+     55
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00805",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00805.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3191,
+  "time": 106.37,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     611,
+     284,
+     205,
+     252
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     32,
+     490,
+     36,
+     55
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00810",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00810.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3211,
+  "time": 107.03,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     665,
+     281,
+     188,
+     227
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     135,
+     472,
+     32,
+     47
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00827",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00827.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3280,
+  "time": 109.33,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     698,
+     271,
+     175,
+     216
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     166,
+     424,
+     40,
+     46
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     527,
+     382,
+     29,
+     48
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00843",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00843.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3344,
+  "time": 111.47,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     781,
+     358,
+     67,
+     93
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00847",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00847.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3360,
+  "time": 112.0,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1018,
+     326,
+     174,
+     140
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00852",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00852.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3380,
+  "time": 112.67,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     980,
+     294,
+     197,
+     162
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00865",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00865.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3430,
+  "time": 114.33,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     0,
+     270,
+     345,
+     385
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     849,
+     353,
+     25,
+     37
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00868",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00868.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3442,
+  "time": 114.73,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     1139,
+     325,
+     64,
+     63
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     726,
+     383,
+     25,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00875",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00875.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3469,
+  "time": 115.63,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     541,
+     274,
+     409,
+     360
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00877",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00877.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3477,
+  "time": 115.9,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     571,
+     271,
+     338,
+     334
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00885",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00885.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3511,
+  "time": 117.03,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     558,
+     234,
+     265,
+     338
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00889",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00889.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3527,
+  "time": 117.57,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     758,
+     220,
+     279,
+     300
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00892",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00892.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3539,
+  "time": 117.97,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     617,
+     245,
+     218,
+     296
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00907",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00907.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3599,
+  "time": 119.97,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     574,
+     184,
+     250,
+     346
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00942",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00942.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3729,
+  "time": 124.3,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     902,
+     223,
+     319,
+     362
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00953",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00953.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3783,
+  "time": 126.1,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1110,
+     426,
+     42,
+     46
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00958",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00958.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3802,
+  "time": 126.73,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     1152,
+     404,
+     59,
+     84
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     939,
+     420,
+     28,
+     41
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00964",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00964.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3826,
+  "time": 127.53,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     984,
+     381,
+     64,
+     92
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     769,
+     405,
+     27,
+     41
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00968",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00968.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3842,
+  "time": 128.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     929,
+     370,
+     63,
+     93
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     707,
+     402,
+     29,
+     41
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00972",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00972.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3858,
+  "time": 128.6,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     0,
+     327,
+     75,
+     122
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     710,
+     383,
+     32,
+     67
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00982",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00982.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3897,
+  "time": 129.9,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     560,
+     170,
+     372,
+     430
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00993",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00993.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3941,
+  "time": 131.37,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     767,
+     311,
+     187,
+     225
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     287,
+     387,
+     52,
+     69
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_00995",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_00995.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3949,
+  "time": 131.63,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_no_star",
+    "box": [
+     970,
+     329.5,
+     282.6,
+     251.8
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01023",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01023.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4060,
+  "time": 135.33,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     0,
+     0,
+     537,
+     700
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01026",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01026.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4072,
+  "time": 135.73,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     469,
+     49,
+     391,
+     503
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01032",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01032.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4097,
+  "time": 136.57,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     600,
+     145,
+     357,
+     441
+    ]
+   },
+   {
+    "cls": "normal_no_star",
+    "box": [
+     396,
+     360,
+     69,
+     91
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01038",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01038.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4119,
+  "time": 137.3,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     691,
+     182,
+     377,
+     435
+    ]
+   },
+   {
+    "cls": "normal_no_star",
+    "box": [
+     471,
+     382,
+     61,
+     84
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01044",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01044.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4141,
+  "time": 138.03,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     552,
+     365,
+     82,
+     100
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     892,
+     406,
+     38,
+     54
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     457,
+     377,
+     38,
+     48
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     424,
+     375,
+     28,
+     46
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01051",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01051.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4169,
+  "time": 138.97,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     232,
+     300,
+     176,
+     171
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     757,
+     396,
+     43,
+     58
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01056",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01056.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4189,
+  "time": 139.63,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_blue_star",
+    "box": [
+     716,
+     317,
+     149,
+     188
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     0,
+     337,
+     67,
+     102
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     601,
+     369,
+     27,
+     56
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01069",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01069.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4242,
+  "time": 141.4,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     603,
+     378,
+     65,
+     83
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01071",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01071.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4250,
+  "time": 141.67,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     578,
+     373,
+     68,
+     85
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01143",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01143.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4537,
+  "time": 151.23,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1128,
+     375,
+     119,
+     95
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01152",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01152.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4570,
+  "time": 152.33,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     653,
+     267,
+     256,
+     313
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     605,
+     399,
+     39,
+     64
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     501,
+     415,
+     21,
+     39
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     170,
+     341,
+     64,
+     70
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01153",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01153.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4574,
+  "time": 152.47,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     556,
+     214,
+     336,
+     412
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     539,
+     388,
+     44,
+     68
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     429,
+     404,
+     25,
+     38
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1,
+     316,
+     76,
+     73
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01154",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01154.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4577,
+  "time": 152.57,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     490,
+     171,
+     395,
+     489
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     503,
+     380,
+     46,
+     71
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     390,
+     396,
+     30,
+     41
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01160",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01160.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4600,
+  "time": 153.33,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     741,
+     315,
+     209,
+     248
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     675,
+     413,
+     36,
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01164",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01164.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4612,
+  "time": 153.73,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     346,
+     70,
+     716,
+     649
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     333,
+     411,
+     36,
+     44
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01170",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01170.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4635,
+  "time": 154.5,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     799,
+     297,
+     203,
+     241
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     726,
+     397,
+     35,
+     61
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     355,
+     356,
+     62,
+     73
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     624,
+     412,
+     16,
+     37
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01173",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01173.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4647,
+  "time": 154.9,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_red_star",
+    "box": [
+     1054,
+     226,
+     225,
+     318
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     911,
+     379,
+     42,
+     64
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01180",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01180.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4674,
+  "time": 155.8,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     602,
+     354,
+     61,
+     78
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1063,
+     389,
+     67,
+     87
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1246,
+     419,
+     34,
+     56
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01196",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01196.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4738,
+  "time": 157.93,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     201,
+     0,
+     541,
+     386
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     956,
+     383,
+     56,
+     65
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01197",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01197.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4742,
+  "time": 158.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     380,
+     0,
+     392,
+     397
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     992,
+     379,
+     61,
+     65
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01201",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01201.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4756,
+  "time": 158.53,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     696,
+     227,
+     185,
+     207
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     1194,
+     405,
+     85,
+     73
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01208",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01208.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4784,
+  "time": 159.47,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     595,
+     155,
+     252,
+     286
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     1092,
+     415,
+     75,
+     70
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01227",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01227.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4861,
+  "time": 162.03,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     791,
+     383,
+     39,
+     58
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01230",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01230.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4873,
+  "time": 162.43,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     779,
+     130,
+     237,
+     283
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     620,
+     380,
+     29,
+     49
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01244",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01244.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4927,
+  "time": 164.23,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     748,
+     250,
+     139,
+     175
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     616,
+     395,
+     28,
+     46
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1042,
+     389,
+     46,
+     75
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01245",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01245.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4931,
+  "time": 164.37,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     749,
+     238,
+     142,
+     180
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     616,
+     389,
+     26,
+     45
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1047,
+     379,
+     45,
+     75
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01259",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01259.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4988,
+  "time": 166.27,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     1035,
+     386,
+     53,
+     81
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     894,
+     405,
+     34,
+     46
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     639,
+     383,
+     36,
+     61
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01261",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01261.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4996,
+  "time": 166.53,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     970,
+     398,
+     55,
+     87
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     551,
+     388,
+     41,
+     69
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     834,
+     418,
+     23,
+     48
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01262",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01262.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4999,
+  "time": 166.63,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     912,
+     385,
+     57,
+     89
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     469,
+     371,
+     49,
+     80
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01263",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01263.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5004,
+  "time": 166.8,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     356,
+     348,
+     62,
+     91
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     842,
+     367,
+     61,
+     90
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1191,
+     350,
+     89,
+     136
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01264",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01264.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5008,
+  "time": 166.93,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1122,
+     338,
+     133,
+     145
+    ]
+   },
+   {
+    "cls": "normal_green_star",
+    "box": [
+     202,
+     334,
+     82,
+     107
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     771,
+     360,
+     63,
+     96
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01265",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01265.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5012,
+  "time": 167.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     1018,
+     355,
+     112,
+     150
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     667,
+     370,
+     68,
+     101
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     493,
+     392,
+     47,
+     51
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01266",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01266.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5015,
+  "time": 167.17,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     937,
+     353,
+     105,
+     157
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     556,
+     367,
+     79,
+     115
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     365,
+     388,
+     56,
+     60
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01270",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01270.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5031,
+  "time": 167.7,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     845,
+     333,
+     95,
+     173
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     407,
+     342,
+     98,
+     140
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     163,
+     371,
+     81,
+     78
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01272",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01272.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5039,
+  "time": 167.97,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     840,
+     369,
+     76,
+     134
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     279,
+     382,
+     49,
+     66
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     495,
+     367,
+     78,
+     111
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01273",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01273.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5043,
+  "time": 168.1,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     869,
+     372,
+     73,
+     124
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     548,
+     374,
+     70,
+     98
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01274",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01274.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5045,
+  "time": 168.17,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     856,
+     370,
+     70,
+     124
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     536,
+     371,
+     73,
+     99
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01275",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01275.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5050,
+  "time": 168.33,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     390,
+     347,
+     94,
+     116
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     752,
+     366,
+     64,
+     119
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     123,
+     356,
+     79,
+     72
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01276",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01276.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5054,
+  "time": 168.47,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     210,
+     315,
+     130,
+     140
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     656,
+     346,
+     69,
+     133
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1169,
+     405,
+     42,
+     88
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01277",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01277.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5058,
+  "time": 168.6,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     16,
+     289,
+     174,
+     172
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     579,
+     333,
+     72,
+     142
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1058,
+     394,
+     46,
+     84
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01278",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01278.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5062,
+  "time": 168.73,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     37,
+     318,
+     158,
+     166
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     579,
+     345,
+     72,
+     136
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1050,
+     389,
+     38,
+     75
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01279",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01279.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5066,
+  "time": 168.87,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     44,
+     324,
+     156,
+     156
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     553,
+     344,
+     70,
+     128
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01281",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01281.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5074,
+  "time": 169.13,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     1091,
+     187,
+     177,
+     234
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     33,
+     328,
+     109,
+     162
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01282",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01282.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5078,
+  "time": 169.27,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     986,
+     210,
+     159,
+     224
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01284",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01284.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5086,
+  "time": 169.53,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     800,
+     153,
+     184,
+     270
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01286",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01286.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5094,
+  "time": 169.8,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     719,
+     77,
+     229,
+     319
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01287",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01287.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5098,
+  "time": 169.93,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     754,
+     121,
+     196,
+     289
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01288",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01288.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5102,
+  "time": 170.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     810,
+     188,
+     165,
+     243
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01290",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01290.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5110,
+  "time": 170.33,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     892,
+     255,
+     127,
+     192
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     343,
+     397,
+     30,
+     65
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01295",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01295.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5129,
+  "time": 170.97,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     850,
+     180,
+     151,
+     224
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     228,
+     359,
+     33,
+     75
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01304",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01304.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5164,
+  "time": 172.13,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "hostage",
+    "box": [
+     1154,
+     191,
+     125,
+     214
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     193,
+     336,
+     77,
+     134
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     602,
+     385,
+     22,
+     56
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01305",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01305.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5167,
+  "time": 172.23,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     139,
+     311,
+     92,
+     165
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     594,
+     386,
+     21,
+     57
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     1185,
+     199,
+     95,
+     245
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01314",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01314.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5203,
+  "time": 173.43,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     371,
+     319,
+     93,
+     165
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     852,
+     381,
+     26,
+     69
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01317",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01317.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5214,
+  "time": 173.8,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     136,
+     219,
+     207,
+     303
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     901,
+     379,
+     39,
+     82
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01321",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01321.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5230,
+  "time": 174.33,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     466,
+     265,
+     149,
+     222
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01324",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01324.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5242,
+  "time": 174.73,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     588,
+     274,
+     164,
+     252
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     2,
+     378,
+     71,
+     85
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01328",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01328.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5257,
+  "time": 175.23,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     400,
+     47,
+     379,
+     642
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01331",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01331.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5269,
+  "time": 175.63,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     667,
+     249,
+     189,
+     279
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     145,
+     367,
+     72,
+     71
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01334",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01334.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5280,
+  "time": 176.0,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     805,
+     304,
+     163,
+     205
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     382,
+     397,
+     46,
+     59
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     471,
+     365,
+     44,
+     112
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01337",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01337.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5293,
+  "time": 176.43,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     807,
+     198,
+     249,
+     354
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     244,
+     363,
+     68,
+     74
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01340",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01340.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5305,
+  "time": 176.83,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     934,
+     249,
+     291,
+     279
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01342",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01342.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5314,
+  "time": 177.13,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     1054,
+     281,
+     124,
+     223
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     868,
+     383,
+     51,
+     63
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01343",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01343.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5318,
+  "time": 177.27,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     893,
+     378,
+     55,
+     71
+    ]
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1170,
+     276,
+     110,
+     247
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01344",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01344.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5322,
+  "time": 177.4,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     115,
+     313,
+     162,
+     149
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     820,
+     378,
+     56,
+     71
+    ]
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1141,
+     264,
+     139,
+     271
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01345",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01345.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5326,
+  "time": 177.53,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     742,
+     373,
+     58,
+     73
+    ]
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1128,
+     227,
+     152,
+     337
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01347",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01347.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5334,
+  "time": 177.8,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     625,
+     398,
+     62,
+     83
+    ]
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     1087,
+     130,
+     193,
+     524
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01348",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01348.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5338,
+  "time": 177.93,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "threat",
+    "box": [
+     607,
+     382,
+     63,
+     84
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01350",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01350.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5346,
+  "time": 178.2,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     1031,
+     165,
+     248,
+     413
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     633,
+     368,
+     59,
+     76
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01351",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01351.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5350,
+  "time": 178.33,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     991,
+     202,
+     266,
+     357
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     660,
+     373,
+     50,
+     72
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01353",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01353.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5359,
+  "time": 178.63,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     990,
+     246,
+     213,
+     298
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     686,
+     383,
+     52,
+     69
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01356",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01356.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5371,
+  "time": 179.03,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     824,
+     249,
+     170,
+     248
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     552,
+     363,
+     56,
+     69
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01358",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01358.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5379,
+  "time": 179.3,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     699,
+     269,
+     146,
+     232
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     420,
+     369,
+     59,
+     72
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01361",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01361.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5391,
+  "time": 179.7,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     599,
+     187,
+     250,
+     397
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     269,
+     360,
+     86,
+     98
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01364",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01364.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5404,
+  "time": 180.13,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     498,
+     80,
+     375,
+     635
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     154,
+     362,
+     107,
+     108
+    ]
+   },
+   {
+    "cls": "normal_no_star",
+    "box": [
+     301,
+     373,
+     22,
+     98
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01371",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01371.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5432,
+  "time": 181.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     688,
+     229,
+     201,
+     324
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     377,
+     373,
+     69,
+     81
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01372",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01372.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5436,
+  "time": 181.2,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     743,
+     260,
+     173,
+     271
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     450,
+     375,
+     62,
+     77
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01374",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01374.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5444,
+  "time": 181.47,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     785,
+     270,
+     158,
+     244
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     507,
+     374,
+     53,
+     72
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01376",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01376.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5452,
+  "time": 181.73,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     815,
+     237,
+     179,
+     281
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     522,
+     374,
+     56,
+     73
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01377",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01377.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5456,
+  "time": 181.87,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     1012,
+     180,
+     267,
+     356
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01378",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01378.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5460,
+  "time": 182.0,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     265,
+     303,
+     146,
+     135
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01379",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01379.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5464,
+  "time": 182.13,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     487,
+     306,
+     91,
+     115
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1215,
+     321,
+     65,
+     103
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01380",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01380.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5468,
+  "time": 182.27,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     453,
+     322,
+     97,
+     121
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1197,
+     343,
+     82,
+     107
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01381",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01381.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5472,
+  "time": 182.4,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     412,
+     322,
+     106,
+     131
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1189,
+     342,
+     89,
+     108
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01398",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01398.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5541,
+  "time": 184.7,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     475,
+     309,
+     149,
+     179
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01402",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01402.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5556,
+  "time": 185.2,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     287,
+     254,
+     234,
+     254
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01406",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01406.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5570,
+  "time": 185.67,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     587,
+     272,
+     196,
+     245
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01408",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01408.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5578,
+  "time": 185.93,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     422,
+     262,
+     236,
+     274
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01409",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01409.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5582,
+  "time": 186.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "normal_green_star",
+    "box": [
+     0,
+     171,
+     395,
+     452
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01421",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01421.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5629,
+  "time": 187.63,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     0,
+     86,
+     202,
+     343
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01423",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01423.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5636,
+  "time": 187.87,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     103,
+     134,
+     347,
+     359
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01427",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01427.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5650,
+  "time": 188.33,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     76,
+     194,
+     329,
+     350
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01433",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01433.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5672,
+  "time": 189.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     496,
+     229,
+     194,
+     248
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01434",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01434.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5676,
+  "time": 189.2,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     693,
+     247,
+     172,
+     220
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     499,
+     350,
+     35,
+     48
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01436",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01436.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5682,
+  "time": 189.4,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     738,
+     262,
+     156,
+     201
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     0,
+     304,
+     67,
+     129
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     541,
+     352,
+     32,
+     47
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     201,
+     364,
+     28,
+     44
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01441",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01441.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5702,
+  "time": 190.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     637,
+     273,
+     154,
+     208
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1,
+     361,
+     42,
+     51
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     1,
+     359,
+     44,
+     116
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     439,
+     357,
+     34,
+     52
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01448",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01448.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5728,
+  "time": 190.93,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     555,
+     215,
+     129,
+     168
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     331,
+     259,
+     41,
+     53
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01449",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01449.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5732,
+  "time": 191.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     481,
+     284,
+     119,
+     158
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     219,
+     337,
+     47,
+     55
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01454",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01454.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5752,
+  "time": 191.73,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     560,
+     332,
+     106,
+     141
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     319,
+     373,
+     38,
+     49
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01457",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01457.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5762,
+  "time": 192.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     758,
+     346,
+     82,
+     110
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     538,
+     359,
+     35,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01458",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01458.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5766,
+  "time": 192.2,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     796,
+     373,
+     83,
+     100
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     584,
+     398,
+     27,
+     39
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01460",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01460.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5774,
+  "time": 192.47,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     852,
+     381,
+     78,
+     96
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     642,
+     402,
+     28,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01463",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01463.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5785,
+  "time": 192.83,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     710,
+     356,
+     63,
+     88
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01465",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01465.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5792,
+  "time": 193.07,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     618,
+     371,
+     57,
+     83
+    ]
+   },
+   {
+    "cls": "normal_yellow_star",
+    "box": [
+     93,
+     334,
+     44,
+     90
+    ]
+   },
+   {
+    "cls": "hostage",
+    "box": [
+     413,
+     375,
+     29,
+     36
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01470",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01470.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5812,
+  "time": 193.73,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     780,
+     399,
+     52,
+     68
+    ]
+   },
+   {
+    "cls": "threat",
+    "box": [
+     331,
+     413,
+     28,
+     33
+    ]
+   },
+   {
+    "cls": "normal_star_unknown",
+    "box": [
+     412,
+     393,
+     25,
+     65
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01481",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01481.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5850,
+  "time": 195.0,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     127,
+     351,
+     87,
+     87
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_01482",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\frames\\arena_A1_01482.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5854,
+  "time": 195.13,
+  "camera": "zed",
+  "labelled_by": "groupmate (Roboflow) + prelabel review + frame check",
+  "boxes": [
+   {
+    "cls": "injured",
+    "box": [
+     0,
+     341,
+     92,
+     94
+    ]
+   }
+  ]
+ },
+ {
+  "file": "arena_A1_null_f00655",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f00655.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 655,
+  "time": 21.83,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f00785",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f00785.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 785,
+  "time": 26.17,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f00810",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f00810.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 810,
+  "time": 27.0,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f00850",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f00850.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 850,
+  "time": 28.33,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f01220",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f01220.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1220,
+  "time": 40.67,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f01245",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f01245.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1245,
+  "time": 41.5,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f01290",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f01290.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1290,
+  "time": 43.0,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f01725",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f01725.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 1725,
+  "time": 57.5,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f02625",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f02625.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 2625,
+  "time": 87.5,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f03085",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f03085.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3085,
+  "time": 102.83,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f03460",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f03460.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3460,
+  "time": 115.33,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f03655",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f03655.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3655,
+  "time": 121.83,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f03685",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f03685.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3685,
+  "time": 122.83,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f03710",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f03710.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 3710,
+  "time": 123.67,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f04035",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f04035.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4035,
+  "time": 134.5,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f04465",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f04465.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4465,
+  "time": 148.83,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f04510",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f04510.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4510,
+  "time": 150.33,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f04850",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f04850.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 4850,
+  "time": 161.67,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f05605",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f05605.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5605,
+  "time": 186.83,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ },
+ {
+  "file": "arena_A1_null_f05870",
+  "image": "C:\\Users\\user\\Downloads\\hmk4_robotics_export\\hmk4_robotics\\sar_dataset\\incoming\\arena_A1\\null_frames\\images\\arena_A1_null_f05870.jpg",
+  "video": "arena_A1.mp4",
+  "frame": 5870,
+  "time": 195.67,
+  "camera": "zed",
+  "labelled_by": "no target (checked by eye)",
+  "boxes": []
+ }
+]

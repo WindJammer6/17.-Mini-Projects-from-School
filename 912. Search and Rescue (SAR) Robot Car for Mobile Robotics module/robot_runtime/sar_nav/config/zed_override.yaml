@@ -1,0 +1,22 @@
+# Passed to zed_camera.launch.py as ros_params_override_path.
+# AMCL owns map -> odom, so the ZED must only publish odom -> zed_camera_link.
+/**:
+  ros__parameters:
+    general:
+      # The car's common.yaml already publishes full HD720 (CUSTOM, downscale 1.0). This override keeps it at
+      # NATIVE so the CV model gets 1280x720 frames (it was trained on those at imgsz 960).
+      pub_resolution: 'NATIVE'
+      pub_downscale_factor: 1.0
+    pos_tracking:
+      publish_map_tf: false
+      two_d_mode: true          # car drives on a flat floor: lock z, roll, pitch
+      fixed_z_value: 0.0
+      area_memory: false        # avoid ZED loop-closure jumps in odom; AMCL corrects drift
+    depth:
+      min_depth: 0.3
+      max_depth: 10.0
+    # Localization does not need these. Turning them off frees GPU/CPU so the depth and odometry stream keeps running.
+    object_detection:
+      od_enabled: false
+    body_tracking:
+      bt_enabled: false
