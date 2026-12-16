@@ -424,6 +424,20 @@ nil
 <br>
 
 ## [12. Search and Rescue (SAR) Robot Car for Mobile Robotics module](https://github.com/WindJammer6/17.-Mini-Projects-from-School/tree/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module) <a name = "sar"></a>
+
+<p align="center"> 
+
+
+
+https://github.com/user-attachments/assets/74c11fbb-518c-42c1-a6e4-d2ab8428d155
+
+
+
+
+</p>
+
+The video shows our object detection and classification of the target boards on a test video recorded in the arena (YOLO11s detector, then DINOv2 features and an SVM classifier).
+
 <p align="center"> 
   The arena with obstacles (a squash court)<br>
   <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/Arena%20with%20obstacles%20(squash%20court).jpg"  width="520" height="240"><br>
