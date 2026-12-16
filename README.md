@@ -472,7 +472,7 @@ In the '12. Search and Rescue (SAR) Robot Car for Mobile Robotics module' folder
 (Refer to the [report](https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/Search%20and%20Rescue%20Course%20Challenge%20Report.pdf))
 
 *Programming Languages used:*   
-[![My Skills](https://skillicons.dev/icons?i=python)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=cpp)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=html)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=js)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=html)](https://skillicons.dev)
 
 *Frameworks used:*  
 [![My Skills](https://skillicons.dev/icons?i=ros)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=pytorch)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=opencv)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=sklearn)](https://skillicons.dev)
