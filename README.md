@@ -440,15 +440,15 @@ The video shows our object detection and classification of the target boards on 
 
 <p align="center"> 
   The arena with obstacles (a squash court)<br>
-  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/Arena%20with%20obstacles%20(squash%20court).jpg"  width="520" height="240"><br>
+  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images%20and%20videos/Arena%20with%20obstacles%20(squash%20court).jpg"  width="520" height="240"><br>
   Our robot car searching the arena for target boards<br>
-  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/Robot%20car%20in%20the%20arena.jpg"  width="400" height="300"><br>
+  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images%20and%20videos/Robot%20car%20in%20the%20arena.jpg"  width="400" height="300"><br>
   View from the robot car's ZED2 stereo camera in the arena (a squash court)<br>
-  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/ZED2%20camera%20view%20of%20the%20arena.jpg"  width="500" height="280"><br>
+  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images%20and%20videos/ZED2%20camera%20view%20of%20the%20arena.jpg"  width="500" height="280"><br>
   Object detection and classification of the target boards on a test video (YOLO11s + ByteTrack + DINOv2 + SVM)<br>
-  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/Object%20detection%20and%20classification%20on%20a%20test%20video.jpg"  width="450" height="530"><br>
+  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images%20and%20videos/Object%20detection%20and%20classification%20on%20a%20test%20video.jpg"  width="450" height="530"><br>
   An earlier coverage plan on the arena map from the red start square (the final run used 10 checkpoints joined by A* paths)<br>
-  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/Coverage%20planning%20overview%20from%20the%20red%20start%20square.png"  width="400" height="550"><br>
+  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images%20and%20videos/Coverage%20planning%20overview%20from%20the%20red%20start%20square.png"  width="400" height="550"><br>
 </p>
 
 **Summary about the project:**  
@@ -461,8 +461,6 @@ Our approach:
 - **Object detection:** YOLO11s finds the boards, ByteTrack follows each board across frames, and a frozen DINOv2-small vision model with a Support Vector Machine (SVM) classifies them. Class votes are accumulated over each track so a single bad frame cannot flip the label. A colour rule reads the star on normal survivor boards to decide the exit.
 - **Target localisation and reporting:** stereo depth inside each bounding box places the board on the map, repeat sightings within 0.6 m are merged into one target, and the 12 most confident targets are written to the CSV file.
 - **Live dashboard:** a web page served from the car shows the map, the car's position and localisation uncertainty, the planned path, the live annotated camera feed and the targets found.
-
-I was mainly responsible for the object detection part. I curated and annotated the training dataset in [Roboflow](https://roboflow.com/): 340 images with 537 labelled boards, from phone videos taken in the multipurpose hall and ZED2 camera footage of the actual arena. I then trained and evaluated the models. My first model, trained only on high-resolution phone video frames, performed poorly on the ZED2 camera. Checking the ZED2's specifications, I recorded training footage with the ZED2 itself and added augmentation that imitates its resolution and image quality. This raised correct detection and classification on held-out ZED2 frames from 305/457 to 419/457 boards, and on a separate locked test set from 13/21 to 18/21. I used Claude (AI) to pick distinct video frames and to check pre-labels, with human verification.
 
 In the '12. Search and Rescue (SAR) Robot Car for Mobile Robotics module' folder, the 'robot_runtime' folder holds the ROS 2 packages that ran on the robot car (navigation, perception and car control), and the 'vision_training' folder holds the dataset, training code and evaluation results of the object detection models.
 
