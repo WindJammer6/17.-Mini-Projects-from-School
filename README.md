@@ -467,10 +467,7 @@ I was mainly responsible for the object detection part. I curated and annotated 
 In the '12. Search and Rescue (SAR) Robot Car for Mobile Robotics module' folder, the 'robot_runtime' folder holds the ROS 2 packages that ran on the robot car (navigation, perception and car control), and the 'vision_training' folder holds the dataset, training code and evaluation results of the object detection models.
 
 *Source(s):*  
-- https://docs.nav2.org/configuration/packages/configuring-amcl.html (Nav2) (AMCL documentation)
-- https://docs.ultralytics.com/ (Ultralytics) (YOLO and ByteTrack documentation)
-- https://arxiv.org/abs/2110.06864 (Zhang et al.) (ByteTrack: Multi-Object Tracking by Associating Every Detection Box)
-- https://huggingface.co/facebook/dinov2-small (Meta AI) (DINOv2-small model)
+(Refer to the [report](https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/Search%20and%20Rescue%20Course%20Challenge%20Report.pdf))
 
 *Programming Languages used:*   
 [![My Skills](https://skillicons.dev/icons?i=python)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=cpp)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=html)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=js)](https://skillicons.dev)
