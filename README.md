@@ -18,6 +18,7 @@ Here are some of my school projects:
 9. [NiCE Hack Hackathon 2024 (Hardware Security)](#nicehack)
 10. [SUTD What The Hack (WTH) Hackathon 2024](#wth)
 11. [Compilation of Interesting Assignments from Artificial Intelligence (AI) Research module](#airesearch)
+12. [Search and Rescue (SAR) Robot Car for Mobile Robotics module](#sar)
 
 <br>
 
@@ -419,3 +420,42 @@ nil
 
 *Frameworks used:*  
 nil
+
+<br>
+
+## [12. Search and Rescue (SAR) Robot Car for Mobile Robotics module](https://github.com/WindJammer6/17.-Mini-Projects-from-School/tree/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module) <a name = "sar"></a>
+<p align="center"> 
+  View from the robot car's ZED2 stereo camera in the arena (a squash court)<br>
+  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/ZED2%20camera%20view%20of%20the%20arena.jpg"  width="500" height="280"><br>
+  Object detection and classification of the target boards on a test video (YOLO11s + ByteTrack + DINOv2 + SVM)<br>
+  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/Object%20detection%20and%20classification%20on%20a%20test%20video.jpg"  width="450" height="530"><br>
+  An earlier coverage plan on the arena map from the red start square (the final run used 10 checkpoints joined by A* paths)<br>
+  <img src="https://github.com/WindJammer6/17.-Mini-Projects-from-School/blob/main/912.%20Search%20and%20Rescue%20(SAR)%20Robot%20Car%20for%20Mobile%20Robotics%20module/README%20images/Coverage%20planning%20overview%20from%20the%20red%20start%20square.png"  width="400" height="550"><br>
+</p>
+
+**Summary about the project:**  
+The course challenge of the 50.047 Mobile Robotics module at SUTD, done in a team of 5 (Team 2, Fast & Furious). The task is to program an RC robot car (NVIDIA Jetson, ZED2 stereo camera, ROS 2) to autonomously search an arena with obstacles for printed target boards, identify each board as HOSTAGE, INJURED, THREAT or SAFE (normal survivor), report every target's class and position on the arena map as a CSV file, and then exit through the corner square whose colour matches the star printed on a normal survivor board, all within the time limit.
+
+Our approach:
+- **Mapping:** scanned the arena in 3D with the [Polycam](https://poly.cam/) app and converted the scan into a 5 cm occupancy grid map.
+- **Localisation:** the ZED2's depth image is turned into a 3D point cloud, a low height band of it is projected into a 2D laser scan, and Adaptive Monte Carlo Localisation (AMCL, a particle filter) matches that scan against the map. ZED2 visual odometry handles motion prediction, with a filter that drops physically impossible odometry jumps.
+- **Path planning:** chose 10 checkpoints that together see as much of the arena floor as possible (greedy maximum coverage), plans between them with A* search on the map, and follows each path with pure pursuit. Obstacles are avoided with an inflated map, a check of the car's footprint along its next move, and a stop when the live depth scan sees something close.
+- **Object detection:** YOLO11s finds the boards, ByteTrack follows each board across frames, and a frozen DINOv2-small vision model with a Support Vector Machine (SVM) classifies them. Class votes are accumulated over each track so a single bad frame cannot flip the label. A colour rule reads the star on normal survivor boards to decide the exit.
+- **Target localisation and reporting:** stereo depth inside each bounding box places the board on the map, repeat sightings within 0.6 m are merged into one target, and the 12 most confident targets are written to the CSV file.
+- **Live dashboard:** a web page served from the car shows the map, the car's position and localisation uncertainty, the planned path, the live annotated camera feed and the targets found.
+
+I was mainly responsible for the object detection part. I curated and annotated the training dataset in [Roboflow](https://roboflow.com/): 340 images with 537 labelled boards, from phone videos taken in the multipurpose hall and ZED2 camera footage of the actual arena. I then trained and evaluated the models. My first model, trained only on high-resolution phone video frames, performed poorly on the ZED2 camera. Checking the ZED2's specifications, I recorded training footage with the ZED2 itself and added augmentation that imitates its resolution and image quality. This raised correct detection and classification on held-out ZED2 frames from 305/457 to 419/457 boards, and on a separate locked test set from 13/21 to 18/21. I used Claude (AI) to pick distinct video frames and to check pre-labels, with human verification.
+
+In the '12. Search and Rescue (SAR) Robot Car for Mobile Robotics module' folder, the 'robot_runtime' folder holds the ROS 2 packages that ran on the robot car (navigation, perception and car control), and the 'vision_training' folder holds the dataset, training code and evaluation results of the object detection models.
+
+*Source(s):*  
+- https://docs.nav2.org/configuration/packages/configuring-amcl.html (Nav2) (AMCL documentation)
+- https://docs.ultralytics.com/ (Ultralytics) (YOLO and ByteTrack documentation)
+- https://arxiv.org/abs/2110.06864 (Zhang et al.) (ByteTrack: Multi-Object Tracking by Associating Every Detection Box)
+- https://huggingface.co/facebook/dinov2-small (Meta AI) (DINOv2-small model)
+
+*Programming Languages used:*   
+[![My Skills](https://skillicons.dev/icons?i=python)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=cpp)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=html)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=js)](https://skillicons.dev)
+
+*Frameworks used:*  
+[![My Skills](https://skillicons.dev/icons?i=ros)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=pytorch)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=opencv)](https://skillicons.dev) [![My Skills](https://skillicons.dev/icons?i=sklearn)](https://skillicons.dev)
